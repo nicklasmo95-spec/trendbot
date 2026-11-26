@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+state_paper.json
+peak_paper.json
+peak_live.json
+trendbot.log
+cron.log
+fills.csv
+equity.csv
+research/*.csv
+research/*.json
+.env

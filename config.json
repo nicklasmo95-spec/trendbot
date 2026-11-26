@@ -1,0 +1,26 @@
+{
+  "strategy": "blend",
+  "exchange": "kraken",
+  "quote": "USDT",
+  "symbols": [
+    "BTC/USDT",
+    "ETH/USDT",
+    "SOL/USDT",
+    "XRP/USDT",
+    "LTC/USDT",
+    "ADA/USDT",
+    "DOGE/USDT",
+    "LINK/USDT"
+  ],
+  "min_order": 15,
+  "max_drawdown": 0.6,
+  "paper_start_capital": 10000,
+  "paper_cost": 0.0015,
+  "target_vol": null,
+  "execution": {
+    "order_type": "limit",
+    "wait_seconds": 45,
+    "max_attempts": 8,
+    "fallback_market": true
+  }
+}
