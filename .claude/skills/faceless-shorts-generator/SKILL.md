@@ -52,6 +52,17 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 Vælg den vej, der er sat op:
 - Kanal: **What If Wire** (`@whatifwire`) — se `shorts/brand/CHANNEL.md`. Hold dig til `deep_dive`/`inside_out` de første 30 videoer.
 - **Direkte (anbefalet):** `python shorts/upload_youtube.py <slug>.json` eller daglig kø:
-  `python shorts/upload_youtube.py --queue <mappe> --publish-at 17:00` (kør via Windows Task Scheduler / cron).
+  `python shorts/upload_youtube.py --queue <mappe> --publish-at 17:00` med `--batch 6` (planlægger en uge frem; se `shorts/SETUP.md`).
 - **Zapier + Google Drive:** render med `--out` = Google Drive-synkmappen (fx `Videos to backup`). Hvis Google Drive- og Zapier YouTube-connectors er tilsluttet sessionen: find filen, hent delbart link, og kald Zapier YouTube "Upload Video" med titel/beskrivelse/tags fra `<slug>.json`. Er connectors ikke tilsluttet, sig det — lad være med at lade som om uploaden er sket.
 - **Læring:** kør `python shorts/track_performance.py` dagligt. Efter 10 uploads kalibrerer `short-reviewer` sine forventninger mod kanalens egne visningstal.
+
+## Autonom tilstand (server, `MODE=auto`)
+Når prompten siger "autonomous mode": spring bekræftelsen i Trin 1.5 over, men
+- vælg et emne i nichen (`shorts/channel.json`), som ikke findes i `shorts/library.jsonl` (tjek titler og topic-ord),
+- variér hook-åbning, scenerækkefølge og afslutning i forhold til de seneste 5 videoer,
+- faktatjek med websøgning og drop påstande, du ikke kan finde en kilde til,
+- gem kun script-JSON i `shorts/scripts/queue/`. Rendering, review og upload klarer `daily_server.sh`.
+
+## Indtjening
+- `python shorts/monetization.py` viser fremskridt mod YPP (500/3M og 1.000/10M Shorts-visninger på 90 dage).
+- Hver 8.-10. godkendte Short: foreslå en lang samlevideo med `python shorts/compile_long.py <metas> --title "..."` (8+ min).

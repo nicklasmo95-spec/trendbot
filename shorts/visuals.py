@@ -7,6 +7,7 @@ Every visual is a function draw_<type>(d, layer, spec, t, dur, S) that draws ont
   S     style dict (styles.py)
 """
 import math
+import os
 import random
 from functools import lru_cache
 
@@ -15,12 +16,13 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 W, H = 1080, 1920
 CX, CY = W // 2, 720  # centre of the visual zone (captions live lower, around y=1300)
 
+_FD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")  # bundled Inter (SIL OFL), same look everywhere
 FONT_FILES = {
-    "black": ["/usr/share/fonts/opentype/inter/Inter-Black.otf",
+    "black": [os.path.join(_FD, "Inter-Black.otf"), os.path.join(_FD, "Inter-ExtraBold.otf"),"/usr/share/fonts/opentype/inter/Inter-Black.otf",
               "/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf",
               "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
               "C:/Windows/Fonts/arialbd.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"],
-    "bold": ["/usr/share/fonts/opentype/inter/Inter-Bold.otf",
+    "bold": [os.path.join(_FD, "Inter-Bold.otf"),"/usr/share/fonts/opentype/inter/Inter-Bold.otf",
              "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
              "C:/Windows/Fonts/arialbd.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf"],
 }

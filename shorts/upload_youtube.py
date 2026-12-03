@@ -21,14 +21,15 @@ import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly",
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 
-def service(readonly=False):
+def credentials():
+    """OAuth login. Log in once on a machine with a browser (your Mac); copy token.json to a server to run headless."""
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
-    from googleapiclient.discovery import build
 
     tok = os.path.join(HERE, "token.json")
     creds = Credentials.from_authorized_user_file(tok, SCOPES) if os.path.exists(tok) else None
@@ -40,7 +41,12 @@ def service(readonly=False):
             creds = flow.run_local_server(port=0)
         with open(tok, "w") as f:
             f.write(creds.to_json())
-    return build("youtube", "v3", credentials=creds)
+    return creds
+
+
+def service(readonly=False):
+    from googleapiclient.discovery import build
+    return build("youtube", "v3", credentials=credentials())
 
 
 def review_gate(meta_path):
@@ -76,6 +82,12 @@ def upload(meta_path, publish_at=None, privacy="public", force=False):
     while resp is None:
         _, resp = req.next_chunk()
     meta["youtube_id"] = resp["id"]
+    rp = os.path.splitext(meta_path)[0] + ".review.json"
+    if os.path.exists(rp):  # what YouTube has seen goes into the similarity library
+        import similarity
+        fp = json.load(open(rp, encoding="utf-8")).get("fingerprint")
+        if fp:
+            similarity.save_to_library(fp)
     meta["uploaded_at"] = dt.datetime.now().isoformat(timespec="seconds")
     json.dump(meta, open(meta_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"Uploaded: https://youtube.com/shorts/{resp['id']}")
@@ -97,7 +109,14 @@ def main():
     ap.add_argument("--publish-at", help="HH:MM local time to schedule the video")
     ap.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
     ap.add_argument("--force", action="store_true", help="skip the review gate")
+    ap.add_argument("--batch", type=int, default=1,
+                    help="with --queue: upload N approved videos, scheduled one per day at --publish-at")
+    ap.add_argument("--auth-only", action="store_true", help="just log in and write token.json")
     a = ap.parse_args()
+    if a.auth_only:
+        credentials()
+        print("token.json written")
+        return
     when = next_publish_time(a.publish_at) if a.publish_at else None
     if a.queue:
         pending = [p for p in sorted(glob.glob(os.path.join(a.queue, "*.json")), key=os.path.getmtime)
@@ -106,7 +125,12 @@ def main():
         if not pending:
             print("Queue empty - render more videos.")
             return
-        upload(pending[0], when, a.privacy, a.force)
+        if a.batch > 6:  # an upload can cost up to 1,600 of the default 10,000 daily quota units
+            print("Capping --batch at 6 (daily API quota). Run again tomorrow for the rest.")
+            a.batch = 6
+        for i, p in enumerate(pending[:a.batch]):
+            day = (dt.datetime.fromisoformat(when) + dt.timedelta(days=i)).isoformat() if when else None
+            upload(p, day, a.privacy, a.force)
     elif a.meta:
         upload(a.meta, when, a.privacy, a.force)
     else:

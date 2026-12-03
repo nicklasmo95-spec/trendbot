@@ -5,10 +5,12 @@ lydeffekter og ord-synkroniserede undertekster. Ingen stock-footage, ingen betal
 
 Claude-skillen ligger i `.claude/skills/faceless-shorts-generator/SKILL.md` — skriv `/faceless-shorts-generator <emne>`.
 
-## Installation (din PC)
+**Opsætning trin for trin: se [`SETUP.md`](SETUP.md).**
+
+## Installation (kort)
 ```bash
 pip install -r shorts/requirements.txt
-# ffmpeg skal være på PATH (Windows: winget install ffmpeg)
+# ffmpeg skal være på PATH (Mac: brew install ffmpeg)
 # valgfri offline-fallback-stemme: espeak-ng
 ```
 
@@ -29,12 +31,15 @@ python shorts/upload_youtube.py shorts/output/what-happens-if-you-never-sleep.js
 | `.claude/agents/short-reviewer.md` | QA-agent: teknik (50%) + indholdsbedømmelse (50%) → PUBLISH/FIX/REJECT + forventet performance |
 | `upload_youtube.py` | YouTube Data API-upload, enkelt eller daglig kø; blokerer alt der ikke er PUBLISH |
 | `track_performance.py` | Henter visninger efter 48 t → `performance_log.csv` → kalibrerer agentens forventninger |
+| `similarity.py` | Sammenligner nye videoer med alle tidligere (tekst, emne, hook, scener, frames, afslutning) → stopper gentagelser |
+| `monetization.py` | Fremskridt mod YPP + indtægtsestimat |
+| `compile_long.py` | Samler godkendte Shorts til én 16:9-video med kapitler (lange videoer betaler langt mere pr. visning) |
+| `channel.json` | Kanalens niche (stilarter, sprog) som QA'en tjekker mod |
+| `deploy/` | `setup_mac.sh`, `install_launchd.sh`, `setup_gcp.sh`, `daily_server.sh` |
 | `brand/` | Kanal "What If Wire": avatar, banner, vandmærke, kanaltekst (`make_brand.py` genskaber dem) |
 
 ## Flow
 idé → manuskript + faktatjek → `make_short.py` → `short-reviewer` (FIX-loop) → `upload_youtube.py --queue` → `track_performance.py`
 
-## Daglig automatisering (Windows)
-Task Scheduler → dagligt kl. 09:00 →
-`python C:\path\trendbot\shorts\upload_youtube.py --queue C:\path\output --publish-at 17:00`
-Hold 7-14 videoer i køen. Rendering af nye videoer kræver stadig et manuskript (Claude + skillen).
+## Automatisering
+Mac: `upload_youtube.py --queue shorts/output --publish-at 17:00 --batch 6` planlægger en uge frem. Server: `deploy/daily_server.sh` (se SETUP.md, del D).

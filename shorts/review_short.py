@@ -8,7 +8,8 @@ Writes:
   <slug>.review.md     human-readable report
   <slug>.sheet.png     contact sheet of key frames (hook frames + every 5 s) for visual review
 
-Scoring (100 points): Hook 25 · Pacing/retention 25 · Technical 20 · Visual 15 · Metadata/SEO 15.
+Scoring (raw 130 points, reported as /100): Hook 25 · Pacing 25 · Technical 20 · Visual 15 · Metadata 15 ·
+Originality 20 (similarity.py: too close to earlier videos = monetisation risk) · Monetisation readiness 10.
 Verdict: PUBLISH >= 80, FIX 65-79, REJECT < 65 or any hard fail.
 The performance tier is a heuristic until performance_log.csv has >= 10 uploads; then it is calibrated
 against your own channel's real views (see track_performance.py).
@@ -21,8 +22,12 @@ import re
 import statistics
 import subprocess
 
+import glob
+
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
+
+import similarity as SIM
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, "performance_log.csv")
@@ -216,7 +221,41 @@ def review(meta_path):
     sources = bool(re.search(r"source|kilde|\(\d{4}\)", desc, re.I))
     add("Metadata", "Sources cited", 3 if sources else 0, 3, str(sources))
 
-    score = round(sum(c["points"] for c in checks), 1)
+    # ---------- originality (20) - repetitive channels lose monetisation ----------
+    fp = SIM.fingerprint(meta, script) if script else None
+    sim = {"compared_with": 0, "flags": [], "hard": [], "originality": 1.0, "closest": {}}
+    if fp:
+        lib = SIM.load_library()
+        known = {x["slug"] for x in lib}
+        folder = os.path.dirname(os.path.abspath(meta_path))
+        for rp in glob.glob(os.path.join(folder, "*.review.json")):  # approved but not yet uploaded
+            other = json.load(open(rp, encoding="utf-8"))
+            ofp = other.get("fingerprint")
+            if ofp and ofp["slug"] not in known and other.get("final_verdict") == "PUBLISH":
+                lib.append(ofp)
+        sim = SIM.compare(fp, lib)
+        hard += sim["hard"]
+    add("Originality", "Different from earlier videos", 12 * sim["originality"], 12,
+        f"compared with {sim['compared_with']}; " + ("; ".join(sim["flags"]) or "no close matches"))
+    fat = sim.get("fatigue", {})
+    worst_fat = max([fat.get(k, 0) for k in ("same_hook", "same_cta", "same_structure")] + [0])
+    add("Originality", "No template fatigue", 8 * band(worst_fat, 0, 2, 3), 8,
+        f"hook/cta/structure repeats in last {fat.get('window', 0)}: {fat.get('same_hook', 0)}/"
+        f"{fat.get('same_cta', 0)}/{fat.get('same_structure', 0)}")
+
+    # ---------- monetisation readiness (10) ----------
+    ch = json.load(open(os.path.join(HERE, "channel.json"), encoding="utf-8"))
+    niche_ok = meta.get("style") in ch["styles"]
+    add("Monetisation", "Fits channel niche", 4 if niche_ok else 0, 4,
+        f"style '{meta.get('style')}' (channel styles: {', '.join(ch['styles'])})")
+    lang_ok = script.get("lang", "en") == ch["lang"]
+    add("Monetisation", "Channel language", 2 if lang_ok else 0, 2, f"{script.get('lang', 'en')} vs {ch['lang']}")
+    human = len(re.findall(r"\b(I|I'm|my|we|our|jeg|vi)\b", " ".join(s["text"] for s in scenes)))
+    add("Monetisation", "Own angle / commentary", min(human, 2) * 2, 4,
+        f"{human} first-person lines (an own voice or opinion is the best defence against 'inauthentic content')")
+
+    raw = sum(c["points"] for c in checks)
+    score = round(raw / sum(c["max"] for c in checks) * 100, 1)
     verdict = "REJECT" if hard else ("PUBLISH" if score >= 80 else "FIX" if score >= 65 else "REJECT")
     tier = ("High" if score >= 88 else "Medium" if score >= 78 else "Low")
     cats = {}
@@ -235,6 +274,7 @@ def review(meta_path):
         "fixes": [f"{c['check']}: {c['detail']}" for c in checks if c["points"] < c["max"] * 0.7],
         "contact_sheet": base + ".sheet.png",
         "agent_adjustment": 0, "agent_notes": "",
+        "similarity": sim, "fingerprint": fp,
     }
     json.dump(result, open(base + ".review.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     with open(base + ".review.md", "w", encoding="utf-8") as f:
@@ -244,6 +284,8 @@ def review(meta_path):
         f.write("| Category | Score |\n|---|---|\n" + "".join(f"| {k} | {v} |\n" for k, v in result["categories"].items()))
         f.write("\n| Check | Points | Detail |\n|---|---|---|\n")
         f.write("".join(f"| {c['check']} | {c['points']}/{c['max']} | {c['detail']} |\n" for c in checks))
+        if sim["flags"]:
+            f.write("\n## Similarity flags\n" + "".join(f"- {x}\n" for x in sim["flags"]))
         if result["fixes"]:
             f.write("\n## Fix list\n" + "".join(f"- {x}\n" for x in result["fixes"]))
     return result
