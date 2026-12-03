@@ -49,7 +49,7 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 4. Tilføj stilen til listen i Trin 1 i denne fil, og lav en `--preview` for at vise den.
 
 ## Trin 4: Publicering & automatisering
-Vælg den vej, der er sat op:
+Standard er **manuel upload i YouTube Studio** via søndagsrutinen nedenfor. API-vejene herunder er kun relevante, hvis brugeren senere sætter Google API op:
 - Kanal: **What If Wire** (`@whatifwire`) — se `shorts/brand/CHANNEL.md`. Hold dig til `deep_dive`/`inside_out` de første 30 videoer.
 - **Direkte (anbefalet):** `python shorts/upload_youtube.py <slug>.json` eller daglig kø:
   `python shorts/upload_youtube.py --queue <mappe> --publish-at 17:00` med `--batch 6` (planlægger en uge frem; se `shorts/SETUP.md`).
@@ -66,3 +66,13 @@ Når prompten siger "autonomous mode": spring bekræftelsen i Trin 1.5 over, men
 ## Indtjening
 - `python shorts/monetization.py` viser fremskridt mod YPP (500/3M og 1.000/10M Shorts-visninger på 90 dage).
 - Hver 8.-10. godkendte Short: foreslå en lang samlevideo med `python shorts/compile_long.py <metas> --title "..."` (8+ min).
+
+## Søndagsrutine (manuel upload, ingen API) — standard
+Når brugeren skriver "søndag", "ugens videoer" eller lignende, så kør i denne rækkefølge:
+1. `python shorts/weekly.py status`. For hver video under "uploaded, waiting for views": spørg brugeren om visninger, likes og kommentarer fra YouTube Studio (Analytics → video → de første 48 timer), og log dem med `python shorts/weekly.py views <slug> <views> <likes> <comments>`.
+2. Kort læring: hvis loggen har ≥ 5 videoer, vis de 2 bedste og de 2 dårligste og hvad de har til fælles (emne, hook, længde). Brug det ved emnevalget.
+3. Lav 7 nye Shorts (Trin 1-2b). Hvert manuskript skal godkendes af brugeren, og hver video skal have PUBLISH fra `short-reviewer`.
+4. `python shorts/weekly.py plan --start <mandag>` → åbn `shorts/output/UPLOAD_PLAN.md` for brugeren (`open`). Brugeren uploader og planlægger i YouTube Studio.
+5. Når brugeren siger, at det er uploadet: `python shorts/weekly.py uploaded <slug> ...` (lægger videoerne i kopi-tjekkets historik).
+6. `git add shorts/library.jsonl shorts/performance_log.csv && git commit -m "Uge <n>" && git push`.
+Hver 8.-10. upload: foreslå en lang samlevideo (`compile_long.py`). Ved milepæle: `python shorts/monetization.py --subs <n> --shorts-views-90d <n>` med tal fra Studio.

@@ -32,6 +32,7 @@ python shorts/upload_youtube.py shorts/output/what-happens-if-you-never-sleep.js
 | `upload_youtube.py` | YouTube Data API-upload, enkelt eller daglig kø; blokerer alt der ikke er PUBLISH |
 | `track_performance.py` | Henter visninger efter 48 t → `performance_log.csv` → kalibrerer agentens forventninger |
 | `similarity.py` | Sammenligner nye videoer med alle tidligere (tekst, emne, hook, scener, frames, afslutning) → stopper gentagelser |
+| `weekly.py` | Søndagsrutine uden API: status, upload-plan til Studio, markér uploadet, log visninger |
 | `monetization.py` | Fremskridt mod YPP + indtægtsestimat |
 | `compile_long.py` | Samler godkendte Shorts til én 16:9-video med kapitler (lange videoer betaler langt mere pr. visning) |
 | `channel.json` | Kanalens niche (stilarter, sprog) som QA'en tjekker mod |

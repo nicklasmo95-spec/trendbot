@@ -1,6 +1,8 @@
 # Opsætning: Mac først, Google Cloud senere
 
-Anbefalet rækkefølge: **Mac i de første 30 videoer** (du godkender hvert manuskript og lærer, hvad der virker), og **Google Cloud-serveren bagefter**, når formatet er bevist og Google har godkendt dit API-projekt.
+Valgt opsætning: **Mac + manuel upload hver søndag** (del A, B1 og C). Del B2-B4 og D er valgfri udvidelser til senere.
+
+Oprindelig anbefaling: **Mac i de første 30 videoer** (du godkender hvert manuskript og lærer, hvad der virker), og **Google Cloud-serveren bagefter**, når formatet er bevist og Google har godkendt dit API-projekt.
 
 Samlet tid første gang: ca. 1,5 time. Derefter ca. 1 time om ugen.
 
@@ -40,7 +42,7 @@ Log ind med din Claude-konto. Skill og agent loades automatisk fra `.claude/` i 
 
 ---
 
-## B. YouTube-kanal og Google API (én gang, ~45 min)
+## B. YouTube-kanal (én gang, ~15 min). B2-B4 er valgfrie og springes over ved manuel upload
 
 **B1. Kanalen**
 1. Opret kanalen som **brand-konto under din eksisterende Google-konto** (samme som dine andre kanaler): på computer gå til youtube.com/channel_switcher → *Opret en kanal* → navn **What If Wire**. Lav ikke en ny Gmail.
@@ -49,7 +51,7 @@ Log ind med din Claude-konto. Skill og agent loades automatisk fra `.claude/` i 
 4. *Indstillinger → Kanal → Avancerede*: målgruppe "Ikke for børn".
 5. Bekræft kanalen med telefonnummer (youtube.com/verify). Det kræves for at uploade videoer over 15 min og for brugerdefinerede thumbnails.
 
-**B2. Google Cloud-projekt til upload** (console.cloud.google.com, log ind med din almindelige Gmail; den ejer brand-kontoen)
+**B2. (Valgfrit, senere) Google Cloud-projekt til automatisk upload** (console.cloud.google.com, log ind med din almindelige Gmail; den ejer brand-kontoen)
 1. Opret et nyt projekt: `whatifwire-uploader`. Brug et separat projekt, ikke din eksisterende server, så det er nemt at holde styr på.
 2. *APIs & Services → Library*: slå **YouTube Data API v3** og **YouTube Analytics API** til.
 3. *OAuth consent screen*: User type **External**, appnavn "What If Wire uploader", din e-mail. Tilføj dig selv under *Test users*.
@@ -65,7 +67,7 @@ Log ind med din Claude-konto. Skill og agent loades automatisk fra `.claude/` i 
 **B3. Søg om API-audit.** Indtil Google har godkendt projektet, bliver alle API-uploads låst som *private*. Søg via Googles formular "YouTube API Services – Audit and Quota Extension". Svar ærligt: personligt værktøj til at uploade din egen kanals videoer. Det tager typisk et par uger.
 **Indtil da:** upload manuelt i YouTube Studio (se C4). Det tager 10-15 min om ugen.
 
-**B4. Daglig statistik på Mac'en**
+**B4. (Valgfrit, kræver B2) Daglig statistik på Mac'en**
 ```bash
 bash shorts/deploy/install_launchd.sh
 ```
@@ -73,22 +75,18 @@ Kl. 09:15 hver dag hentes visninger (`performance_log.csv`), og din YPP-status s
 
 ---
 
-## C. Ugerytme (søndag, ~1 time)
+## C. Søndagsrutine (~1 time, manuel upload)
 
-1. `cd ~/Projects/whatifwire && claude`
-2. *"Lav 7 Shorts til næste uge med faceless-shorts-generator. Variér hooks og scenetyper."* Godkend hvert manuskript (Ja), eller ret det.
-3. Claude renderer og kører **short-reviewer** på hver video. Kun `PUBLISH` må gå videre. FIX bliver rettet og renderet igen. REJECT bliver droppet, især videoer flagget som kopi.
-4. Upload:
-   - **Efter audit:** `python shorts/upload_youtube.py --queue shorts/output --publish-at 17:00 --batch 6`. Det planlægger 6 dage frem. API-kvoten tillader ca. 6 uploads om dagen, så den 7. kører du mandag.
-   - **Før audit:** YouTube Studio → *Opret → Upload videoer* → træk de godkendte `.mp4`-filer ind → kopiér titel og beskrivelse fra hver `<slug>.json` → *Planlæg*: én pr. dag kl. 17:00.
-5. Efter hver 8.-10. godkendte Short laver du en lang samlevideo:
-   ```bash
-   python shorts/compile_long.py shorts/output/a.json shorts/output/b.json ... --title "10 Things Your Body Does Without Asking"
-   ```
-   Upload den som almindelig video. Indtal gerne en kort intro med din egen stemme.
-6. `git add shorts/library.jsonl shorts/performance_log.csv && git commit -m "Uge X" && git push`. Så kender serveren historikken, når den overtager.
+1. `cd ~/Projects/whatifwire && git pull && claude`
+2. Skriv: **"Søndag: kør ugens rutine."** Claude følger rutinen i skill'en:
+   - beder dig om visningstallene for sidste uges videoer (YouTube Studio → Analytics → hver video, de første 48 timer) og logger dem,
+   - viser hvad der virkede, og hvad der ikke gjorde,
+   - laver 7 nye manuskripter, som du godkender. Hver video renderes og testes af `short-reviewer`, og kun PUBLISH går videre,
+   - åbner `shorts/output/UPLOAD_PLAN.md` med titel, beskrivelse, tags og dato for hver video.
+3. **YouTube Studio → Opret → Upload videoer**: træk de 7 filer ind. For hver video: kopiér titel og beskrivelse fra planen, vælg **Planlæg** og den dato, der står i planen, kl. 17:00.
+4. Skriv til Claude: **"Uploadet."** Den lægger videoerne i kopi-tjekkets historik og pusher til GitHub.
 
----
+Hver 8.-10. upload foreslår Claude en lang samlevideo, som du uploader på samme måde.
 
 ## D. Google Cloud-serveren (senere, ~30 min)
 
