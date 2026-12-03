@@ -21,10 +21,10 @@ import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"]
 
 
-def service():
+def service(readonly=False):
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
@@ -43,9 +43,24 @@ def service():
     return build("youtube", "v3", credentials=creds)
 
 
-def upload(meta_path, publish_at=None, privacy="public"):
+def review_gate(meta_path):
+    """Only videos the short-reviewer agent marked PUBLISH may go out."""
+    rp = os.path.splitext(meta_path)[0] + ".review.json"
+    if not os.path.exists(rp):
+        return False, "no review - run the short-reviewer agent first"
+    r = json.load(open(rp, encoding="utf-8"))
+    v = r.get("final_verdict")
+    if v is None:
+        return False, f"only the automatic check exists ({r.get('verdict')}); agent review missing"
+    return v == "PUBLISH", f"agent verdict {v} (final {r.get('final_score')})"
+
+
+def upload(meta_path, publish_at=None, privacy="public", force=False):
     from googleapiclient.http import MediaFileUpload
 
+    ok, why = review_gate(meta_path)
+    if not ok and not force:
+        raise SystemExit(f"Blocked: {why}. Use --force to override.")
     meta = json.load(open(meta_path, encoding="utf-8"))
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
     if publish_at:  # scheduled publishing requires private + publishAt
@@ -81,17 +96,19 @@ def main():
     ap.add_argument("--queue", help="folder: upload the oldest video not yet uploaded")
     ap.add_argument("--publish-at", help="HH:MM local time to schedule the video")
     ap.add_argument("--privacy", default="public", choices=["public", "unlisted", "private"])
+    ap.add_argument("--force", action="store_true", help="skip the review gate")
     a = ap.parse_args()
     when = next_publish_time(a.publish_at) if a.publish_at else None
     if a.queue:
         pending = [p for p in sorted(glob.glob(os.path.join(a.queue, "*.json")), key=os.path.getmtime)
-                   if "youtube_id" not in json.load(open(p, encoding="utf-8"))]
+                   if not p.endswith(".review.json") and "youtube_id" not in json.load(open(p, encoding="utf-8"))
+                   and (a.force or review_gate(p)[0])]
         if not pending:
             print("Queue empty - render more videos.")
             return
-        upload(pending[0], when, a.privacy)
+        upload(pending[0], when, a.privacy, a.force)
     elif a.meta:
-        upload(a.meta, when, a.privacy)
+        upload(a.meta, when, a.privacy, a.force)
     else:
         ap.error("give a metadata JSON or --queue FOLDER")
 

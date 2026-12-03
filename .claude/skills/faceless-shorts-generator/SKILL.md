@@ -36,6 +36,12 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
    - Hvis log siger `TTS: espeak`, var edge-tts ikke tilgængelig (intet internet) — stemmen er robotagtig. Sig det til brugeren; upload ikke en espeak-version.
    - Over 60 sek → forkort manuskriptet og render igen.
 
+## Trin 2b: QA-test (obligatorisk før upload)
+1. Kald subagenten **`short-reviewer`** med stien til `<slug>.json`. Den kører `shorts/review_short.py`, ser key frames, bedømmer indholdet og skriver `final_verdict` i `<slug>.review.json`.
+2. **FIX** → ret script-JSON efter agentens rettelser, render igen, review igen (maks. 2 runder). **REJECT** → dropp emnet eller skriv et nyt hook.
+3. Vis brugeren: verdict, final score, forventet performance og top-3 rettelser.
+`upload_youtube.py` nægter at uploade uden `final_verdict: PUBLISH`.
+
 ## Trin 3: Ny stil fra screenshots
 1. Analysér farvepalet, stregtykkelse, baggrund, typografi og animationsrytme i de uploadede billeder.
 2. Tilføj en ny nøgle i `STYLES` i `shorts/styles.py` (samme felter som de eksisterende).
@@ -44,6 +50,8 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 
 ## Trin 4: Publicering & automatisering
 Vælg den vej, der er sat op:
+- Kanal: **What If Wire** (`@whatifwire`) — se `shorts/brand/CHANNEL.md`. Hold dig til `deep_dive`/`inside_out` de første 30 videoer.
 - **Direkte (anbefalet):** `python shorts/upload_youtube.py <slug>.json` eller daglig kø:
   `python shorts/upload_youtube.py --queue <mappe> --publish-at 17:00` (kør via Windows Task Scheduler / cron).
 - **Zapier + Google Drive:** render med `--out` = Google Drive-synkmappen (fx `Videos to backup`). Hvis Google Drive- og Zapier YouTube-connectors er tilsluttet sessionen: find filen, hent delbart link, og kald Zapier YouTube "Upload Video" med titel/beskrivelse/tags fra `<slug>.json`. Er connectors ikke tilsluttet, sig det — lad være med at lade som om uploaden er sket.
+- **Læring:** kør `python shorts/track_performance.py` dagligt. Efter 10 uploads kalibrerer `short-reviewer` sine forventninger mod kanalens egne visningstal.

@@ -116,7 +116,7 @@ def draw_captions(img, chunks, t, S):
     space = f.getlength(" ") * 1.8
     widths = [f.getlength(w) for w in words]
     total = sum(widths) + space * (len(words) - 1)
-    scale = min(1.0, 960 / total) if total else 1
+    scale = min(1.0, 840 / total)  # keep clear of the right-hand action rail if total else 1
     x = V.CX - total * scale / 2
     cur_i = max([i for i, w in enumerate(active) if w[1] <= t] or [0])
     for i, (w_txt, wd, (_, ws, we)) in enumerate(zip(words, widths, active)):
@@ -269,7 +269,7 @@ def main():
     ff = subprocess.Popen([
         "ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{V.W}x{V.H}",
         "-r", str(FPS), "-i", "-", "-i", audio, "-c:v", "libx264", "-preset", "medium", "-crf", "20",
-        "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4],
+        "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-13:TP=-1.5:LRA=11", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", mp4],
         stdin=subprocess.PIPE)
     with Pool(args.workers, initializer=_init, initargs=(job,)) as pool:
         for i, buf in enumerate(pool.imap(render_frame, range(n), chunksize=8)):
@@ -289,6 +289,11 @@ def main():
         "tags": yt.get("tags", []),
         "duration_s": round(total, 2),
         "tts_engine": sorted(engines),
+        "script": os.path.abspath(args.script),
+        "style": style,
+        "scenes": [{"start": round(s["start"], 2), "dur": round(s["dur"], 2), "type": s["visual"].get("type"),
+                    "text": sc["text"]} for s, sc in zip(scenes, spec["scenes"])],
+        "words": len(all_words),
     }
     with open(os.path.join(args.out, f"{slug}.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)
