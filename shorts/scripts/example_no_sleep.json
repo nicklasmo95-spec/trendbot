@@ -5,29 +5,128 @@
   "voice": "en-US-AndrewNeural",
   "rate": "+8%",
   "scenes": [
-    {"text": "What happens to your brain if you just... stop sleeping?",
-     "visual": {"type": "title", "headline": "What if you never slept?", "icon": "brain"}},
-    {"text": "In 1964, a seventeen-year-old named Randy Gardner stayed awake for eleven days straight.",
-     "visual": {"type": "counter", "from": 0, "to": 264, "suffix": "h", "label": "Randy Gardner, 1964"}},
-    {"text": "After seventeen hours awake, your reaction time already looks like someone who's been drinking.",
-     "visual": {"type": "icon", "icon": "clock", "label": "17 hours awake"}},
-    {"text": "At twenty-four hours, it's comparable to being over the legal driving limit in most countries.",
-     "visual": {"type": "bars", "title": "Impairment vs. alcohol",
-                "items": [{"label": "Rested", "value": 0, "display": "0.00%"},
-                          {"label": "17h", "value": 5, "display": "0.05%"},
-                          {"label": "24h", "value": 10, "display": "0.10%", "highlight": true}]}},
-    {"text": "Then come microsleeps. Your brain shuts off for a few seconds, and you don't even notice.",
-     "visual": {"type": "icon", "icon": "eye", "label": "Microsleeps"}},
-    {"text": "In studies on mice, sleep is when the brain flushes out waste. Skip it, and the cleanup stalls.",
-     "visual": {"type": "xray", "organ": "brain", "label": "Waste clearance"}},
-    {"text": "Gardner lost focus, memory, and his mood swung wildly. Guinness no longer even accepts this record. It's too dangerous.",
-     "visual": {"type": "icon", "icon": "warning", "label": "Record banned"}},
-    {"text": "So tonight, go to bed. Your brain is literally taking out the trash. Follow for more.",
-     "visual": {"type": "icon", "icon": "moon", "label": "Sleep = brain cleanup"}}
+    {
+      "text": "What breaks first when you stay awake for 264 hours?",
+      "visual": {
+        "type": "title",
+        "headline": "264 hours awake?",
+        "icon": "brain"
+      }
+    },
+    {
+      "text": "A 17-year-old named Randy Gardner did it in winter 1963. And the damage started way earlier than day eleven.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 264,
+        "suffix": "h",
+        "label": "Randy Gardner, 1963–64"
+      }
+    },
+    {
+      "text": "Your reaction time breaks first. After seventeen hours awake, it already looks like someone who's been drinking.",
+      "visual": {
+        "type": "icon",
+        "icon": "clock",
+        "label": "17 hours awake"
+      }
+    },
+    {
+      "text": "At twenty-four hours, it's comparable to being over the legal driving limit in most countries.",
+      "visual": {
+        "type": "bars",
+        "title": "Impairment vs. alcohol",
+        "items": [
+          {
+            "label": "Rested",
+            "value": 0,
+            "display": "0.00%"
+          },
+          {
+            "label": "17h",
+            "value": 5,
+            "display": "0.05%"
+          },
+          {
+            "label": "24h",
+            "value": 10,
+            "display": "0.10%",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "Then come microsleeps. Your brain shuts off for a few seconds,",
+      "visual": {
+        "type": "icon",
+        "icon": "eye",
+        "label": "Microsleeps"
+      }
+    },
+    {
+      "text": "and you don't even notice it happening.",
+      "visual": {
+        "type": "icon",
+        "icon": "question",
+        "label": "Blackouts you can't feel"
+      }
+    },
+    {
+      "text": "In mice, sleep is when the brain flushes out waste. Skip it, and the cleanup stalls.",
+      "visual": {
+        "type": "xray",
+        "organ": "brain",
+        "label": "Waste clearance (mice)"
+      }
+    },
+    {
+      "text": "Gardner lost focus, memory, and his mood swung wildly.",
+      "visual": {
+        "type": "list",
+        "title": "What Gardner lost",
+        "items": [
+          "Focus",
+          "Memory",
+          "Mood control"
+        ]
+      }
+    },
+    {
+      "text": "Guinness stopped accepting sleep-deprivation records in the late nineties. Too dangerous.",
+      "visual": {
+        "type": "icon",
+        "icon": "warning",
+        "label": "Banned: too dangerous"
+      }
+    },
+    {
+      "text": "Here's what I think most people miss: a weekend lie-in doesn't undo a week of short nights.",
+      "visual": {
+        "type": "title",
+        "headline": "No full catch-up",
+        "icon": "clock"
+      }
+    },
+    {
+      "text": "So my advice? Go to bed. In mice, that's literally the brain taking out the trash. Follow for more.",
+      "visual": {
+        "type": "icon",
+        "icon": "moon",
+        "label": "Sleep = brain cleanup"
+      }
+    }
   ],
   "youtube": {
     "title": "What Happens If You Never Sleep? 🧠 #Shorts",
-    "description": "A teenager stayed awake for 11 days in 1964. Here's what sleep deprivation does to your brain, hour by hour.\n\nSources: Dawson & Reid (1997) Nature; Williamson & Feyer (2000) Occup Environ Med; Xie et al. (2013) Science.\n\n#Shorts #science #sleep #brain",
-    "tags": ["Shorts", "sleep deprivation", "brain", "science facts", "Randy Gardner", "what if"]
+    "description": "A teenager stayed awake for 264 hours in 1963–64. Here's what sleep deprivation does to your brain, hour by hour.\n\nSources: Dawson & Reid (1997) Nature; Williamson & Feyer (2000) Occup Environ Med; Xie et al. (2013) Science; Depner et al. (2019) Current Biology; Guinness World Records (2023), \"What's the limit to how long a human can stay awake?\".\n\n#Shorts #science #sleep #brain",
+    "tags": [
+      "Shorts",
+      "sleep deprivation",
+      "brain",
+      "science facts",
+      "Randy Gardner",
+      "what if"
+    ]
   }
 }
