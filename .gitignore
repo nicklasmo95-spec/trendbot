@@ -10,3 +10,8 @@ equity.csv
 research/*.csv
 research/*.json
 .env
+
+# shorts generator
+shorts/output/
+shorts/client_secret.json
+shorts/token.json

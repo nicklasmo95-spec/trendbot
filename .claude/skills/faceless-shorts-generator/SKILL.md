@@ -1,0 +1,49 @@
+---
+name: faceless-shorts-generator
+description: Skaber komplette "faceless" YouTube Shorts (manuskript, visuel shotlist, 2D-kodeanimationer, voiceover og ord-synkroniserede undertekster) og kan automatisere daglig upload til YouTube. Brug ved /faceless-shorts, eller når brugeren beder om en Short/video.
+---
+
+# Faceless YouTube Shorts Generator
+
+Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSON i `shorts/scripts/`.
+
+## Trin 1: Planlægning & faktatjek
+1. Hvis brugeren ikke har valgt stil, foreslå én ud fra emnet (nøglen i parentes er `style` i JSON):
+   - **Deep Dive** (`deep_dive`): "Hvad sker der hvis..." videnskab og krop.
+   - **Night File** (`night_file`): uløste mysterier og true crime.
+   - **Inside Out** (`inside_out`): flade 2D røntgen-/anatomiforklaringer.
+   - **Stick Story** (`stick_story`): tændstikmand-overlevelse ("Hvad ville du gøre?").
+   - **Paper Atlas** (`paper_atlas`): historie med papir-udklip og kort.
+2. Skriv manuskriptet: 45-55 sek (ca. 110-140 ord), højt tempo, hook i første sætning, CTA til sidst.
+3. Shotlist: én scene pr. sætning/beat. Vælg for hver scene en `visual`-type:
+   `title` (headline, icon, sub) · `counter` (from, to, prefix, suffix, decimals, label) ·
+   `icon` (icon, label) · `bars` (title, items[{label, value, display, highlight}]) ·
+   `list` (title, items[]) · `stick` (pose: stand|run|think|fall|celebrate|scared, bubble, icon, label) ·
+   `map` (points[[x,y] 0-1], names[], seed, label) · `xray` (organ: brain|heart|lungs|stomach|eye, label).
+   Ikoner: heart, brain, lungs, skull, clock, globe, eye, warning, moon, magnifier, question.
+4. Faktatjek hver påstand (brug websøgning). Markér usikre påstande og omformulér dem. Kildeangivelse i YouTube-beskrivelsen.
+5. Vis manuskript + shotlist + faktatjek som en tabel, og spørg: *"Skal jeg bygge videoen ud fra denne plan? (Svar 'Ja' for at starte)"*
+
+## Trin 2: Produktion (når brugeren svarer Ja)
+1. Gem planen som `shorts/scripts/<slug>.json` i samme format som `shorts/scripts/example_no_sleep.json`
+   (title, style, lang, voice, rate, scenes[{text, visual}], youtube{title, description, tags}).
+   - Engelsk stemme: `en-US-AndrewNeural` (eller `en-US-GuyNeural`). Dansk: `da-DK-JeppeNeural`, `"lang": "da"`.
+   - YouTube-titel ≤ 100 tegn, inkl. `#Shorts`; 3-5 hashtags i beskrivelsen.
+2. Hurtig kontrol: `python shorts/make_short.py shorts/scripts/<slug>.json --preview` → se PNG-kontaktarket og ret overlap.
+3. Render: `python shorts/make_short.py shorts/scripts/<slug>.json --out <mappe>`
+   - Output: `<slug>.mp4` (1080x1920, 30 fps, H.264/AAC) + `<slug>.json` (upload-metadata).
+   - Undertekster er ord-synkroniserede og centreret (y≈1300) med highlight på det aktuelle ord.
+   - Hvis log siger `TTS: espeak`, var edge-tts ikke tilgængelig (intet internet) — stemmen er robotagtig. Sig det til brugeren; upload ikke en espeak-version.
+   - Over 60 sek → forkort manuskriptet og render igen.
+
+## Trin 3: Ny stil fra screenshots
+1. Analysér farvepalet, stregtykkelse, baggrund, typografi og animationsrytme i de uploadede billeder.
+2. Tilføj en ny nøgle i `STYLES` i `shorts/styles.py` (samme felter som de eksisterende).
+3. Hvis stilen kræver en ny figur/ikon, tilføj en tegnefunktion i `shorts/visuals.py` (`ICONS` eller `VISUALS`). Design en **original** figur — kopiér aldrig beskyttede figurer.
+4. Tilføj stilen til listen i Trin 1 i denne fil, og lav en `--preview` for at vise den.
+
+## Trin 4: Publicering & automatisering
+Vælg den vej, der er sat op:
+- **Direkte (anbefalet):** `python shorts/upload_youtube.py <slug>.json` eller daglig kø:
+  `python shorts/upload_youtube.py --queue <mappe> --publish-at 17:00` (kør via Windows Task Scheduler / cron).
+- **Zapier + Google Drive:** render med `--out` = Google Drive-synkmappen (fx `Videos to backup`). Hvis Google Drive- og Zapier YouTube-connectors er tilsluttet sessionen: find filen, hent delbart link, og kald Zapier YouTube "Upload Video" med titel/beskrivelse/tags fra `<slug>.json`. Er connectors ikke tilsluttet, sig det — lad være med at lade som om uploaden er sket.

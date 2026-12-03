@@ -1,0 +1,86 @@
+"""Voiceover with word timings.
+
+Engine order: edge-tts (natural neural voices, needs internet) -> espeak-ng (offline, robotic).
+Each returns (wav_path, duration_s, [(word, start_s, end_s), ...]).
+"""
+import asyncio
+import json
+import re
+import shutil
+import subprocess
+
+SR = 48000
+
+
+def _ffprobe_duration(path):
+    out = subprocess.check_output([
+        "ffprobe", "-v", "error", "-show_entries", "format=duration",
+        "-of", "json", path])
+    return float(json.loads(out)["format"]["duration"])
+
+
+def _to_wav(src, dst):
+    subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", src,
+                           "-ac", "1", "-ar", str(SR), dst])
+
+
+def _estimate_words(text, duration, lead=0.05):
+    """Spread words over the clip proportional to their length (fallback timing)."""
+    words = text.split()
+    weights = [len(re.sub(r"\W", "", w)) + 2 for w in words]
+    total = sum(weights) or 1
+    span = max(duration - lead * 2, 0.1)
+    t, out = lead, []
+    for w, k in zip(words, weights):
+        d = span * k / total
+        out.append((w, t, t + d))
+        t += d
+    return out
+
+
+async def _edge(text, voice, rate, mp3_path):
+    import edge_tts
+    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    words = []
+    with open(mp3_path, "wb") as f:
+        async for chunk in comm.stream():
+            if chunk["type"] == "audio":
+                f.write(chunk["data"])
+            elif chunk["type"] == "WordBoundary":
+                s = chunk["offset"] / 1e7
+                words.append((chunk["text"], s, s + chunk["duration"] / 1e7))
+    return words
+
+
+def _attach_punctuation(text, words):
+    """edge-tts drops punctuation from boundary words; map back to script tokens when counts match."""
+    tokens = text.split()
+    if len(tokens) == len(words):
+        return [(tok, s, e) for tok, (_, s, e) in zip(tokens, words)]
+    return words
+
+
+def synth(text, out_base, voice="en-US-AndrewNeural", rate="+8%", engine="auto", lang="en"):
+    wav = out_base + ".wav"
+    if engine in ("auto", "edge"):
+        try:
+            mp3 = out_base + ".mp3"
+            words = asyncio.run(_edge(text, voice, rate, mp3))
+            _to_wav(mp3, wav)
+            dur = _ffprobe_duration(wav)
+            if not words:
+                words = _estimate_words(text, dur)
+            return wav, dur, _attach_punctuation(text, words), "edge"
+        except Exception as e:  # network blocked, voice missing, etc.
+            if engine == "edge":
+                raise
+            print(f"  edge-tts unavailable ({type(e).__name__}); falling back to espeak-ng")
+    if not shutil.which("espeak-ng"):
+        raise RuntimeError("No TTS available: install edge-tts (online) or espeak-ng (offline)")
+    raw = out_base + ".espeak.wav"
+    espeak_voice = {"en": "en-us", "da": "da"}.get(lang, lang)
+    speed = 170 if rate.startswith("+") else 160
+    subprocess.check_call(["espeak-ng", "-v", espeak_voice, "-s", str(speed), "-w", raw, text])
+    _to_wav(raw, wav)
+    dur = _ffprobe_duration(wav)
+    return wav, dur, _estimate_words(text, dur), "espeak"
