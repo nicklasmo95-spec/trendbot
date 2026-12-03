@@ -229,7 +229,7 @@ def main():
     for i, sc in enumerate(spec["scenes"]):
         print(f"TTS {i + 1}/{len(spec['scenes'])}: {sc['text'][:60]}")
         wav, dur, words, eng = synth(sc["text"], os.path.join(tmp, f"s{i}"),
-                                     voice=spec.get("voice", "en-US-AndrewNeural"),
+                                     voice=spec.get("voice", "en-US-AndrewMultilingualNeural"),
                                      rate=spec.get("rate", "+8%"), engine=args.tts, lang=spec.get("lang", "en"))
         engines.add(eng)
         scene_audio.append((wav, t))

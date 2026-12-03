@@ -80,11 +80,11 @@ def _attach_punctuation(text, words):
     return words
 
 
-def synth(text, out_base, voice="en-US-AndrewNeural", rate="+8%", engine="auto", lang="en"):
+def synth(text, out_base, voice="en-US-AndrewMultilingualNeural", rate="+8%", engine="auto", lang="en"):
     wav = out_base + ".wav"
     if engine in ("auto", "edge"):
         # Microsoft's service sometimes drops a voice or rate-limits briefly: retry, then try similar voices.
-        backups = {"en": ["en-US-GuyNeural", "en-US-ChristopherNeural", "en-US-BrianNeural"],
+        backups = {"en": ["en-US-AndrewNeural", "en-US-GuyNeural", "en-US-ChristopherNeural", "en-US-BrianNeural"],
                    "da": ["da-DK-ChristelNeural"]}.get(lang, [])
         last = None
         offline = False

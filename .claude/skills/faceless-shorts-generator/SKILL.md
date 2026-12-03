@@ -27,7 +27,7 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 ## Trin 2: Produktion (når brugeren svarer Ja)
 1. Gem planen som `shorts/scripts/<slug>.json` i samme format som `shorts/scripts/example_no_sleep.json`
    (title, style, lang, voice, rate, scenes[{text, visual}], youtube{title, description, tags}).
-   - Engelsk stemme: `en-US-AndrewNeural` (eller `en-US-GuyNeural`). Dansk: `da-DK-JeppeNeural`, `"lang": "da"`.
+   - Engelsk stemme: `en-US-AndrewMultilingualNeural` (standard; reserve: `en-US-AndrewNeural`). Dansk: `da-DK-JeppeNeural`, `"lang": "da"`.
    - YouTube-titel ≤ 100 tegn, inkl. `#Shorts`; 3-5 hashtags i beskrivelsen.
 2. Hurtig kontrol: `python shorts/make_short.py shorts/scripts/<slug>.json --preview` → se PNG-kontaktarket og ret overlap.
 3. Render: `python shorts/make_short.py shorts/scripts/<slug>.json --out <mappe>`
