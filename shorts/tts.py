@@ -8,6 +8,7 @@ import json
 import re
 import shutil
 import subprocess
+import time
 
 SR = 48000
 
@@ -63,18 +64,35 @@ def _attach_punctuation(text, words):
 def synth(text, out_base, voice="en-US-AndrewNeural", rate="+8%", engine="auto", lang="en"):
     wav = out_base + ".wav"
     if engine in ("auto", "edge"):
-        try:
-            mp3 = out_base + ".mp3"
-            words = asyncio.run(_edge(text, voice, rate, mp3))
-            _to_wav(mp3, wav)
-            dur = _ffprobe_duration(wav)
-            if not words:
-                words = _estimate_words(text, dur)
-            return wav, dur, _attach_punctuation(text, words), "edge"
-        except Exception as e:  # network blocked, voice missing, etc.
-            if engine == "edge":
-                raise
-            print(f"  edge-tts unavailable ({type(e).__name__}); falling back to espeak-ng")
+        # Microsoft's service sometimes drops a voice or rate-limits briefly: retry, then try similar voices.
+        backups = {"en": ["en-US-GuyNeural", "en-US-ChristopherNeural", "en-US-BrianNeural"],
+                   "da": ["da-DK-ChristelNeural"]}.get(lang, [])
+        last = None
+        offline = False
+        for v in [voice] + [b for b in backups if b != voice]:
+            if offline:
+                break
+            for attempt in range(3):
+                try:
+                    mp3 = out_base + ".mp3"
+                    words = asyncio.run(_edge(text, v, rate, mp3))
+                    _to_wav(mp3, wav)
+                    dur = _ffprobe_duration(wav)
+                    if not words:
+                        words = _estimate_words(text, dur)
+                    if v != voice:
+                        print(f"  note: used backup voice {v}")
+                    return wav, dur, _attach_punctuation(text, words), "edge"
+                except Exception as e:  # network blocked, voice missing, service hiccup
+                    last = e
+                    print(f"  edge-tts {v} attempt {attempt + 1} failed: {type(e).__name__}")
+                    if "Connector" in type(e).__name__ or "DNS" in type(e).__name__:
+                        offline = True  # no internet at all: retrying won't help
+                        break
+                    time.sleep(2 * (attempt + 1))
+        if engine == "edge":
+            raise RuntimeError(f"edge-tts failed for all voices ({last}). Run: pip install -U edge-tts") from last
+        print(f"  edge-tts unavailable ({type(last).__name__}); falling back to espeak-ng")
     if not shutil.which("espeak-ng"):
         raise RuntimeError("No TTS available: install edge-tts (online) or espeak-ng (offline)")
     raw = out_base + ".espeak.wav"

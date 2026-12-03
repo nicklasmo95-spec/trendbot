@@ -1,6 +1,6 @@
 pillow>=10
 numpy>=1.26
-edge-tts>=7
+edge-tts>=7.2
 # only for upload_youtube.py:
 google-api-python-client
 google-auth-oauthlib
