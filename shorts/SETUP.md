@@ -43,13 +43,13 @@ Log ind med din Claude-konto. Skill og agent loades automatisk fra `.claude/` i 
 ## B. YouTube-kanal og Google API (én gang, ~45 min)
 
 **B1. Kanalen**
-1. youtube.com → profilbillede → *Opret en kanal* → navn **What If Wire**.
+1. Opret kanalen som **brand-konto under din eksisterende Google-konto** (samme som dine andre kanaler): på computer gå til youtube.com/channel_switcher → *Opret en kanal* → navn **What If Wire**. Lav ikke en ny Gmail.
 2. YouTube Studio → *Tilpasning* → *Grundlæggende info*: handle **@whatifwire**, beskrivelse fra `shorts/brand/CHANNEL.md`.
 3. *Branding*: `shorts/brand/avatar.png`, `banner.png` og `watermark.png`.
 4. *Indstillinger → Kanal → Avancerede*: målgruppe "Ikke for børn".
 5. Bekræft kanalen med telefonnummer (youtube.com/verify). Det kræves for at uploade videoer over 15 min og for brugerdefinerede thumbnails.
 
-**B2. Google Cloud-projekt til upload** (console.cloud.google.com, log ind med den Google-konto, der ejer kanalen)
+**B2. Google Cloud-projekt til upload** (console.cloud.google.com, log ind med din almindelige Gmail; den ejer brand-kontoen)
 1. Opret et nyt projekt: `whatifwire-uploader`. Brug et separat projekt, ikke din eksisterende server, så det er nemt at holde styr på.
 2. *APIs & Services → Library*: slå **YouTube Data API v3** og **YouTube Analytics API** til.
 3. *OAuth consent screen*: User type **External**, appnavn "What If Wire uploader", din e-mail. Tilføj dig selv under *Test users*.
@@ -58,7 +58,7 @@ Log ind med din Claude-konto. Skill og agent loades automatisk fra `.claude/` i 
 6. Log ind én gang:
    ```bash
    source .venv/bin/activate
-   python shorts/upload_youtube.py --auth-only     # browser åbner → vælg kanal-kontoen → tillad
+   python shorts/upload_youtube.py --auth-only     # browser åbner → vælg din Gmail → vælg kanalen **What If Wire** på listen → tillad
    ```
    Nu findes `shorts/token.json`. **Del den aldrig og commit den aldrig.** Den er allerede i `.gitignore`.
 
