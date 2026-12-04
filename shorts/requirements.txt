@@ -1,6 +1,8 @@
 pillow>=10
 numpy>=1.26
 edge-tts>=7.2
+# only for 3D scenes (visual type scene3d); then once: python -m playwright install chromium
+playwright>=1.45
 # only for upload_youtube.py:
 google-api-python-client
 google-auth-oauthlib

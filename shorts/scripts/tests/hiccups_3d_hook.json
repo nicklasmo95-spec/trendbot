@@ -1,0 +1,79 @@
+{
+  "title": "A man hiccuped for 68 years (3D test)",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "One man hiccuped nonstop for sixty-eight years.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "hiccup",
+        "params": {
+          "every": 0.9
+        },
+        "headline": "68 years of hiccups"
+      }
+    },
+    {
+      "text": "Charles Osborne started in 1922 and didn't stop until 1990.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 68,
+        "suffix": " years",
+        "label": "Charles Osborne, 1922–1990"
+      }
+    },
+    {
+      "text": "Every hiccup is your diaphragm cramping. You gasp, and a flap in your throat snaps shut. That snap is the hic.",
+      "visual": {
+        "type": "xray",
+        "organ": "lungs",
+        "label": "Diaphragm spasm"
+      }
+    },
+    {
+      "text": "Doctors still can't fully explain why we have them.",
+      "visual": {
+        "type": "icon",
+        "icon": "question",
+        "label": "Still unexplained"
+      }
+    },
+    {
+      "text": "One theory I love: it's a leftover reflex from ancient ancestors that breathed with gills.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "Fish reflex?",
+        "label": "Leftover from gills?"
+      }
+    },
+    {
+      "text": "His estimated total: about 430 million hiccups. Comment your best cure.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 430,
+        "suffix": "M",
+        "label": "Hiccups (estimate)"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "This Man Hiccuped for 68 Years Straight #Shorts",
+    "description": "Charles Osborne hiccuped from 1922 to 1990. Here's what a hiccup actually is, and why scientists think we still have them.\n\nSources: Guinness World Records, longest attack of hiccups (Charles Osborne); Straus C. et al. (2003) BioEssays, 'A phylogenetic hypothesis for the origin of hiccough'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "hiccups",
+      "human body",
+      "diaphragm",
+      "weird records",
+      "science facts",
+      "biology"
+    ]
+  },
+  "slug": "hiccups-3d-test"
+}

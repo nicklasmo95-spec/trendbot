@@ -516,7 +516,24 @@ def draw_xray(d, layer, v, t, dur, S):
                        fill=S["accent"] + (255,), anchor="lm")
 
 
-VISUALS = {"title": draw_title, "counter": draw_counter, "icon": draw_icon_scene, "bars": draw_bars,
+def draw_scene3d(d, layer, v, t, dur, S):
+    """Pre-rendered Three.js frames (see scene3d/) + optional 2D headline on top (crisp brand font)."""
+    import glob
+    folder = v.get("_frames")
+    if folder:
+        files = v.setdefault("_files", sorted(glob.glob(os.path.join(folder, "*.png"))))
+        if files:
+            fr = Image.open(files[min(max(int((t - v.get("_t0", 0)) * 30), 0), len(files) - 1)]).convert("RGBA")
+            layer.alpha_composite(fr, (0, int(v.get("y_offset", 120))))
+    if v.get("headline"):
+        lines, size = fit_text(v["headline"].upper(), 960, 2, 130)
+        for i, ln in enumerate(lines):
+            yy = 330 + i * size * 1.05
+            col = S["accent"] if i == len(lines) - 1 and len(lines) > 1 else S["fg"]
+            text_center(d, (CX, yy), ln, size, col + (255,), stroke=8, stroke_fill=(0, 0, 0, 170))
+
+
+VISUALS = {"scene3d": draw_scene3d, "title": draw_title, "counter": draw_counter, "icon": draw_icon_scene, "bars": draw_bars,
            "list": draw_list, "stick": draw_stick, "map": draw_map, "xray": draw_xray}
 
 

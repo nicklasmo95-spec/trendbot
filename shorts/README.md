@@ -44,3 +44,8 @@ idé → manuskript + faktatjek → `make_short.py` → `short-reviewer` (FIX-lo
 
 ## Automatisering
 Mac: `upload_youtube.py --queue shorts/output --publish-at 17:00 --batch 6` planlægger en uge frem. Server: `deploy/daily_server.sh` (se SETUP.md, del D).
+
+## 3D-scener (test)
+Visual-typen `scene3d` renderer en Three.js-scene (`scene3d/scenes.js`) frame for frame i headless Chromium og lægger den ind som et lag med en skarp 2D-overskrift ovenpå. Rammerne caches i `output/.scene3d/`. Eksempel: `scripts/tests/hiccups_3d_hook.json` (scene 1 i 3D, resten 2D).
+Kræver `pip install playwright` og `python -m playwright install chromium`. Hvis Playwright vil have en anden Chromium, så sæt `SCENE3D_CHROMIUM=/sti/til/chrome`.
+Tid: ca. 0,2-0,3 sek pr. frame, så en hook-scene på 3 sek tager ca. 20-30 sek.

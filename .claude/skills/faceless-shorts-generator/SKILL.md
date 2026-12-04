@@ -24,6 +24,7 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
    `icon` (icon, label) · `bars` (title, items[{label, value, display, highlight}]) ·
    `list` (title, items[]) · `stick` (pose: stand|run|think|fall|celebrate|scared, bubble, icon, label) ·
    `map` (points[[x,y] 0-1], names[], seed, label) · `xray` (organ: brain|heart|lungs|stomach|eye, label).
+   `scene3d` (scene, params, headline): Three.js 3D-scene, renderet i headless Chromium. Scener i `shorts/scene3d/scenes.js`: `hiccup` (tegneseriefigur der hikker; params every). **Test-fase:** brug kun 3D i hook-scenen (scene 1), og kun på videoer, hvor vi A/B-tester 2D mod 3D på "Blev for at se mere". Ny 3D-scene = ny funktion i `SCENES` i scenes.js; frame 0 skal vise figuren i fuld størrelse midt i handlingen. Første gang på en ny Mac: `python -m playwright install chromium`.
    Ikoner: heart, brain, lungs, skull, clock, globe, eye, warning, moon, magnifier, question.
 4. Faktatjek hver påstand (brug websøgning). Markér usikre påstande og omformulér dem. Kildeangivelse i YouTube-beskrivelsen.
 5. Vis manuskript + shotlist + faktatjek som en tabel, og spørg: *"Skal jeg bygge videoen ud fra denne plan? (Svar 'Ja' for at starte)"*

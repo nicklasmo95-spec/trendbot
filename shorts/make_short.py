@@ -242,6 +242,15 @@ def main():
         scenes.append({"start": t, "dur": d, "visual": sc.get("visual", {"type": "title", "headline": sc["text"]})})
         t += d
     total = t
+    # 3D scenes: render their frames once up front (cached in output/.scene3d by content hash)
+    for i, s in enumerate(scenes):
+        if s["visual"].get("type") == "scene3d":
+            import scene3d
+            s["visual"] = dict(s["visual"])
+            s["visual"]["_t0"] = 0.8 if i == 0 else 0.0  # render_frame adds 0.8 s to scene 1; undo it here
+            s["visual"]["_frames"] = scene3d.prerender(
+                s["visual"], s["dur"], V.W, V.H - int(s["visual"].get("y_offset", 120)),
+                S, os.path.join(args.out, ".scene3d"))
     print(f"Duration {total:.1f}s  (TTS: {', '.join(engines)})")
     if total > 60:
         print("WARNING: over 60s - cut the script or YouTube may not treat it as a Short.")

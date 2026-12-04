@@ -8,6 +8,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
 pip install -U -r shorts/requirements.txt
+python -m playwright install chromium   # headless browser for 3D scenes (scene3d)
 echo "--- test: render the example with the real neural voice"
 python shorts/make_short.py shorts/scripts/example_no_sleep.json --tts edge --out shorts/output
 python shorts/review_short.py shorts/output/what-happens-if-you-never-sleep.json
