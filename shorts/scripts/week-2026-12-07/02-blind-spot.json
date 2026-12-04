@@ -1,0 +1,77 @@
+{
+  "title": "There is a hole in your vision",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "There's a hole in your vision right now, and your brain is covering it up.",
+      "visual": {
+        "type": "title",
+        "headline": "There's a hole in your vision",
+        "icon": "eye"
+      }
+    },
+    {
+      "text": "It's where the optic nerve leaves your eye. There are no light sensors there at all.",
+      "visual": {
+        "type": "xray",
+        "organ": "eye",
+        "label": "Optic nerve exit"
+      }
+    },
+    {
+      "text": "Each eye has one, about fifteen degrees off to the side.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 15,
+        "suffix": "°",
+        "label": "Blind spot, off-center"
+      }
+    },
+    {
+      "text": "You never notice. Your other eye covers it, and your brain paints in the background.",
+      "visual": {
+        "type": "list",
+        "title": "Why you never see it",
+        "items": [
+          "Other eye covers it",
+          "Brain fills it in",
+          "Eyes keep moving"
+        ]
+      }
+    },
+    {
+      "text": "I tried it and it's unsettling: close your left eye, stare at one dot, and a second dot to its right just vanishes.",
+      "visual": {
+        "type": "stick",
+        "pose": "scared",
+        "bubble": "Where did it go?",
+        "label": "The two-dot test"
+      }
+    },
+    {
+      "text": "Try it, then tell me if it worked.",
+      "visual": {
+        "type": "icon",
+        "icon": "magnifier",
+        "label": "Try it now"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "There's a Hole in Your Vision Right Now #Shorts",
+    "description": "Every eye has a blind spot where the optic nerve leaves. Your brain fills it in so well you never notice. Try the two-dot test.\n\nSources: Purves D. et al., Neuroscience (Sinauer), the optic disc and blind spot; Ramachandran V.S. (1992) Scientific American, 'Blind spots'.\n\n#Shorts #science #brain #eyes",
+    "tags": [
+      "Shorts",
+      "blind spot",
+      "eyes",
+      "brain",
+      "optical illusion",
+      "vision",
+      "science facts"
+    ]
+  }
+}

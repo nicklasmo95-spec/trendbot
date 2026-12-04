@@ -1,0 +1,86 @@
+{
+  "title": "Your brain burns 20 percent",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "Your brain is two percent of your body weight, but it burns twenty percent of your energy.",
+      "visual": {
+        "type": "title",
+        "headline": "2% of you, 20% of your energy",
+        "icon": "brain"
+      }
+    },
+    {
+      "text": "That's about twenty watts, like a dim light bulb that never switches off.",
+      "visual": {
+        "type": "bars",
+        "title": "Brain vs. body",
+        "items": [
+          {
+            "label": "Weight",
+            "value": 2,
+            "display": "2%"
+          },
+          {
+            "label": "Energy",
+            "value": 20,
+            "display": "20%",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "Most of it goes to keeping neurons ready to fire, pumping charged particles in and out.",
+      "visual": {
+        "type": "xray",
+        "organ": "brain",
+        "label": "Ion pumps never stop"
+      }
+    },
+    {
+      "text": "Thinking hard about a math problem barely raises that number. Your brain is busy either way.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 5,
+        "prefix": "<",
+        "suffix": "%",
+        "label": "Extra energy for hard thinking"
+      }
+    },
+    {
+      "text": "So no, I can't claim my exams burned extra calories.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "Worth a try",
+        "label": "Sorry, students"
+      }
+    },
+    {
+      "text": "Comment the hardest thing you've ever studied.",
+      "visual": {
+        "type": "icon",
+        "icon": "brain",
+        "label": "Running at 20 W"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "Your Brain Burns 20% of Your Energy #Shorts",
+    "description": "Your brain is about 2% of your body weight but uses around 20% of your energy, roughly 20 watts, whether you're solving equations or not.\n\nSources: Raichle M.E. & Gusnard D.A. (2002) PNAS, 'Appraising the brain's energy budget'; Clarke D.D. & Sokoloff L. (1999) Basic Neurochemistry, 'Circulation and energy metabolism of the brain'.\n\n#Shorts #science #brain #neuroscience",
+    "tags": [
+      "Shorts",
+      "brain",
+      "energy",
+      "neuroscience",
+      "calories",
+      "human body",
+      "science facts"
+    ]
+  }
+}

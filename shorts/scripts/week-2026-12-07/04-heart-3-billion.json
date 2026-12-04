@@ -1,0 +1,84 @@
+{
+  "title": "Your heart beats 3 billion times",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "Your heart will beat about three billion times, and it never gets a day off.",
+      "visual": {
+        "type": "title",
+        "headline": "3 billion heartbeats",
+        "icon": "heart"
+      }
+    },
+    {
+      "text": "That's roughly a hundred thousand beats every single day.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 100000,
+        "label": "Beats per day"
+      }
+    },
+    {
+      "text": "And its muscle cells barely replace themselves. At twenty-five, only about one percent renew each year.",
+      "visual": {
+        "type": "xray",
+        "organ": "heart",
+        "label": "~1% renewed per year"
+      }
+    },
+    {
+      "text": "So even in old age, more than half your heart muscle cells are the originals.",
+      "visual": {
+        "type": "bars",
+        "title": "Heart muscle cells over a lifetime",
+        "items": [
+          {
+            "label": "Replaced",
+            "value": 4,
+            "display": "<50%"
+          },
+          {
+            "label": "Original",
+            "value": 6,
+            "display": ">50%",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "That's why heart attack damage is so serious. The scar mostly stays.",
+      "visual": {
+        "type": "icon",
+        "icon": "warning",
+        "label": "Damage doesn't regrow"
+      }
+    },
+    {
+      "text": "Honestly, I find that wild. Look after it, and follow for more.",
+      "visual": {
+        "type": "stick",
+        "pose": "celebrate",
+        "bubble": "Take care of it",
+        "label": "Mostly as old as you"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "Your Heart Muscle Is Mostly As Old As You #Shorts",
+    "description": "About 3 billion beats in a lifetime, and most of the heart muscle cells doing it are the ones you started with.\n\nSources: Bergmann O. et al. (2009) Science, 'Evidence for cardiomyocyte renewal in humans'; American Heart Association, resting heart rate (60-100 bpm).\n\n#Shorts #science #heart #humanbody",
+    "tags": [
+      "Shorts",
+      "heart",
+      "heartbeat",
+      "cardiology",
+      "human body",
+      "cells",
+      "science facts"
+    ]
+  }
+}

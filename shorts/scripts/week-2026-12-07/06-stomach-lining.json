@@ -1,0 +1,93 @@
+{
+  "title": "Why your stomach does not digest itself",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "Your stomach replaces its lining every few days, or it would digest itself.",
+      "visual": {
+        "type": "title",
+        "headline": "Your stomach could digest itself",
+        "icon": "warning"
+      }
+    },
+    {
+      "text": "Stomach acid sits around pH 1.5 to 3.5, as acidic as lemon juice or stronger.",
+      "visual": {
+        "type": "bars",
+        "title": "Acidity (higher = stronger)",
+        "items": [
+          {
+            "label": "Water",
+            "value": 1,
+            "display": "pH 7"
+          },
+          {
+            "label": "Lemon",
+            "value": 6,
+            "display": "pH ~2.3"
+          },
+          {
+            "label": "Stomach",
+            "value": 9,
+            "display": "pH 1.5+",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "A thick layer of mucus and bicarbonate keeps that acid off the stomach wall.",
+      "visual": {
+        "type": "list",
+        "title": "Three-layer defense",
+        "items": [
+          "Mucus coat",
+          "Bicarbonate buffer",
+          "Fast cell turnover"
+        ]
+      }
+    },
+    {
+      "text": "And the surface cells get replaced every three to five days, before the acid wins.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 5,
+        "suffix": " days",
+        "label": "Surface cells replaced"
+      }
+    },
+    {
+      "text": "I think this is the wildest part: a bacterium, H. pylori, often breaks that defense and causes ulcers.",
+      "visual": {
+        "type": "icon",
+        "icon": "warning",
+        "label": "Ulcer: defense fails"
+      }
+    },
+    {
+      "text": "That discovery won a Nobel Prize in 2005. Save this.",
+      "visual": {
+        "type": "icon",
+        "icon": "magnifier",
+        "label": "Nobel Prize 2005"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "Why Doesn't Your Stomach Digest Itself? #Shorts",
+    "description": "Stomach acid is strong enough to break down food, so your stomach rebuilds its lining every few days. When that defense fails, you get an ulcer.\n\nSources: Nobel Prize in Physiology or Medicine 2005 (Marshall & Warren, Helicobacter pylori); Hall J.E., Guyton and Hall Textbook of Medical Physiology, gastric secretion.\n\n#Shorts #science #digestion #humanbody",
+    "tags": [
+      "Shorts",
+      "stomach",
+      "stomach acid",
+      "digestion",
+      "ulcer",
+      "human body",
+      "science facts"
+    ]
+  }
+}

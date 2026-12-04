@@ -1,0 +1,84 @@
+{
+  "title": "You cannot hold your breath to death",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "You can't hold your breath until you die. Your body won't let you.",
+      "visual": {
+        "type": "title",
+        "headline": "You can't hold your breath to death",
+        "icon": "lungs"
+      }
+    },
+    {
+      "text": "The urge to breathe isn't oxygen running out. It's carbon dioxide building up in your blood.",
+      "visual": {
+        "type": "bars",
+        "title": "What makes you gasp",
+        "items": [
+          {
+            "label": "O2 drop",
+            "value": 3,
+            "display": "Minor"
+          },
+          {
+            "label": "CO2 rise",
+            "value": 10,
+            "display": "Main",
+            "highlight": true
+          }
+        ]
+      }
+    },
+    {
+      "text": "Hold it long enough and you pass out. Then your brainstem takes over and you breathe again.",
+      "visual": {
+        "type": "stick",
+        "pose": "fall",
+        "label": "Brainstem takes over"
+      }
+    },
+    {
+      "text": "That's why it's deadly underwater: that automatic breath pulls in water.",
+      "visual": {
+        "type": "icon",
+        "icon": "warning",
+        "label": "Never practice underwater"
+      }
+    },
+    {
+      "text": "Most people manage under two minutes. Freedivers who breathe pure oxygen first have gone past twenty.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 20,
+        "suffix": "+ min",
+        "label": "Oxygen-assisted records"
+      }
+    },
+    {
+      "text": "I think it's the best safety system you own. Follow for more.",
+      "visual": {
+        "type": "icon",
+        "icon": "brain",
+        "label": "Built-in failsafe"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "Why You Can't Hold Your Breath Until You Die #Shorts",
+    "description": "Your urge to breathe is driven by carbon dioxide, not low oxygen, and your brainstem overrides you the moment you pass out. Never practice breath-holding in water.\n\nSources: Parkes M.J. (2006) Experimental Physiology, 'Breath-holding and its breakpoint'; Guinness World Records, longest breath held voluntarily (oxygen-assisted).\n\n#Shorts #science #humanbody #lungs",
+    "tags": [
+      "Shorts",
+      "breath holding",
+      "lungs",
+      "brainstem",
+      "human body",
+      "freediving",
+      "science facts"
+    ]
+  }
+}

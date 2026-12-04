@@ -1,0 +1,78 @@
+{
+  "title": "Born with 300 bones",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "You were born with about 300 bones. Right now you have 206.",
+      "visual": {
+        "type": "title",
+        "headline": "Born with 300 bones",
+        "icon": "skull"
+      }
+    },
+    {
+      "text": "You didn't lose any. They fused.",
+      "visual": {
+        "type": "counter",
+        "from": 300,
+        "to": 206,
+        "label": "Bones as you grow"
+      }
+    },
+    {
+      "text": "A newborn's skull is several separate plates. That's why babies have soft spots, which close by about age two.",
+      "visual": {
+        "type": "xray",
+        "organ": "brain",
+        "label": "Soft spots close by ~2"
+      }
+    },
+    {
+      "text": "The base of your spine and your hip bones started as separate pieces too.",
+      "visual": {
+        "type": "list",
+        "title": "What fuses",
+        "items": [
+          "Skull plates",
+          "Base of the spine",
+          "Hip bones"
+        ]
+      }
+    },
+    {
+      "text": "The last one, in your collarbone, finishes fusing around your mid-twenties.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 25,
+        "suffix": " yrs",
+        "label": "Collarbone finishes"
+      }
+    },
+    {
+      "text": "Which means I was technically still under construction at twenty-five. Follow for more.",
+      "visual": {
+        "type": "stick",
+        "pose": "stand",
+        "bubble": "Still building",
+        "label": "Under construction"
+      }
+    }
+  ],
+  "youtube": {
+    "title": "You Were Born With 300 Bones. Where Did They Go? #Shorts",
+    "description": "Babies have around 300 bones; adults have 206. None go missing: they fuse, and the last one finishes in your mid-twenties.\n\nSources: Scheuer L. & Black S., Developmental Juvenile Osteology (Academic Press); Gray's Anatomy, 42nd ed., ossification and fontanelles.\n\n#Shorts #anatomy #humanbody #science",
+    "tags": [
+      "Shorts",
+      "bones",
+      "skeleton",
+      "anatomy",
+      "babies",
+      "human body",
+      "science facts"
+    ]
+  }
+}
