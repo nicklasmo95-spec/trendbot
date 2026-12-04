@@ -64,8 +64,8 @@
         "title": "Hiccups per minute",
         "items": [
           {
-            "label": "You, a bad bout",
-            "value": 4,
+            "label": "Normal bout",
+            "value": 2.5,
             "display": "~10"
           },
           {

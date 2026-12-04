@@ -296,20 +296,24 @@ def draw_bars(d, layer, v, t, dur, S):
     mx = max(float(i["value"]) for i in items) or 1
     n = len(items)
     bw = min(170, 760 // n)
-    gap = (860 - bw * n) / max(n - 1, 1)
+    gap = (820 - bw * n) / max(n - 1, 1)
     base = CY + 330
+    left = CX - 450  # 90..910: clear of the Shorts action rail on the right
     for i, it in enumerate(items):
         k = ease_out((t - 0.15 * i) / 0.8)
         h = 560 * float(it["value"]) / mx * k
-        x0 = CX - 430 + i * (bw + gap)
+        x0 = left + i * (bw + gap)
         col = S["accent2"] if it.get("highlight") else S["accent"]
         d.rounded_rectangle([x0, base - h, x0 + bw, base], radius=18, fill=col + (230,))
         if k > 0.05:
             text_center(d, (x0 + bw / 2, base - h - 45), str(it.get("display", it["value"])), 54,
                         S["fg"] + (int(255 * k),))
-        text_center(d, (x0 + bw / 2, base + 50), str(it.get("label", "")).upper(), 40, S["fg"] + (255,),
-                    weight="bold")
-    d.line([(CX - 450, base), (CX + 450, base)], fill=S["fg"] + (200,), width=6)
+        slot = min(bw + gap - 16, 320)
+        lines, size = fit_text(str(it.get("label", "")).upper(), slot, 2, 40, "bold")
+        lx = clamp(x0 + bw / 2, 40 + slot / 2, W - 140 - slot / 2)
+        for j, ln in enumerate(lines):
+            text_center(d, (lx, base + 50 + j * size * 1.15), ln, size, S["fg"] + (255,), weight="bold")
+    d.line([(left - 20, base), (left + 840, base)], fill=S["fg"] + (200,), width=6)
     if v.get("title"):
         label(d, v["title"], CY - 360, S, 60)
 
@@ -321,16 +325,17 @@ def draw_list(d, layer, v, t, dur, S):
     y0 = CY - (n - 1) * 85
     if v.get("title"):
         label(d, v["title"], y0 - 170, S, 64)
+    size = min([fit_text(it, 720, 1, 76, "bold")[1] for it in items] or [76])  # same size for every item
     for i, it in enumerate(items):
         k = ease_back((t - i * step) / 0.35)
         if k <= 0:
             continue
         y = y0 + i * 170
-        x = lerp(-300, 130, clamp(k, 0, 1.05))
-        d.ellipse([x, y - 38, x + 76, y + 38], fill=S["accent"] + (255,))
-        text_center(d, (x + 38, y), str(i + 1), 46, S["bg_top"] + (255,))
-        lines, size = fit_text(it, 760, 1, 76, "bold")
-        d.text((x + 110, y), lines[0], font=font(size, "bold"), fill=S["fg"] + (255,), anchor="lm")
+        a = int(255 * clamp(k))
+        x = lerp(70, 130, clamp(k, 0, 1.05))
+        d.ellipse([x, y - 38, x + 76, y + 38], fill=S["accent"] + (a,))
+        text_center(d, (x + 38, y), str(i + 1), 46, S["bg_top"] + (a,))
+        d.text((x + 110, y), it, font=font(size, "bold"), fill=S["fg"] + (a,), anchor="lm")
 
 
 def _stick(d, x, y, scale, pose, t, col, w):
@@ -354,7 +359,8 @@ def _stick(d, x, y, scale, pose, t, col, w):
     elif pose == "fall":
         ang = clamp(t / 0.8) * 1.3
         c, s_ = math.cos(ang), math.sin(ang)
-        rot = lambda p: (x + (p[0] - x) * c - (p[1] - y) * s_, y + (p[0] - x) * s_ + (p[1] - y) * c)
+        sx = x - 420 * s * s_ / 2  # move the pivot left as it tips, so head and feet stay inside the frame
+        rot = lambda p: (sx + (p[0] - x) * c - (p[1] - y) * s_, y + (p[0] - x) * s_ + (p[1] - y) * c)
         _stick_raw(d, [head, neck, hip], s, [(-70, 30), (70, 30)], [(-50, 0), (50, 0)], col, w, rot)
         return
     else:  # stand / idle
@@ -533,7 +539,25 @@ def draw_scene3d(d, layer, v, t, dur, S):
             text_center(d, (CX, yy), ln, size, col + (255,), stroke=8, stroke_fill=(0, 0, 0, 170))
 
 
-VISUALS = {"scene3d": draw_scene3d, "title": draw_title, "counter": draw_counter, "icon": draw_icon_scene, "bars": draw_bars,
+def draw_two_dot(d, layer, v, t, dur, S):
+    """Blind-spot test the viewer can try on the phone: a cross on the left, a dot on the right.
+    v: {"hide_dot": bool, "label": str, "sub": str}. With hide_dot the dot fades out, as it does in the eye."""
+    y = CY - 40
+    k = ease_out(t / 0.4)
+    a = int(255 * k)
+    cx, dx, arm = 230, 830, 46
+    d.line([(cx - arm, y), (cx + arm, y)], fill=S["fg"] + (a,), width=14)
+    d.line([(cx, y - arm), (cx, y + arm)], fill=S["fg"] + (a,), width=14)
+    dot_a = a if not v.get("hide_dot") else int(255 * (1 - clamp((t - 0.6) / 0.8)))
+    if dot_a > 0:
+        d.ellipse([dx - 44, y - 44, dx + 44, y + 44], fill=S["accent2"] + (dot_a,))
+    if v.get("sub"):
+        label(d, v["sub"], y - 260, S, 56, a)
+    if v.get("label"):
+        label(d, v["label"], y + 200, S, 64, a)
+
+
+VISUALS = {"two_dot": draw_two_dot, "scene3d": draw_scene3d, "title": draw_title, "counter": draw_counter, "icon": draw_icon_scene, "bars": draw_bars,
            "list": draw_list, "stick": draw_stick, "map": draw_map, "xray": draw_xray}
 
 

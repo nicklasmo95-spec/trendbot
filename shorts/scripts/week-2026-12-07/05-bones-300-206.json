@@ -10,7 +10,7 @@
       "visual": {
         "type": "title",
         "headline": "Born with 300 bones",
-        "icon": "skull"
+        "icon": "question"
       },
       "keywords": [
         "bones"
@@ -31,9 +31,9 @@
     {
       "text": "A newborn's skull is several separate plates.",
       "visual": {
-        "type": "xray",
-        "organ": "brain",
-        "label": "Skull plates"
+        "type": "title",
+        "headline": "Skull = separate plates",
+        "icon": "skull"
       },
       "keywords": [
         "skull",
@@ -46,8 +46,7 @@
         "type": "counter",
         "from": 0,
         "to": 2,
-        "suffix": " yrs",
-        "label": "Soft spots close"
+        "label": "Age soft spots close"
       },
       "keywords": [
         "soft",

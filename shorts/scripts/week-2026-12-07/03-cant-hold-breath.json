@@ -6,10 +6,10 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "You physically can't hold your breath until you die.",
+      "text": "Even after 29 minutes, you can't hold your breath until you die.",
       "visual": {
         "type": "title",
-        "headline": "You can't hold it till you die",
+        "headline": "Even 29 minutes isn't enough",
         "icon": "lungs"
       },
       "keywords": [
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "text": "The urge to breathe isn't oxygen running out. It's carbon dioxide building up in your blood.",
+      "text": "The urge to breathe isn't oxygen running out. It's carbon dioxide building up.",
       "visual": {
         "type": "bars",
         "title": "What makes you gasp",
@@ -90,7 +90,7 @@
       ]
     },
     {
-      "text": "Freedivers who breathe pure oxygen first have gone past twenty minutes.",
+      "text": "The record holder breathed pure oxygen first. Even he had to breathe again.",
       "visual": {
         "type": "bars",
         "title": "Longest breath-holds",
@@ -101,9 +101,9 @@
             "display": "<2 min"
           },
           {
-            "label": "Freediver + O2",
-            "value": 10,
-            "display": "20+ min",
+            "label": "O2 diver",
+            "value": 29,
+            "display": "29 min",
             "highlight": true
           }
         ]
@@ -131,7 +131,7 @@
   ],
   "youtube": {
     "title": "Why You Can't Hold Your Breath Until You Die #Shorts",
-    "description": "Your urge to breathe is driven by carbon dioxide, not low oxygen, and your brainstem overrides you the moment you pass out. Never practice breath-holding in water.\n\nSources: Parkes M.J. (2006) Experimental Physiology, 'Breath-holding and its breakpoint'; Guinness World Records, longest breath held voluntarily (oxygen-assisted).\n\n#Shorts #science #humanbody #lungs",
+    "description": "Your urge to breathe is driven by carbon dioxide, not low oxygen, and your brainstem overrides you the moment you pass out. Never practice breath-holding in water.\n\nSources: Parkes M.J. (2006) Experimental Physiology, 'Breath-holding and its breakpoint'; Guinness World Records (2025), longest breath held voluntarily, oxygen-assisted: Vitomir Maričić, 29:03.\n\n#Shorts #science #humanbody #lungs",
     "tags": [
       "Shorts",
       "breath holding",

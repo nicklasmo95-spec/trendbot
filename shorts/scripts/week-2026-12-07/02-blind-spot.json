@@ -6,14 +6,14 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "Each of your eyes is blind in one spot.",
+      "text": "Right now, 1 spot in each eye sees nothing.",
       "visual": {
         "type": "title",
-        "headline": "You're blind in one spot",
+        "headline": "1 spot in each eye sees nothing",
         "icon": "eye"
       },
       "keywords": [
-        "blind"
+        "nothing"
       ]
     },
     {
@@ -60,8 +60,8 @@
         "type": "list",
         "title": "How the hole hides",
         "items": [
-          "Other eye covers it",
-          "Brain paints it in"
+          "Other eye overlaps",
+          "Brain copies the background"
         ]
       },
       "keywords": [
@@ -70,22 +70,22 @@
       ]
     },
     {
-      "text": "I tried it, and it's unsettling: close your left eye, stare at a dot,",
+      "text": "I tried it, and it's unsettling: close your left eye, stare at the cross,",
       "visual": {
-        "type": "icon",
-        "icon": "magnifier",
-        "label": "The two-dot test"
+        "type": "two_dot",
+        "sub": "Close your left eye. Stare at +",
+        "label": "Move the phone closer"
       },
       "keywords": [
         "left",
-        "dot"
+        "cross"
       ]
     },
     {
       "text": "and, at the right distance, a dot to its right vanishes.",
       "visual": {
-        "type": "title",
-        "headline": "Gone."
+        "type": "two_dot",
+        "label": "Gone."
       },
       "keywords": [
         "vanishes"
