@@ -315,7 +315,12 @@ def draw_bars(d, layer, v, t, dur, S):
             text_center(d, (lx, base + 50 + j * size * 1.15), ln, size, S["fg"] + (255,), weight="bold")
     d.line([(left - 20, base), (left + 840, base)], fill=S["fg"] + (200,), width=6)
     if v.get("title"):
-        label(d, v["title"], CY - 360, S, 60)
+        # One line if it fits (shrinks to 40 px); a longer title grows upwards, so its last line never
+        # reaches the value label above the tallest bar (~CY-300).
+        lines, size = fit_text(v["title"].upper(), 900, 1, 60, "bold")
+        for j, ln in enumerate(lines):
+            yy = CY - 360 - (len(lines) - 1 - j) * size * 1.15
+            text_center(d, (CX, yy), ln, size, S["fg"] + (255,), weight="bold")
 
 
 def draw_list(d, layer, v, t, dur, S):
