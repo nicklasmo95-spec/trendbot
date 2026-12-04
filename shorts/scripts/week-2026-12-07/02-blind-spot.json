@@ -8,9 +8,13 @@
     {
       "text": "Right now, 1 spot in each eye sees nothing.",
       "visual": {
-        "type": "title",
-        "headline": "1 spot in each eye sees nothing",
-        "icon": "eye"
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "peek",
+          "word": "GONE?"
+        },
+        "headline": "1 spot in each eye sees nothing"
       },
       "keywords": [
         "nothing"

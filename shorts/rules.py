@@ -135,6 +135,8 @@ def check(spec):
     stock = [i for i in icons if i in STOCK_ICONS]
     if len(stock) > 2:
         warn.append(f"Rule 4: {len(stock)} stock icons ({', '.join(stock)}) - prefer counters, bars, maps, 3D")
+    if scenes[0].get("visual", {}).get("type") != "scene3d":
+        warn.append("3D hook: scene 1 should be a `scene3d` hook with the mascot (see scene3d/scenes.js)")
     # 5. keywords present
     kw = sum(1 for s in scenes for w in words(s["text"]) if is_keyword(w, scene_keywords(s)))
     if kw < 4:

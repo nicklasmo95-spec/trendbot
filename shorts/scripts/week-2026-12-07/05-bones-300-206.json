@@ -8,9 +8,13 @@
     {
       "text": "You were born with about 300 bones. Now you have 206.",
       "visual": {
-        "type": "title",
-        "headline": "Born with 300 bones",
-        "icon": "question"
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "xray",
+          "word": "206"
+        },
+        "headline": "Born with 300 bones"
       },
       "keywords": [
         "bones"

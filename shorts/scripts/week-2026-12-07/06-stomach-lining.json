@@ -8,7 +8,12 @@
     {
       "text": "Your stomach is constantly trying to digest itself.",
       "visual": {
-        "type": "title",
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "stomach",
+          "word": "GRRR"
+        },
         "headline": "Your stomach eats itself"
       },
       "keywords": [

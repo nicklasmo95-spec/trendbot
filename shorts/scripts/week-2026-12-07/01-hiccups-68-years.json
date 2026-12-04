@@ -8,9 +8,12 @@
     {
       "text": "One man hiccuped nonstop for 68 years.",
       "visual": {
-        "type": "title",
-        "headline": "68 years of hiccups",
-        "icon": "lungs"
+        "type": "scene3d",
+        "scene": "hiccup",
+        "params": {
+          "every": 0.9
+        },
+        "headline": "68 years of hiccups"
       },
       "keywords": [
         "hiccuped",

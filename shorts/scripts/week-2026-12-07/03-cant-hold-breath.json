@@ -8,9 +8,13 @@
     {
       "text": "Even after 29 minutes, you can't hold your breath until you die.",
       "visual": {
-        "type": "title",
-        "headline": "Even 29 minutes isn't enough",
-        "icon": "lungs"
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hold_breath",
+          "word": "MMPH!"
+        },
+        "headline": "Even 29 minutes isn't enough"
       },
       "keywords": [
         "can't",

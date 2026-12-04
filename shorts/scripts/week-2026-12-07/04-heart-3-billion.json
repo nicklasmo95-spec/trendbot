@@ -8,9 +8,13 @@
     {
       "text": "Your heart will beat about 3 billion times.",
       "visual": {
-        "type": "title",
-        "headline": "3 billion beats",
-        "icon": "heart"
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "heartbeat",
+          "word": "THUMP"
+        },
+        "headline": "3 billion beats"
       },
       "keywords": [
         "heart",

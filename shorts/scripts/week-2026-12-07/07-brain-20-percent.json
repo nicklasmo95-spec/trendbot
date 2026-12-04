@@ -8,9 +8,13 @@
     {
       "text": "Your brain burns 20 percent of your energy.",
       "visual": {
-        "type": "title",
-        "headline": "20% of your energy",
-        "icon": "brain"
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "20 W"
+        },
+        "headline": "20% of your energy"
       },
       "keywords": [
         "brain",
