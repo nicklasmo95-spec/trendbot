@@ -91,7 +91,9 @@ def synth(text, out_base, voice="en-US-AndrewMultilingualNeural", rate="+8%", en
         for v in [voice] + [b for b in backups if b != voice]:
             if offline:
                 break
-            for attempt in range(3):
+            # the chosen voice gets more patience: switching voice mid-video sounds worse than waiting
+            waits = [3, 6, 12, 20, 30] if v == voice else [2, 4, 6]
+            for attempt, wait in enumerate(waits):
                 try:
                     mp3 = out_base + ".mp3"
                     words = asyncio.run(_edge(text, v, rate, mp3))
@@ -101,14 +103,15 @@ def synth(text, out_base, voice="en-US-AndrewMultilingualNeural", rate="+8%", en
                         words = _estimate_words(text, dur)
                     if v != voice:
                         print(f"  note: used backup voice {v}")
-                    return wav, dur, _attach_punctuation(text, words), "edge"
+                    return wav, dur, _attach_punctuation(text, words), "edge", v
                 except Exception as e:  # network blocked, voice missing, service hiccup
                     last = e
                     print(f"  edge-tts {v} attempt {attempt + 1} failed: {type(e).__name__}")
                     if "Connector" in type(e).__name__ or "DNS" in type(e).__name__:
                         offline = True  # no internet at all: retrying won't help
                         break
-                    time.sleep(2 * (attempt + 1))
+                    if attempt < len(waits) - 1:
+                        time.sleep(wait)
         if engine == "edge":
             raise RuntimeError(f"edge-tts failed for all voices ({last}). Run: pip install -U edge-tts") from last
         print(f"  edge-tts unavailable ({type(last).__name__}); falling back to espeak-ng")
@@ -120,4 +123,4 @@ def synth(text, out_base, voice="en-US-AndrewMultilingualNeural", rate="+8%", en
     subprocess.check_call(["espeak-ng", "-v", espeak_voice, "-s", str(speed), "-w", raw, text])
     _to_wav(raw, wav)
     dur = _ffprobe_duration(wav)
-    return wav, dur, _estimate_words(text, dur), "espeak"
+    return wav, dur, _estimate_words(text, dur), "espeak", espeak_voice

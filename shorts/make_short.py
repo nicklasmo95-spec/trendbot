@@ -264,22 +264,32 @@ def main():
     slug = slugify(spec.get("slug") or spec["title"])
     tmp = tempfile.mkdtemp(prefix="short_")
 
-    # 1) voice per scene -> timeline
-    t, scenes, all_words, scene_audio, engines = 0.0, [], [], [], set()
-    for i, sc in enumerate(spec["scenes"]):
-        print(f"TTS {i + 1}/{len(spec['scenes'])}: {sc['text'][:60]}")
-        wav, dur, words, eng = synth(sc["text"], os.path.join(tmp, f"s{i}"),
-                                     voice=spec.get("voice", "en-US-AndrewMultilingualNeural"),
-                                     rate=spec.get("rate", "+8%"), engine=args.tts, lang=spec.get("lang", "en"))
-        engines.add(eng)
-        scene_audio.append((wav, t))
-        kws = R.scene_keywords(sc)
-        all_words += [(w, t + s, t + e, R.is_keyword(w, kws)) for w, s, e in words]
-        last = i == len(spec["scenes"]) - 1
-        loop = last and not re.search(r"[.!?]$", sc["text"].strip())
-        d = dur + GAP + ((LOOP_TAIL if loop else TAIL) if last else 0)
-        scenes.append({"start": t, "dur": d, "visual": sc.get("visual", {"type": "title", "headline": sc["text"]})})
-        t += d
+    # 1) voice per scene -> timeline. One voice per video: if Microsoft forces a backup voice on any
+    #    scene, redo every scene with that backup so the voice never changes mid-video.
+    voice = spec.get("voice", "en-US-AndrewMultilingualNeural")
+    while True:
+        t, scenes, all_words, scene_audio, engines, switched = 0.0, [], [], [], set(), None
+        for i, sc in enumerate(spec["scenes"]):
+            print(f"TTS {i + 1}/{len(spec['scenes'])}: {sc['text'][:60]}")
+            wav, dur, words, eng, used = synth(sc["text"], os.path.join(tmp, f"s{i}"), voice=voice,
+                                               rate=spec.get("rate", "+8%"), engine=args.tts,
+                                               lang=spec.get("lang", "en"))
+            if eng == "edge" and used != voice:
+                switched = used
+                break
+            engines.add(eng)
+            scene_audio.append((wav, t))
+            kws = R.scene_keywords(sc)
+            all_words += [(w, t + s, t + e, R.is_keyword(w, kws)) for w, s, e in words]
+            last = i == len(spec["scenes"]) - 1
+            loop = last and not re.search(r"[.!?]$", sc["text"].strip())
+            d = dur + GAP + ((LOOP_TAIL if loop else TAIL) if last else 0)
+            scenes.append({"start": t, "dur": d, "visual": sc.get("visual", {"type": "title", "headline": sc["text"]})})
+            t += d
+        if not switched:
+            break
+        print(f"  voice {voice} unavailable: re-doing all scenes with {switched} so the voice stays the same")
+        voice = switched
     total = t
     # 3D scenes: render their frames once up front (cached in output/.scene3d by content hash)
     for i, s in enumerate(scenes):
@@ -290,7 +300,7 @@ def main():
             s["visual"]["_frames"] = scene3d.prerender(
                 s["visual"], s["dur"], V.W, V.H - int(s["visual"].get("y_offset", 120)),
                 S, os.path.join(args.out, ".scene3d"))
-    print(f"Duration {total:.1f}s  (TTS: {', '.join(engines)})")
+    print(f"Duration {total:.1f}s  (TTS: {', '.join(engines)}, voice: {voice})")
     if total > 60:
         print("WARNING: over 60s - cut the script or YouTube may not treat it as a Short.")
 
@@ -341,6 +351,7 @@ def main():
         "tags": yt.get("tags", []),
         "duration_s": round(total, 2),
         "tts_engine": sorted(engines),
+        "voice": voice,
         "script": os.path.abspath(args.script),
         "style": style,
         "scenes": [{"start": round(s["start"], 2), "dur": round(s["dur"], 2), "type": s["visual"].get("type"),
