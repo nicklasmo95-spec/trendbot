@@ -5,6 +5,7 @@ Each returns (wav_path, duration_s, [(word, start_s, end_s), ...]).
 """
 import asyncio
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -41,7 +42,9 @@ def _estimate_words(text, duration, lead=0.05):
 
 async def _edge(text, voice, rate, mp3_path):
     import edge_tts
-    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary")
+    # cloud sessions route traffic through an HTTPS proxy; on a Mac HTTPS_PROXY is unset -> direct
+    comm = edge_tts.Communicate(text, voice, rate=rate, boundary="WordBoundary",
+                                proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy") or None)
     words = []
     with open(mp3_path, "wb") as f:
         async for chunk in comm.stream():
