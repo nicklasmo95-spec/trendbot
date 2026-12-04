@@ -14,7 +14,11 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
    - **Inside Out** (`inside_out`): flade 2D røntgen-/anatomiforklaringer.
    - **Stick Story** (`stick_story`): tændstikmand-overlevelse ("Hvad ville du gøre?").
    - **Paper Atlas** (`paper_atlas`): historie med papir-udklip og kort.
-2. Skriv manuskriptet: 45-55 sek (ca. 110-140 ord), højt tempo, hook i første sætning, CTA til sidst.
+2. Skriv manuskriptet: **20-35 sek (ca. 55-90 ord)**, højt tempo, CTA til sidst. Hook-regler (de første 1-2 sek afgør, om folk swiper):
+   - Start med det mest konkrete og overraskende: et tal, et navn eller en påstand ("A teenager stayed awake for 264 hours."). Ikke en generisk "What happens if…"-indledning.
+   - Ingen pauser eller "…" i første sætning. Første ord skal sige noget.
+   - Scene 1 skal vise hook'en visuelt i fuld størrelse fra første billede (stor headline, tal eller tydeligt ikon). Pipelinen viser scene 1 uden intro-animation.
+   - Mål: mindst 70 % "Blev for at se mere" i Studio. Under 50 % betyder, at hook'en eller første billede ikke virker.
 3. Shotlist: én scene pr. sætning/beat. Vælg for hver scene en `visual`-type:
    `title` (headline, icon, sub) · `counter` (from, to, prefix, suffix, decimals, label) ·
    `icon` (icon, label) · `bars` (title, items[{label, value, display, highlight}]) ·
@@ -69,7 +73,7 @@ Når prompten siger "autonomous mode": spring bekræftelsen i Trin 1.5 over, men
 
 ## Søndagsrutine (manuel upload, ingen API) — standard
 Når brugeren skriver "søndag", "ugens videoer" eller lignende, så kør i denne rækkefølge:
-1. `python shorts/weekly.py status`. For hver video under "uploaded, waiting for views": spørg brugeren om visninger, likes og kommentarer fra YouTube Studio (Analytics → video → de første 48 timer), og log dem med `python shorts/weekly.py views <slug> <views> <likes> <comments>`.
+1. `python shorts/weekly.py status`. For hver video under "uploaded, waiting for views": spørg brugeren om visninger, likes og kommentarer fra YouTube Studio (Analytics → video → de første 48 timer), og log dem med `python shorts/weekly.py views <slug> <views> <likes> <comments> --stayed <"Blev for at se mere" %> --avg <gns. visningsvarighed i sek>`. "Blev for at se mere" er det vigtigste Shorts-tal: sammenlign hooks på det.
 2. Kort læring: hvis loggen har ≥ 5 videoer, vis de 2 bedste og de 2 dårligste og hvad de har til fælles (emne, hook, længde). Brug det ved emnevalget.
 3. Lav 7 nye Shorts (Trin 1-2b). Hvert manuskript skal godkendes af brugeren, og hver video skal have PUBLISH fra `short-reviewer`.
 4. `python shorts/weekly.py plan --start <mandag>` → åbn `shorts/output/UPLOAD_PLAN.md` for brugeren (`open`). Brugeren uploader og planlægger i YouTube Studio.

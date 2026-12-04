@@ -4,7 +4,7 @@
     python shorts/weekly.py plan [--start 2026-12-07] [--time 17:00]
                                                             # UPLOAD_PLAN.md: copy-paste sheet for YouTube Studio
     python shorts/weekly.py uploaded <slug> [<slug> ...]    # after uploading in Studio: add to the similarity library
-    python shorts/weekly.py views <slug> <views> [likes] [comments]
+    python shorts/weekly.py views <slug> <views> [likes] [comments] --stayed 24.6 --avg 23
                                                             # views from Studio ~48 h after publishing
 
 <slug> is the file name without extension, e.g. what-happens-if-you-never-sleep.
@@ -22,7 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "output")
 LOG = os.path.join(HERE, "performance_log.csv")
 FIELDS = ["slug", "youtube_id", "uploaded_at", "style", "duration_s", "score", "final_score", "verdict",
-          "views_48h", "likes_48h", "comments_48h", "logged_at"]
+          "views_48h", "likes_48h", "comments_48h", "stayed_pct", "avg_view_s", "logged_at"]
 
 
 def load(slug):
@@ -109,15 +109,19 @@ def cmd_uploaded(a):
 def cmd_views(a):
     meta_p, meta, rev = load(a.slug)
     new = not os.path.exists(LOG)
-    rows = [] if new else [r for r in csv.DictReader(open(LOG, encoding="utf-8")) if r["slug"] != a.slug]
+    rows = [] if new else [{k: r.get(k, "") for k in FIELDS}
+                           for r in csv.DictReader(open(LOG, encoding="utf-8")) if r["slug"] != a.slug]
     rows.append({"slug": a.slug, "youtube_id": meta.get("youtube_id", "manual"), "uploaded_at": meta.get("uploaded_at"),
                  "style": meta.get("style"), "duration_s": meta.get("duration_s"), "score": rev.get("score"),
                  "final_score": rev.get("final_score"), "verdict": rev.get("final_verdict"), "views_48h": a.views,
-                 "likes_48h": a.likes, "comments_48h": a.comments, "logged_at": dt.datetime.now().isoformat()})
+                 "likes_48h": a.likes, "comments_48h": a.comments, "stayed_pct": a.stayed, "avg_view_s": a.avg,
+                 "logged_at": dt.datetime.now().isoformat()})
     with open(LOG, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, FIELDS)
         w.writeheader()
         w.writerows(rows)
+    if a.stayed is not None and a.stayed < 50:
+        print(f"  ⚠ only {a.stayed}% stayed: the first second loses people. Stronger first frame and first line next time.")
     print(f"✔ {a.slug}: {a.views} views logged ({len(rows)} videos in log; agent calibrates from 10)")
 
 
@@ -136,6 +140,8 @@ def main():
     p.add_argument("views", type=int)
     p.add_argument("likes", type=int, nargs="?", default=0)
     p.add_argument("comments", type=int, nargs="?", default=0)
+    p.add_argument("--stayed", type=float, help="'Blev for at se mere' %% (Studio → Engagement)")
+    p.add_argument("--avg", type=float, help="average view duration in seconds")
     a = ap.parse_args()
     {"status": cmd_status, "plan": cmd_plan, "uploaded": cmd_uploaded, "views": cmd_views}[a.cmd](a)
 

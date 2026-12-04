@@ -105,7 +105,7 @@ def chunk_words(words, max_words=3):
 def draw_captions(img, chunks, t, S):
     active = None
     for ch in chunks:
-        if ch[0][1] - 0.05 <= t <= ch[-1][2] + 0.15:
+        if (ch[0][1] - 0.05 <= t or ch is chunks[0]) and t <= ch[-1][2] + 0.15:
             active = ch
     if not active:
         return
@@ -154,9 +154,13 @@ def render_frame(fi):
         if t >= s["start"]:
             sc = s
     lt = t - sc["start"]
-    layer = V.render_visual(sc["visual"], lt, sc["dur"], S)
-    # entrance: fade + slide up
-    k = V.ease_out(lt / 0.25)
+    first = sc is scenes[0]
+    # The first frame is what the Shorts feed shows while people scroll: the hook must be fully
+    # on screen at frame 0, so scene 1 skips its intro animation (no fade, no pop-in).
+    vt = lt + 0.8 if first else lt
+    layer = V.render_visual(sc["visual"], vt, sc["dur"], S)
+    # entrance: fade + slide up (not for the opening scene)
+    k = 1.0 if first else V.ease_out(lt / 0.25)
     if k < 1:
         a = np.array(layer)
         a[..., 3] = (a[..., 3] * k).astype(np.uint8)

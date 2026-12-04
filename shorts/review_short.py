@@ -170,6 +170,15 @@ def review(meta_path):
     add("Hook", "Hook duration", 6 * band(first["dur"], 1.0, 3.5, 2.5), 6, f"{first['dur']:.1f}s (ideal <= 3.5s)")
     trig = len(HOOK_TRIGGERS.findall(first["text"]))
     add("Hook", "Curiosity trigger", min(trig, 2) * 3, 6, f"{trig} triggers (question / number / 'you' / 'what if')")
+    fr0 = frames_lowres(video, fps=10)
+    # "ink": share of pixels far from the frame's background tone (text, icons) - grids and grain don't count
+    edge = lambda f: float((np.abs(f - np.median(f)) > 70).mean())
+    e0, e_mid = edge(fr0[0]), float(np.median([edge(f) for f in fr0[::10]]))
+    ratio = e0 / e_mid if e_mid else 0
+    add("Hook", "Full first frame", 6 * band(ratio, 1.0, 10, 0.6), 6,
+        f"frame 0 has {ratio:.0%} of a normal frame's detail (empty first frame = swiped in the feed)")
+    if ratio < 0.65:
+        hard.append("First frame is nearly empty - the hook must be on screen at frame 0")
     silence = first_sound(video)
     add("Hook", "Instant start", 5 * band(silence, 0, 0.4, 0.8), 5, f"{silence:.2f}s silence before voice")
 

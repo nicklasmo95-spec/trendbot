@@ -23,7 +23,7 @@ Input: stien til `<slug>.json` (metadata fra `shorts/make_short.py`). Ingen sti 
    - Overlap, afskåret tekst, ulæselige undertekster, tomme scener, tekst i bunden/højre kant (Shorts-UI).
 
 3. **Indholdsbedømmelse** (læs script-JSON fra `meta["script"]`). Giv 0-10 på hver og begrund i én linje:
-   - **Hook** — skaber første sætning et åbent spørgsmål, man *skal* have svar på?
+   - **Hook** — starter første sætning med et konkret tal, navn eller en påstand, og skaber den et åbent spørgsmål? En generisk "What happens if…"-start eller "…"-pause giver højst 5. Har `performance_log.csv` en `stayed_pct`-kolonne, så sammenlign med hooks fra videoer med høj og lav stayed_pct.
    - **Payoff** — leverer videoen et konkret, overraskende svar (tal, navn, mekanisme)?
    - **Klarhed** — kan en 14-årig følge den uden at spole tilbage?
    - **Efterspørgsel** — søger folk på emnet? Brug WebSearch (fx "<emne> shorts", "<emne> youtube") og vurdér om lignende videoer har høje visninger. Mætning trækker ned, en ny vinkel trækker op.
