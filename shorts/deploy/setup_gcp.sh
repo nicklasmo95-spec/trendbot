@@ -21,7 +21,7 @@ if [ "$MEM" -lt 1800 ]; then
   fi
 fi
 echo "--- test render (neural voice from the server's internet)"
-time python shorts/make_short.py shorts/scripts/example_no_sleep.json --tts edge --out shorts/output --workers 1
+time python shorts/make_short.py shorts/scripts/example_no_sleep.json --draft --tts edge --out shorts/output --workers 1
 python shorts/review_short.py shorts/output/what-happens-if-you-never-sleep.json
 [ -f shorts/token.json ] || echo "!! Copy shorts/token.json + client_secret.json from your Mac (see SETUP.md step G4)"
 ( crontab -l 2>/dev/null | grep -v whatifwire

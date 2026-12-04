@@ -6,60 +6,103 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "You were born with about 300 bones. Right now you have 206.",
+      "text": "You were born with about 300 bones. Now you have 206.",
       "visual": {
         "type": "title",
         "headline": "Born with 300 bones",
         "icon": "skull"
-      }
+      },
+      "keywords": [
+        "bones"
+      ]
     },
     {
-      "text": "You didn't lose any. They fused.",
+      "text": "You didn't lose a single one. They fused.",
       "visual": {
         "type": "counter",
         "from": 300,
         "to": 206,
         "label": "Bones as you grow"
-      }
+      },
+      "keywords": [
+        "fused"
+      ]
     },
     {
-      "text": "A newborn's skull is several separate plates. That's why babies have soft spots, which close by about age two.",
+      "text": "A newborn's skull is several separate plates.",
       "visual": {
         "type": "xray",
         "organ": "brain",
-        "label": "Soft spots close by ~2"
-      }
+        "label": "Skull plates"
+      },
+      "keywords": [
+        "skull",
+        "plates"
+      ]
     },
     {
-      "text": "The base of your spine and your hip bones started as separate pieces too.",
+      "text": "That's why babies have soft spots, which close by about age 2.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 2,
+        "suffix": " yrs",
+        "label": "Soft spots close"
+      },
+      "keywords": [
+        "soft",
+        "spots"
+      ]
+    },
+    {
+      "text": "Your tailbone and hip bones started as separate pieces too.",
       "visual": {
         "type": "list",
         "title": "What fuses",
         "items": [
           "Skull plates",
-          "Base of the spine",
+          "Tailbone",
           "Hip bones"
         ]
-      }
+      },
+      "keywords": [
+        "tailbone",
+        "hip"
+      ]
     },
     {
-      "text": "The last one, in your collarbone, finishes fusing around your mid-twenties.",
-      "visual": {
-        "type": "counter",
-        "from": 0,
-        "to": 25,
-        "suffix": " yrs",
-        "label": "Collarbone finishes"
-      }
-    },
-    {
-      "text": "Which means I was technically still under construction at twenty-five. Follow for more.",
+      "text": "The last fusion, at your collarbone, finishes around your mid-twenties.",
       "visual": {
         "type": "stick",
-        "pose": "stand",
-        "bubble": "Still building",
+        "pose": "think",
+        "bubble": "Done at 25?",
+        "label": "Collarbone finishes last"
+      },
+      "keywords": [
+        "collarbone",
+        "mid-twenties"
+      ]
+    },
+    {
+      "text": "Which means I was technically still under construction at 25.",
+      "visual": {
+        "type": "icon",
+        "icon": "warning",
         "label": "Under construction"
-      }
+      },
+      "keywords": [
+        "construction"
+      ]
+    },
+    {
+      "text": "And if anyone says you're done growing, remind them",
+      "visual": {
+        "type": "title",
+        "headline": "Still building"
+      },
+      "keywords": [
+        "growing"
+      ]
     }
   ],
   "youtube": {

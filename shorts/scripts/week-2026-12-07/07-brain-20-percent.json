@@ -6,15 +6,19 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "Your brain is two percent of your body weight, but it burns twenty percent of your energy.",
+      "text": "Your brain burns 20 percent of your energy.",
       "visual": {
         "type": "title",
-        "headline": "2% of you, 20% of your energy",
+        "headline": "20% of your energy",
         "icon": "brain"
-      }
+      },
+      "keywords": [
+        "brain",
+        "burns"
+      ]
     },
     {
-      "text": "That's about twenty watts, like a dim light bulb that never switches off.",
+      "text": "Yet it's only 2 percent of your body weight.",
       "visual": {
         "type": "bars",
         "title": "Brain vs. body",
@@ -31,43 +35,84 @@
             "highlight": true
           }
         ]
-      }
+      },
+      "keywords": [
+        "weight"
+      ]
     },
     {
-      "text": "Most of it goes to keeping neurons ready to fire, pumping charged particles in and out.",
+      "text": "That's about 20 watts, like a dim light bulb that never switches off.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 20,
+        "suffix": " W",
+        "label": "Your brain's power draw"
+      },
+      "keywords": [
+        "watts",
+        "bulb"
+      ]
+    },
+    {
+      "text": "Most of it goes to keeping neurons ready to fire,",
       "visual": {
         "type": "xray",
         "organ": "brain",
         "label": "Ion pumps never stop"
-      }
+      },
+      "keywords": [
+        "neurons",
+        "fire"
+      ]
     },
     {
-      "text": "Thinking hard about a math problem barely raises that number. Your brain is busy either way.",
+      "text": "pumping charged particles in and out, every second, even while you sleep.",
       "visual": {
-        "type": "counter",
-        "from": 0,
-        "to": 5,
-        "prefix": "<",
-        "suffix": "%",
-        "label": "Extra energy for hard thinking"
-      }
+        "type": "icon",
+        "icon": "moon",
+        "label": "Even asleep"
+      },
+      "keywords": [
+        "pumping",
+        "sleep"
+      ]
+    },
+    {
+      "text": "Thinking hard about a math problem barely raises that number.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "Burning calories?",
+        "label": "Barely any extra"
+      },
+      "keywords": [
+        "barely"
+      ]
     },
     {
       "text": "So no, I can't claim my exams burned extra calories.",
       "visual": {
-        "type": "stick",
-        "pose": "think",
-        "bubble": "Worth a try",
-        "label": "Sorry, students"
-      }
+        "type": "title",
+        "headline": "Exams ≠ workout"
+      },
+      "keywords": [
+        "exams",
+        "calories"
+      ]
     },
     {
-      "text": "Comment the hardest thing you've ever studied.",
+      "text": "But even right now, doing nothing,",
       "visual": {
-        "type": "icon",
-        "icon": "brain",
-        "label": "Running at 20 W"
-      }
+        "type": "counter",
+        "from": 0,
+        "to": 20,
+        "suffix": "%",
+        "label": "Running nonstop"
+      },
+      "keywords": [
+        "nothing"
+      ]
     }
   ],
   "youtube": {

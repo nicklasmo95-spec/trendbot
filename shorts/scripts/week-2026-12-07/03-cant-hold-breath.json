@@ -6,12 +6,16 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "You can't hold your breath until you die. Your body won't let you.",
+      "text": "You physically can't hold your breath until you die.",
       "visual": {
         "type": "title",
-        "headline": "You can't hold your breath to death",
+        "headline": "You can't hold it till you die",
         "icon": "lungs"
-      }
+      },
+      "keywords": [
+        "can't",
+        "die"
+      ]
     },
     {
       "text": "The urge to breathe isn't oxygen running out. It's carbon dioxide building up in your blood.",
@@ -31,41 +35,98 @@
             "highlight": true
           }
         ]
-      }
+      },
+      "keywords": [
+        "carbon",
+        "dioxide"
+      ]
     },
     {
-      "text": "Hold it long enough and you pass out. Then your brainstem takes over and you breathe again.",
+      "text": "Hold it long enough and you pass out.",
       "visual": {
         "type": "stick",
         "pose": "fall",
-        "label": "Brainstem takes over"
-      }
+        "label": "Lights out"
+      },
+      "keywords": [
+        "pass",
+        "out"
+      ]
     },
     {
-      "text": "That's why it's deadly underwater: that automatic breath pulls in water.",
+      "text": "Then your brainstem takes over and you breathe again.",
+      "visual": {
+        "type": "xray",
+        "organ": "brain",
+        "label": "Brainstem takes over"
+      },
+      "keywords": [
+        "brainstem"
+      ]
+    },
+    {
+      "text": "Underwater, that automatic breath pulls in water. That's why it's deadly.",
       "visual": {
         "type": "icon",
         "icon": "warning",
         "label": "Never practice underwater"
-      }
+      },
+      "keywords": [
+        "underwater",
+        "deadly"
+      ]
     },
     {
-      "text": "Most people manage under two minutes. Freedivers who breathe pure oxygen first have gone past twenty.",
+      "text": "Most people manage under two minutes.",
       "visual": {
         "type": "counter",
         "from": 0,
-        "to": 20,
-        "suffix": "+ min",
-        "label": "Oxygen-assisted records"
-      }
+        "to": 2,
+        "suffix": " min",
+        "label": "Typical breath-hold"
+      },
+      "keywords": [
+        "minutes"
+      ]
     },
     {
-      "text": "I think it's the best safety system you own. Follow for more.",
+      "text": "Freedivers who breathe pure oxygen first have gone past twenty minutes.",
       "visual": {
-        "type": "icon",
-        "icon": "brain",
-        "label": "Built-in failsafe"
-      }
+        "type": "bars",
+        "title": "Longest breath-holds",
+        "items": [
+          {
+            "label": "Most people",
+            "value": 2,
+            "display": "<2 min"
+          },
+          {
+            "label": "Freediver + O2",
+            "value": 10,
+            "display": "20+ min",
+            "highlight": true
+          }
+        ]
+      },
+      "keywords": [
+        "freedivers",
+        "oxygen"
+      ]
+    },
+    {
+      "text": "I think it's the best safety system you own. Because no matter how hard you try,",
+      "visual": {
+        "type": "list",
+        "title": "Your failsafe",
+        "items": [
+          "CO2 alarm",
+          "Blackout",
+          "Auto-breath"
+        ]
+      },
+      "keywords": [
+        "safety"
+      ]
     }
   ],
   "youtube": {

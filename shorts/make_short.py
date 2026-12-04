@@ -24,11 +24,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from styles import DEFAULT_STYLE, STYLES  # noqa: E402
 from tts import SR, synth  # noqa: E402
 import visuals as V  # noqa: E402
+import rules as R  # noqa: E402
 
 FPS = 30
 GAP = 0.12        # silence between scenes
 TAIL = 0.7        # hold at the end
 CAPTION_Y = 1300  # caption centre (above Shorts UI at the bottom)
+BEAT = 2.2        # rule 4: a clear visual change at least every 2.5 s -> zoom beat every 2.2 s inside a scene
+LOOP_TAIL = 0.15  # rule 3: a loop ending cuts straight back to the hook (no long hold)
 
 # ---------------- audio ----------------
 
@@ -89,7 +92,7 @@ def build_audio(scene_audio, total, style, out_path):
 # ---------------- captions ----------------
 
 
-def chunk_words(words, max_words=3):
+def chunk_words(words, max_words=R.CAPTION_MAX_WORDS):
     """Group word timings into 1-3 word caption chunks, breaking on punctuation."""
     chunks, cur = [], []
     for w in words:
@@ -114,16 +117,20 @@ def draw_captions(img, chunks, t, S):
     base = 96
     f = V.font(base)
     space = f.getlength(" ") * 1.8 + max(6, base // 10)  # leave room for the outline stroke
-    widths = [f.getlength(w) for w in words]
+    kw_scale = [1.06 if len(w) > 3 and w[3] else 1.0 for w in active]
+    widths = [f.getlength(w) * k * 1.1 for w, k in zip(words, kw_scale)]  # room for the pop + keyword size
     total = sum(widths) + space * (len(words) - 1)
     scale = min(1.0, 840 / total)  # keep clear of the right-hand action rail if total else 1
     x = V.CX - total * scale / 2
     cur_i = max([i for i, w in enumerate(active) if w[1] <= t] or [0])
-    for i, (w_txt, wd, (_, ws, we)) in enumerate(zip(words, widths, active)):
+    # rule 5: numbers and keywords always in the keyword colour, the spoken word pops (and is coloured if plain)
+    kw_col = S["accent2"] if S["accent2"] != S["caption_hl"] else S["accent"]
+    for i, (w_txt, wd, w) in enumerate(zip(words, widths, active)):
+        ws, key = w[1], len(w) > 3 and w[3]
         current = i == cur_i
         pop = 1 + 0.10 * (1 - V.ease_out((t - ws) / 0.12)) if current else 1
-        size = int(base * scale * pop)
-        col = S["caption_hl"] if current else S["caption_fg"]
+        size = int(base * scale * pop * (1.06 if key else 1))
+        col = kw_col if key else S["caption_hl"] if current else S["caption_fg"]
         cx = x + wd * scale / 2
         d.text((cx, CAPTION_Y), w_txt, font=V.font(size), fill=col + (255,), anchor="mm",
                stroke_width=max(6, size // 10), stroke_fill=S["caption_stroke"] + (255,))
@@ -139,6 +146,14 @@ def _init(job):
     _G.update(job)
     S = job["S"]
     _G["bg"] = V.make_background(S, seed=len(job["title"]))
+    # beat spotlight: an accent glow behind the visual that switches on/off on every beat (rule 4)
+    yy, xx = np.mgrid[0:V.H, 0:V.W]
+    r = np.sqrt(((xx - V.CX) / 620.0) ** 2 + ((yy - 760) / 760.0) ** 2)
+    glow = np.clip(1 - r, 0, 1) ** 1.6 * 0.38
+    bg = np.asarray(_G["bg"].convert("RGB"), np.float32)
+    acc = np.array(S["accent"], np.float32)
+    _G["bg_spot"] = Image.fromarray((bg * (1 - glow[..., None]) + acc * glow[..., None]).astype(np.uint8)).convert(
+        _G["bg"].mode)
     rng = np.random.default_rng(1)
     _G["grain"] = [rng.integers(0, 255, (V.H // 2, V.W // 2), dtype=np.uint8) for _ in range(6)] \
         if S.get("grain") else None
@@ -147,18 +162,29 @@ def _init(job):
 def render_frame(fi):
     S, scenes = _G["S"], _G["scenes"]
     t = fi / FPS
-    img = _G["bg"].copy()
     # current scene
     sc = scenes[0]
     for s in scenes:
         if t >= s["start"]:
             sc = s
     lt = t - sc["start"]
+    nb = int(lt // BEAT)
+    tgt = lambda b: 0.09 * (b % 2)
+    k_b = V.ease_out((lt - nb * BEAT) / 0.22) if nb else 1
+    spot = (nb % 2) * k_b + ((nb - 1) % 2) * (1 - k_b) if nb else 0.0
+    img = Image.blend(_G["bg"], _G["bg_spot"], spot) if spot > 0.01 else _G["bg"].copy()
     first = sc is scenes[0]
     # The first frame is what the Shorts feed shows while people scroll: the hook must be fully
     # on screen at frame 0, so scene 1 skips its intro animation (no fade, no pop-in).
     vt = lt + 0.8 if first else lt
     layer = V.render_visual(sc["visual"], vt, sc["dur"], S)
+    # rule 4 - no static scenes: slow camera push all the time + a punch-in zoom every BEAT seconds
+    # beats alternate punch-in / pull-back (+ spotlight above), so long scenes never hit a zoom ceiling
+    z = 1 + 0.008 * min(lt, 7) + tgt(nb - 1) + (tgt(nb) - tgt(nb - 1)) * k_b if nb else 1 + 0.008 * lt
+    if z > 1.001:
+        ax, ay = V.CX, 1150  # anchor low: the visual grows upward and never into the caption band
+        layer = layer.transform((V.W, V.H), Image.AFFINE, (1 / z, 0, ax - ax / z, 0, 1 / z, ay - ay / z),
+                                resample=Image.BILINEAR)
     # entrance: fade + slide up (not for the opening scene)
     k = 1.0 if first else V.ease_out(lt / 0.25)
     if k < 1:
@@ -219,9 +245,19 @@ def main():
     ap.add_argument("--tts", default="auto", choices=["auto", "edge", "espeak"])
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 2)
     ap.add_argument("--preview", action="store_true", help="only render a PNG contact sheet, no video")
+    ap.add_argument("--draft", action="store_true", help="render even if the script breaks the fixed rules")
     args = ap.parse_args()
 
     spec = json.load(open(args.script, encoding="utf-8"))
+    errs, warns, info = R.check(spec)
+    for w in warns:
+        print("  rule warning:", w)
+    if errs:
+        print("Script breaks the fixed rules (shorts/rules.py):")
+        for e in errs:
+            print("  -", e)
+        if not args.draft:
+            sys.exit("Fix the script (or use --draft for a test render).")
     style = spec.get("style", DEFAULT_STYLE)
     S = STYLES[style]
     os.makedirs(args.out, exist_ok=True)
@@ -237,8 +273,11 @@ def main():
                                      rate=spec.get("rate", "+8%"), engine=args.tts, lang=spec.get("lang", "en"))
         engines.add(eng)
         scene_audio.append((wav, t))
-        all_words += [(w, t + s, t + e) for w, s, e in words]
-        d = dur + GAP + (TAIL if i == len(spec["scenes"]) - 1 else 0)
+        kws = R.scene_keywords(sc)
+        all_words += [(w, t + s, t + e, R.is_keyword(w, kws)) for w, s, e in words]
+        last = i == len(spec["scenes"]) - 1
+        loop = last and not re.search(r"[.!?]$", sc["text"].strip())
+        d = dur + GAP + ((LOOP_TAIL if loop else TAIL) if last else 0)
         scenes.append({"start": t, "dur": d, "visual": sc.get("visual", {"type": "title", "headline": sc["text"]})})
         t += d
     total = t
@@ -307,6 +346,7 @@ def main():
         "scenes": [{"start": round(s["start"], 2), "dur": round(s["dur"], 2), "type": s["visual"].get("type"),
                     "text": sc["text"]} for s, sc in zip(scenes, spec["scenes"])],
         "words": len(all_words),
+        "rules": {"errors": errs, "warnings": warns, **info},
     }
     with open(os.path.join(args.out, f"{slug}.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=2)

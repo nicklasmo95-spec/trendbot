@@ -6,66 +6,118 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "Your heart will beat about three billion times, and it never gets a day off.",
+      "text": "Your heart will beat about 3 billion times.",
       "visual": {
         "type": "title",
-        "headline": "3 billion heartbeats",
+        "headline": "3 billion beats",
         "icon": "heart"
-      }
+      },
+      "keywords": [
+        "heart",
+        "beat"
+      ]
     },
     {
-      "text": "That's roughly a hundred thousand beats every single day.",
+      "text": "That's roughly 100,000 beats every single day, with no day off.",
       "visual": {
         "type": "counter",
         "from": 0,
         "to": 100000,
         "label": "Beats per day"
-      }
+      },
+      "keywords": [
+        "beats"
+      ]
     },
     {
-      "text": "And its muscle cells barely replace themselves. At twenty-five, only about one percent renew each year.",
+      "text": "And its muscle cells barely replace themselves.",
       "visual": {
         "type": "xray",
         "organ": "heart",
-        "label": "~1% renewed per year"
-      }
+        "label": "Cells barely renew"
+      },
+      "keywords": [
+        "barely",
+        "replace"
+      ]
     },
     {
-      "text": "So even in old age, more than half your heart muscle cells are the originals.",
+      "text": "At 25, only about 1 percent renew each year.",
       "visual": {
         "type": "bars",
-        "title": "Heart muscle cells over a lifetime",
+        "title": "Heart cells renewed per year",
         "items": [
           {
-            "label": "Replaced",
-            "value": 4,
-            "display": "<50%"
+            "label": "Age 25",
+            "value": 10,
+            "display": "~1%",
+            "highlight": true
           },
           {
-            "label": "Original",
-            "value": 6,
-            "display": ">50%",
-            "highlight": true
+            "label": "Age 75",
+            "value": 4.5,
+            "display": "~0.45%"
           }
         ]
-      }
+      },
+      "keywords": [
+        "renew"
+      ]
     },
     {
-      "text": "That's why heart attack damage is so serious. The scar mostly stays.",
+      "text": "Even at 75, more than half your heart muscle cells are originals.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 50,
+        "prefix": ">",
+        "suffix": "%",
+        "label": "Original cells, for life"
+      },
+      "keywords": [
+        "originals"
+      ]
+    },
+    {
+      "text": "That's why heart attack damage is so serious: the scar mostly stays.",
       "visual": {
         "type": "icon",
         "icon": "warning",
         "label": "Damage doesn't regrow"
-      }
+      },
+      "keywords": [
+        "scar",
+        "stays"
+      ]
     },
     {
-      "text": "Honestly, I find that wild. Look after it, and follow for more.",
+      "text": "Honestly, I find that wild.",
       "visual": {
         "type": "stick",
         "pose": "celebrate",
-        "bubble": "Take care of it",
+        "bubble": "Wild!",
         "label": "Mostly as old as you"
-      }
+      },
+      "keywords": [
+        "wild"
+      ]
+    },
+    {
+      "text": "Sleep, move, skip the smokes. Because as long as you look after it,",
+      "visual": {
+        "type": "list",
+        "title": "Look after it",
+        "items": [
+          "Sleep",
+          "Move",
+          "No smoking"
+        ]
+      },
+      "keywords": [
+        "sleep",
+        "move",
+        "smokes"
+      ]
     }
   ],
   "youtube": {

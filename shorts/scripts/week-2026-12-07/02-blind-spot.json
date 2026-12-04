@@ -6,59 +6,101 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "There's a hole in your vision right now, and your brain is covering it up.",
+      "text": "Each of your eyes is blind in one spot.",
       "visual": {
         "type": "title",
-        "headline": "There's a hole in your vision",
+        "headline": "You're blind in one spot",
         "icon": "eye"
-      }
+      },
+      "keywords": [
+        "blind"
+      ]
     },
     {
-      "text": "It's where the optic nerve leaves your eye. There are no light sensors there at all.",
+      "text": "It's where the optic nerve exits. Zero light sensors there.",
       "visual": {
         "type": "xray",
         "organ": "eye",
         "label": "Optic nerve exit"
-      }
+      },
+      "keywords": [
+        "optic",
+        "nerve"
+      ]
     },
     {
-      "text": "Each eye has one, about fifteen degrees off to the side.",
+      "text": "It sits about 15 degrees off to the side of whatever you stare at.",
       "visual": {
         "type": "counter",
         "from": 0,
         "to": 15,
         "suffix": "°",
         "label": "Blind spot, off-center"
-      }
+      },
+      "keywords": [
+        "degrees"
+      ]
     },
     {
-      "text": "You never notice. Your other eye covers it, and your brain paints in the background.",
-      "visual": {
-        "type": "list",
-        "title": "Why you never see it",
-        "items": [
-          "Other eye covers it",
-          "Brain fills it in",
-          "Eyes keep moving"
-        ]
-      }
-    },
-    {
-      "text": "I tried it and it's unsettling: close your left eye, stare at one dot, and a second dot to its right just vanishes.",
+      "text": "You never notice, because your other eye covers the gap,",
       "visual": {
         "type": "stick",
-        "pose": "scared",
-        "bubble": "Where did it go?",
-        "label": "The two-dot test"
-      }
+        "pose": "think",
+        "bubble": "What gap?",
+        "label": "Other eye covers it"
+      },
+      "keywords": [
+        "notice",
+        "gap"
+      ]
     },
     {
-      "text": "Try it, then tell me if it worked.",
+      "text": "and your brain paints in the background, like Photoshop's fill tool.",
+      "visual": {
+        "type": "list",
+        "title": "How the hole hides",
+        "items": [
+          "Other eye covers it",
+          "Brain paints it in"
+        ]
+      },
+      "keywords": [
+        "paints",
+        "photoshop's"
+      ]
+    },
+    {
+      "text": "I tried it, and it's unsettling: close your left eye, stare at a dot,",
       "visual": {
         "type": "icon",
         "icon": "magnifier",
-        "label": "Try it now"
-      }
+        "label": "The two-dot test"
+      },
+      "keywords": [
+        "left",
+        "dot"
+      ]
+    },
+    {
+      "text": "and, at the right distance, a dot to its right vanishes.",
+      "visual": {
+        "type": "title",
+        "headline": "Gone."
+      },
+      "keywords": [
+        "vanishes"
+      ]
+    },
+    {
+      "text": "Your brain hides it so well, you'd never guess that",
+      "visual": {
+        "type": "xray",
+        "organ": "brain",
+        "label": "Fills the gap"
+      },
+      "keywords": [
+        "hides"
+      ]
     }
   ],
   "youtube": {

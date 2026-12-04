@@ -27,6 +27,7 @@ import glob
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+import rules as R
 import similarity as SIM
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -85,6 +86,24 @@ def motion_stats(fr, fps=10):
         cur = cur + 1 if s else 0
         longest = max(longest, cur)
     return {"longest_static_s": longest / fps, "mean_motion": float(diffs.mean())}
+
+
+def longest_without_change(fr, fps=10, thr=4.0):
+    """Rule 4: longest stretch (s) in which the picture never clearly changes, ignoring the caption band and
+    the progress bar (captions changing alone does not count as a visual change)."""
+    h = fr.shape[1]
+    mask = np.ones(fr.shape[1:], bool)
+    mask[: int(h * 0.02)] = False
+    mask[int(h * 0.61): int(h * 0.75)] = False
+    f = fr[:, mask]
+    longest, i, n = 0.0, 0, len(f)
+    while i < n - 1:
+        j = i + 1
+        while j < n and np.abs(f[j] - f[i]).mean() < thr:
+            j += 1
+        longest = max(longest, (j - i) / fps)
+        i = j
+    return longest
 
 
 def ui_zone_clutter(fr):
@@ -191,7 +210,12 @@ def review(meta_path):
     mx = max(durs)
     add("Pacing", "Scene length", 6 * band(mx, 1, 7, 5), 6, f"longest scene {mx:.1f}s (ideal <= 7s)")
     last = scenes[-1]["text"] if scenes else ""
-    add("Pacing", "CTA / loop at end", 5 if CTA.search(last) else 0, 5, f"last line: '{last[-60:]}'")
+    loop_ok = not CTA.search(last) and not re.search(r"[.!?]$", last.strip())
+    add("Pacing", "Seamless loop ending", 5 if loop_ok else 0, 5, f"last line: '{last[-60:]}' (half sentence, no CTA)")
+    # fixed script rules (shorts/rules.py): any break is a hard fail
+    if script:
+        r_err, r_warn, _ = R.check(script)
+        hard += r_err
 
     # ---------- technical (20) ----------
     lufs = loudness(video)
@@ -208,6 +232,11 @@ def review(meta_path):
     mo = motion_stats(fr)
     add("Visual", "No static stretches", 5 * band(mo["longest_static_s"], 0, 1.5, 2.5), 5,
         f"longest still {mo['longest_static_s']:.1f}s")
+    gap = longest_without_change(fr)
+    add("Visual", "Visual change every 2.5 s", 5 * band(gap, 0, R.BEAT_S, 1.0), 5,
+        f"longest stretch without a clear visual change: {gap:.1f}s (max {R.BEAT_S}s)")
+    if gap > R.BEAT_S + 0.5:
+        hard.append(f"Rule 4: {gap:.1f}s without a clear visual change (max {R.BEAT_S}s)")
     types = [s.get("type") for s in scenes]
     variety = len(set(types))
     repeats = max((len(list(g)) for g in _runs(types)), default=0)
@@ -259,7 +288,7 @@ def review(meta_path):
         f"style '{meta.get('style')}' (channel styles: {', '.join(ch['styles'])})")
     lang_ok = script.get("lang", "en") == ch["lang"]
     add("Monetisation", "Channel language", 2 if lang_ok else 0, 2, f"{script.get('lang', 'en')} vs {ch['lang']}")
-    human = len(re.findall(r"\b(I|I'm|my|we|our|jeg|vi)\b", " ".join(s["text"] for s in scenes)))
+    human = len(re.findall(r"\b(I|I'm|I've|[Mm]y|[Ww]e|[Oo]ur|[Jj]eg|[Vv]i)\b", " ".join(s["text"] for s in scenes)))
     add("Monetisation", "Own angle / commentary", min(human, 2) * 2, 4,
         f"{human} first-person lines (an own voice or opinion is the best defence against 'inauthentic content')")
 

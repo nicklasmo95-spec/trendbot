@@ -14,10 +14,13 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
    - **Inside Out** (`inside_out`): flade 2D røntgen-/anatomiforklaringer.
    - **Stick Story** (`stick_story`): tændstikmand-overlevelse ("Hvad ville du gøre?").
    - **Paper Atlas** (`paper_atlas`): historie med papir-udklip og kort.
-2. Skriv manuskriptet: **20-35 sek (ca. 55-90 ord)**, højt tempo, CTA til sidst. Hook-regler (de første 1-2 sek afgør, om folk swiper):
-   - Start med det mest konkrete og overraskende: et tal, et navn eller en påstand ("A teenager stayed awake for 264 hours."). Ikke en generisk "What happens if…"-indledning.
-   - Ingen pauser eller "…" i første sætning. Første ord skal sige noget.
-   - Scene 1 skal vise hook'en visuelt i fuld størrelse fra første billede (stor headline, tal eller tydeligt ikon). Pipelinen viser scene 1 uden intro-animation.
+2. Skriv manuskriptet efter de **faste regler** (håndhæves af `shorts/rules.py`; `make_short.py` nægter at rendere, og `review_short.py` giver hard fail ved brud):
+   1. **Længde: 75-90 ord** i alt (ca. 30-35 sek).
+   2. **Hook: første sætning maks. 12 ord**, og den starter direkte på den mest ekstreme konsekvens eller et konkret tal ("One man hiccuped nonstop for 68 years."). Ingen opvarmning ("What happens if", "Did you know", "Imagine", "Here's", "So"). Ingen "…". Scene 1 viser hook'en i fuld størrelse fra første billede.
+   3. **Ingen gentagne pointer** (hver sætning skal sige noget nyt). **Ingen CTA** ("follow for more", "comment", "save this", "subscribe"). Sidste scene er en **halv sætning uden slutpunktum**, der grammatisk løber direkte ind i videoens første ord (seamless loop). Eksempel: slut "…and doctors still can't explain how" → start "One man hiccuped nonstop for 68 years." Læs sidste linje + første sætning højt: det skal være én korrekt sætning.
+   4. **Visuelt skift mindst hvert 2,5 sek.** Renderen lægger selv zoom og spotlys hvert 2,2 sek, men skriv korte scener (maks. ca. 16 ord), og veksl mellem visual-typer (aldrig 3 ens i træk). **Samme ikon/organ må kun bruges én gang pr. video**, og brug standardikoner (question, warning, clock, brain, heart, eye) sparsomt. Foretræk counter, bars, map, stick og scene3d.
+   5. **Undertekster:** maks. 3 ord ad gangen (automatisk). Tal farves automatisk. Angiv 1-3 `keywords` pr. scene (de vigtigste ord), så de også farves.
+   Tjek altid med `python shorts/rules.py shorts/scripts/<slug>.json`, før du viser planen. Behold én "jeg"-linje (egen mening), fordi den beskytter indtjeningen.
    - Mål: mindst 70 % "Blev for at se mere" i Studio. Under 50 % betyder, at hook'en eller første billede ikke virker.
 3. Shotlist: én scene pr. sætning/beat. Vælg for hver scene en `visual`-type:
    `title` (headline, icon, sub) · `counter` (from, to, prefix, suffix, decimals, label) ·
@@ -31,7 +34,7 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 
 ## Trin 2: Produktion (når brugeren svarer Ja)
 1. Gem planen som `shorts/scripts/<slug>.json` i samme format som `shorts/scripts/example_no_sleep.json`
-   (title, style, lang, voice, rate, scenes[{text, visual}], youtube{title, description, tags}).
+   (title, style, lang, voice, rate, scenes[{text, visual, keywords}], youtube{title, description, tags}).
    - Engelsk stemme: `en-US-AndrewMultilingualNeural` (standard; reserve: `en-US-AndrewNeural`). Dansk: `da-DK-JeppeNeural`, `"lang": "da"`.
    - YouTube-titel ≤ 100 tegn, inkl. `#Shorts`; 3-5 hashtags i beskrivelsen.
 2. Hurtig kontrol: `python shorts/make_short.py shorts/scripts/<slug>.json --preview` → se PNG-kontaktarket og ret overlap.

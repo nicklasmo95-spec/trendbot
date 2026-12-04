@@ -6,62 +6,122 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "One man hiccuped nonstop for sixty-eight years.",
+      "text": "One man hiccuped nonstop for 68 years.",
       "visual": {
         "type": "title",
         "headline": "68 years of hiccups",
         "icon": "lungs"
-      }
+      },
+      "keywords": [
+        "hiccuped",
+        "nonstop"
+      ]
     },
     {
-      "text": "Charles Osborne started in 1922 and didn't stop until 1990.",
+      "text": "Charles Osborne started in 1922, while hoisting a 350-pound hog.",
       "visual": {
         "type": "counter",
         "from": 0,
         "to": 68,
         "suffix": " years",
-        "label": "Charles Osborne, 1922–1990"
-      }
+        "label": "Osborne, since 1922"
+      },
+      "keywords": [
+        "osborne",
+        "hog"
+      ]
     },
     {
-      "text": "Every hiccup is your diaphragm cramping. You gasp, and a flap in your throat snaps shut. That snap is the hic.",
+      "text": "Every hiccup is your diaphragm suddenly cramping.",
       "visual": {
         "type": "xray",
         "organ": "lungs",
-        "label": "Diaphragm spasm"
-      }
+        "label": "Diaphragm cramp"
+      },
+      "keywords": [
+        "diaphragm",
+        "cramping"
+      ]
     },
     {
-      "text": "Doctors still can't fully explain why we have them.",
-      "visual": {
-        "type": "icon",
-        "icon": "question",
-        "label": "Still unexplained"
-      }
-    },
-    {
-      "text": "One theory I love: it's a leftover reflex from ancient ancestors that breathed with gills.",
+      "text": "You gasp, and a flap in your throat slams shut. That snap is the hic.",
       "visual": {
         "type": "stick",
-        "pose": "think",
-        "bubble": "Fish reflex?",
-        "label": "Leftover from gills?"
-      }
+        "pose": "scared",
+        "bubble": "HIC!",
+        "label": "The flap slams shut"
+      },
+      "keywords": [
+        "flap",
+        "snap",
+        "hic"
+      ]
     },
     {
-      "text": "His estimated total: about 430 million hiccups. Comment your best cure.",
+      "text": "At his worst: 40 hiccups a minute.",
+      "visual": {
+        "type": "bars",
+        "title": "Hiccups per minute",
+        "items": [
+          {
+            "label": "You, a bad bout",
+            "value": 4,
+            "display": "~10"
+          },
+          {
+            "label": "Osborne",
+            "value": 10,
+            "display": "40",
+            "highlight": true
+          }
+        ]
+      },
+      "keywords": [
+        "worst"
+      ]
+    },
+    {
+      "text": "His lifetime total? Roughly 430 million.",
       "visual": {
         "type": "counter",
         "from": 0,
         "to": 430,
         "suffix": "M",
         "label": "Hiccups (estimate)"
-      }
+      },
+      "keywords": [
+        "lifetime",
+        "total"
+      ]
+    },
+    {
+      "text": "My favourite theory: it's a leftover reflex from ancient ancestors that breathed with gills.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "Fish reflex?",
+        "label": "Leftover from gills?"
+      },
+      "keywords": [
+        "gills",
+        "reflex"
+      ]
+    },
+    {
+      "text": "In 1990 they suddenly stopped, and doctors still can't explain how",
+      "visual": {
+        "type": "icon",
+        "icon": "question",
+        "label": "Still unexplained"
+      },
+      "keywords": [
+        "stopped"
+      ]
     }
   ],
   "youtube": {
     "title": "This Man Hiccuped for 68 Years Straight #Shorts",
-    "description": "Charles Osborne hiccuped from 1922 to 1990. Here's what a hiccup actually is, and why scientists think we still have them.\n\nSources: Guinness World Records, longest attack of hiccups (Charles Osborne); Straus C. et al. (2003) BioEssays, 'A phylogenetic hypothesis for the origin of hiccough'.\n\n#Shorts #science #humanbody #biology",
+    "description": "Charles Osborne hiccuped from 1922 to 1990. Here's what a hiccup actually is, and why scientists think we still have them.\n\nSources: Guinness World Records, longest attack of hiccups (Charles Osborne); Straus C. et al. (2003) BioEssays, 'A phylogenetic hypothesis for the origin of hiccough'. Guinness World Records: Osborne's hiccups began in 1922 while weighing a hog, at up to 40 per minute.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "hiccups",

@@ -6,15 +6,18 @@
   "rate": "+8%",
   "scenes": [
     {
-      "text": "Your stomach replaces its lining every few days, or it would digest itself.",
+      "text": "Your stomach is constantly trying to digest itself.",
       "visual": {
         "type": "title",
-        "headline": "Your stomach could digest itself",
-        "icon": "warning"
-      }
+        "headline": "Your stomach eats itself"
+      },
+      "keywords": [
+        "stomach",
+        "digest"
+      ]
     },
     {
-      "text": "Stomach acid sits around pH 1.5 to 3.5, as acidic as lemon juice or stronger.",
+      "text": "Stomach acid sits around pH 1.5 to 3.5. That's as acidic as lemon juice, or stronger.",
       "visual": {
         "type": "bars",
         "title": "Acidity (higher = stronger)",
@@ -36,10 +39,14 @@
             "highlight": true
           }
         ]
-      }
+      },
+      "keywords": [
+        "acid",
+        "lemon"
+      ]
     },
     {
-      "text": "A thick layer of mucus and bicarbonate keeps that acid off the stomach wall.",
+      "text": "A thick layer of mucus and bicarbonate keeps that acid off the wall.",
       "visual": {
         "type": "list",
         "title": "Three-layer defense",
@@ -48,33 +55,60 @@
           "Bicarbonate buffer",
           "Fast cell turnover"
         ]
-      }
+      },
+      "keywords": [
+        "mucus",
+        "bicarbonate"
+      ]
     },
     {
-      "text": "And the surface cells get replaced every three to five days, before the acid wins.",
+      "text": "And the surface cells get replaced every 3 to 5 days, before the acid wins.",
       "visual": {
         "type": "counter",
         "from": 0,
         "to": 5,
         "suffix": " days",
         "label": "Surface cells replaced"
-      }
+      },
+      "keywords": [
+        "replaced"
+      ]
     },
     {
-      "text": "I think this is the wildest part: a bacterium, H. pylori, often breaks that defense and causes ulcers.",
+      "text": "I think this is the wildest part: a bacterium, H. pylori, often breaks that defense",
       "visual": {
-        "type": "icon",
-        "icon": "warning",
-        "label": "Ulcer: defense fails"
-      }
+        "type": "xray",
+        "organ": "stomach",
+        "label": "H. pylori"
+      },
+      "keywords": [
+        "pylori",
+        "bacterium"
+      ]
     },
     {
-      "text": "That discovery won a Nobel Prize in 2005. Save this.",
+      "text": "and causes ulcers. Experts dismissed the idea, until it won a Nobel Prize in 2005.",
       "visual": {
         "type": "icon",
         "icon": "magnifier",
         "label": "Nobel Prize 2005"
-      }
+      },
+      "keywords": [
+        "ulcers",
+        "nobel"
+      ]
+    },
+    {
+      "text": "So right now, every single second,",
+      "visual": {
+        "type": "stick",
+        "pose": "scared",
+        "bubble": "Right now?!",
+        "label": "Every second"
+      },
+      "keywords": [
+        "second"
+      ]
     }
   ],
   "youtube": {

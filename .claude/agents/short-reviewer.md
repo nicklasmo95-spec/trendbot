@@ -23,6 +23,7 @@ Input: stien til `<slug>.json` (metadata fra `shorts/make_short.py`). Ingen sti 
    - Overlap, afskåret tekst, ulæselige undertekster, tomme scener, tekst i bunden/højre kant (Shorts-UI).
 
 3. **Indholdsbedømmelse** (læs script-JSON fra `meta["script"]`). Giv 0-10 på hver og begrund i én linje:
+   - **Faste regler** (`shorts/rules.py`, kør `python shorts/rules.py <script.json>`): 75-90 ord, hook maks. 12 ord der starter på den ekstreme konsekvens/et tal, ingen gentagne pointer, ingen CTA, sidste linje er en halv sætning der løber ind i første ord (læs slut + start højt, og hvis det ikke er én korrekt sætning, giv FIX med en omskrevet slutning), visuelt skift hvert 2,5 sek, intet ikon to gange. Ethvert brud = FIX eller REJECT, aldrig PUBLISH.
    - **Hook** — starter første sætning med et konkret tal, navn eller en påstand, og skaber den et åbent spørgsmål? En generisk "What happens if…"-start eller "…"-pause giver højst 5. Har `performance_log.csv` en `stayed_pct`-kolonne, så sammenlign med hooks fra videoer med høj og lav stayed_pct.
    - **Payoff** — leverer videoen et konkret, overraskende svar (tal, navn, mekanisme)?
    - **Klarhed** — kan en 14-årig følge den uden at spole tilbage?
