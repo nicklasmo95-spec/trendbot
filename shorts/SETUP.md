@@ -84,7 +84,7 @@ Kl. 09:15 hver dag hentes visninger (`performance_log.csv`), og din YPP-status s
    - laver 7 nye manuskripter, som du godkender. Hver video renderes og testes af `short-reviewer`, og kun PUBLISH går videre,
    - åbner `shorts/output/UPLOAD_PLAN.md` med titel, beskrivelse, tags og dato for hver video.
 3. **YouTube Studio → Opret → Upload videoer**: træk de 7 filer ind. For hver video: kopiér titel og beskrivelse fra planen, vælg **Planlæg** og den dato, der står i planen, kl. 17:00.
-4. Skriv til Claude: **"Uploadet."** Den lægger videoerne i kopi-tjekkets historik og pusher til GitHub.
+4. Skriv til Claude: **"Uploadet."** Den lægger videoerne i kopi-tjekkets historik (gemt lokalt på Mac'en) og pusher visningsloggen til GitHub.
 
 Hver 8.-10. upload foreslår Claude en lang samlevideo, som du uploader på samme måde.
 

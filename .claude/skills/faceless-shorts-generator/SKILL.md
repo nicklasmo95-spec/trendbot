@@ -78,5 +78,5 @@ Når brugeren skriver "søndag", "ugens videoer" eller lignende, så kør i denn
 3. Lav 7 nye Shorts (Trin 1-2b). Hvert manuskript skal godkendes af brugeren, og hver video skal have PUBLISH fra `short-reviewer`.
 4. `python shorts/weekly.py plan --start <mandag>` → åbn `shorts/output/UPLOAD_PLAN.md` for brugeren (`open`). Brugeren uploader og planlægger i YouTube Studio.
 5. Når brugeren siger, at det er uploadet: `python shorts/weekly.py uploaded <slug> ...` (lægger videoerne i kopi-tjekkets historik).
-6. `git add shorts/library.jsonl shorts/performance_log.csv && git commit -m "Uge <n>" && git push`.
+6. `git add shorts/performance_log.csv && git commit -m "Uge <n>" && git push`. (`library.jsonl` er i .gitignore og bliver kun på Mac'en.)
 Hver 8.-10. upload: foreslå en lang samlevideo (`compile_long.py`). Ved milepæle: `python shorts/monetization.py --subs <n> --shorts-views-90d <n>` med tal fra Studio.
