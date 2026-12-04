@@ -113,7 +113,7 @@ def draw_captions(img, chunks, t, S):
     words = [re.sub(r"[^\w'%$€£\-+.,!?]", "", w[0]).upper().strip() for w in active]
     base = 96
     f = V.font(base)
-    space = f.getlength(" ") * 1.8
+    space = f.getlength(" ") * 1.8 + max(6, base // 10)  # leave room for the outline stroke
     widths = [f.getlength(w) for w in words]
     total = sum(widths) + space * (len(words) - 1)
     scale = min(1.0, 840 / total)  # keep clear of the right-hand action rail if total else 1
@@ -233,7 +233,7 @@ def main():
     for i, sc in enumerate(spec["scenes"]):
         print(f"TTS {i + 1}/{len(spec['scenes'])}: {sc['text'][:60]}")
         wav, dur, words, eng = synth(sc["text"], os.path.join(tmp, f"s{i}"),
-                                     voice=spec.get("voice", "en-US-AndrewNeural"),
+                                     voice=spec.get("voice", "en-US-AndrewMultilingualNeural"),
                                      rate=spec.get("rate", "+8%"), engine=args.tts, lang=spec.get("lang", "en"))
         engines.add(eng)
         scene_audio.append((wav, t))

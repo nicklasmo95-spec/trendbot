@@ -15,3 +15,8 @@ research/*.json
 shorts/output/
 shorts/client_secret.json
 shorts/token.json
+shorts/library.jsonl
+
+# local environment
+.venv/
+.DS_Store

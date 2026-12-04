@@ -53,19 +53,38 @@ async def _edge(text, voice, rate, mp3_path):
     return words
 
 
+def _split_boundaries(words):
+    """edge-tts 7.x sometimes returns several words in one boundary ("In 1964", "part I").
+    Split them into single words, sharing the time span by word length."""
+    out = []
+    for txt, s, e in words:
+        parts = txt.split()
+        if len(parts) <= 1:
+            out.append((txt, s, e))
+            continue
+        weights = [len(p) + 1 for p in parts]
+        tot, t = sum(weights), s
+        for p, k in zip(parts, weights):
+            d = (e - s) * k / tot
+            out.append((p, t, t + d))
+            t += d
+    return out
+
+
 def _attach_punctuation(text, words):
     """edge-tts drops punctuation from boundary words; map back to script tokens when counts match."""
+    words = _split_boundaries(words)
     tokens = text.split()
     if len(tokens) == len(words):
         return [(tok, s, e) for tok, (_, s, e) in zip(tokens, words)]
     return words
 
 
-def synth(text, out_base, voice="en-US-AndrewNeural", rate="+8%", engine="auto", lang="en"):
+def synth(text, out_base, voice="en-US-AndrewMultilingualNeural", rate="+8%", engine="auto", lang="en"):
     wav = out_base + ".wav"
     if engine in ("auto", "edge"):
         # Microsoft's service sometimes drops a voice or rate-limits briefly: retry, then try similar voices.
-        backups = {"en": ["en-US-GuyNeural", "en-US-ChristopherNeural", "en-US-BrianNeural"],
+        backups = {"en": ["en-US-AndrewNeural", "en-US-GuyNeural", "en-US-ChristopherNeural", "en-US-BrianNeural"],
                    "da": ["da-DK-ChristelNeural"]}.get(lang, [])
         last = None
         offline = False
