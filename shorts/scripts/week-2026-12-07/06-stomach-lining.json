@@ -28,17 +28,12 @@
         "title": "Acidity (higher = stronger)",
         "items": [
           {
-            "label": "Water",
-            "value": 1,
-            "display": "pH 7"
-          },
-          {
             "label": "Lemon",
             "value": 6,
             "display": "pH ~2.3"
           },
           {
-            "label": "Stomach",
+            "label": "Stomach (strongest)",
             "value": 9,
             "display": "pH 1.5+",
             "highlight": true
@@ -92,14 +87,14 @@
       ]
     },
     {
-      "text": "and causes ulcers. Experts dismissed the idea, until it won a Nobel Prize in 2005.",
+      "text": "and causes ulcers. Doctors scoffed, so Barry Marshall drank the bacteria himself. Nobel Prize, 2005.",
       "visual": {
         "type": "icon",
         "icon": "magnifier",
-        "label": "Nobel Prize 2005"
+        "label": "He drank it. Nobel 2005"
       },
       "keywords": [
-        "ulcers",
+        "drank",
         "nobel"
       ]
     },

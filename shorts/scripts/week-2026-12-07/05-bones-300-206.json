@@ -89,22 +89,24 @@
     {
       "text": "Which means I was technically still under construction at 25.",
       "visual": {
-        "type": "icon",
-        "icon": "warning",
-        "label": "Under construction"
+        "type": "counter",
+        "from": 0,
+        "to": 25,
+        "label": "Age of last fusion"
       },
       "keywords": [
         "construction"
       ]
     },
     {
-      "text": "And if anyone says you're done growing, remind them",
+      "text": "So your skeleton is still finishing the job it started when",
       "visual": {
         "type": "title",
         "headline": "Still building"
       },
       "keywords": [
-        "growing"
+        "skeleton",
+        "finishing"
       ]
     }
   ],
