@@ -1,0 +1,109 @@
+{
+  "title": "Chunks of raw meat fell from a clear sky",
+  "slug": "kentucky-meat-shower-1876",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Day It Rained Meat in Kentucky (1876) #Shorts",
+    "description": "On 3 March 1876, flakes of what looked like raw meat fell from a clear sky over an area about 100 yards long near Olympia Springs, Bath County, Kentucky. Mrs. Crouch was making soap outside when it began. Two men tasted it and guessed mutton or venison. Later examinations reported lung tissue, muscle and cartilage. The leading theory, proposed by Dr. L. D. Kastenbine in 1876, is vultures vomiting their food - still unproven.\n\nSources: Kastenbine L.D. (1876) Louisville Medical News; Scientific American, 'The Great Kentucky Meat Shower mystery unwound by projectile vulture vomit'; The New York Times, 10 March 1876.\n\n#Shorts #mysteries #unexplained #history #creepy",
+    "tags": [
+      "Shorts",
+      "Kentucky meat shower",
+      "1876",
+      "unexplained",
+      "mysteries",
+      "strange history",
+      "vultures"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In 1876, chunks of raw meat fell from a clear sky.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-meat-rain"
+      },
+      "keywords": [
+        "meat",
+        "sky"
+      ]
+    },
+    {
+      "text": "It happened on a farm in Bath County, Kentucky.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "farm"
+      },
+      "keywords": [
+        "kentucky"
+      ]
+    },
+    {
+      "text": "A woman was making soap outside when meat started landing around her.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "soap"
+      },
+      "keywords": [
+        "soap",
+        "landing"
+      ]
+    },
+    {
+      "text": "Pieces up to 4 inches wide covered a strip 100 yards long.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "measure"
+      },
+      "keywords": [
+        "inches",
+        "yards"
+      ]
+    },
+    {
+      "text": "Two men tasted it and said it was mutton or venison.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "tasting"
+      },
+      "keywords": [
+        "tasted",
+        "mutton"
+      ]
+    },
+    {
+      "text": "Tests later found lung, muscle and cartilage.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "microscope"
+      },
+      "keywords": [
+        "lung",
+        "cartilage"
+      ]
+    },
+    {
+      "text": "The best guess is a flock of vultures throwing up mid-flight.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "vultures"
+      },
+      "keywords": [
+        "vultures",
+        "throwing"
+      ]
+    },
+    {
+      "text": "I'd call that disgusting, but nobody has ever proven it, so",
+      "visual": {
+        "type": "stickfig",
+        "shot": "narrator"
+      },
+      "keywords": [
+        "proven"
+      ]
+    }
+  ]
+}

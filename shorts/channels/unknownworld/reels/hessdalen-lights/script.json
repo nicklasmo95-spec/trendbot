@@ -1,0 +1,99 @@
+{
+  "title": "Glowing lights have haunted one Norwegian valley",
+  "slug": "hessdalen-lights",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Valley in Norway Where Lights Still Can't Be Explained #Shorts",
+    "description": "Since at least the 1930s, and very often from late 1981, people in the Hessdalen valley in central Norway have reported glowing lights that hover and then shoot off. Project Hessdalen's 1984 field campaign logged 188 sightings in five weeks and recorded some on radar. An automatic measurement station has watched the valley since 1998. Proposed causes include burning dust, radon decay and the valley's rocks acting like a battery; none is confirmed.\n\nSources: Project Hessdalen (hessdalen.org), 1984 technical report; Teodorani M. (2004) Journal of Scientific Exploration 18(2), 'A long-term scientific survey of the Hessdalen phenomenon'; Paiva G.S. & Taft C.A. (2010) J. Atmos. Sol.-Terr. Phys., radon hypothesis.\n\n#Shorts #unexplained #mysteries #norway #ufo",
+    "tags": [
+      "Shorts",
+      "Hessdalen lights",
+      "Norway",
+      "unexplained",
+      "mysteries",
+      "UFO",
+      "strange lights"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Glowing lights have haunted one Norwegian valley for over 40 years.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-lights"
+      },
+      "keywords": [
+        "glowing",
+        "norwegian"
+      ]
+    },
+    {
+      "text": "The valley is Hessdalen, and the lights hang in the air, then shoot away.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hover-shoot"
+      },
+      "keywords": [
+        "hessdalen",
+        "shoot"
+      ]
+    },
+    {
+      "text": "In 1984, scientists logged 188 sightings in just five weeks.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "logbook"
+      },
+      "keywords": [
+        "scientists",
+        "weeks"
+      ]
+    },
+    {
+      "text": "Some of them even showed up on radar.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "radar"
+      },
+      "keywords": [
+        "radar"
+      ]
+    },
+    {
+      "text": "Since 1998, a robot station has watched the valley around the clock.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "station"
+      },
+      "keywords": [
+        "robot",
+        "clock"
+      ]
+    },
+    {
+      "text": "Theories range from burning dust to radon to rocks acting like a giant battery.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "theories"
+      },
+      "keywords": [
+        "radon",
+        "battery"
+      ]
+    },
+    {
+      "text": "I'd camp there for a week, because nobody can explain why",
+      "visual": {
+        "type": "stickfig",
+        "shot": "narrator"
+      },
+      "keywords": [
+        "camp",
+        "explain"
+      ]
+    }
+  ]
+}

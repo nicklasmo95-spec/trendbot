@@ -1,0 +1,109 @@
+{
+  "title": "Up to 400 people danced and could not stop",
+  "slug": "dancing-plague-1518",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Town That Couldn't Stop Dancing (1518) #Shorts",
+    "description": "In July 1518 a woman began dancing in the streets of Strasbourg. Within weeks, somewhere between 50 and 400 people had joined her. The city hired musicians and built a stage, believing more dancing would cure it. Later chronicles claim some dancers died; the city's own records don't give a death toll. Historian John Waller links it to famine, disease and fear (mass psychogenic illness).\n\nSources: Waller J. (2008) 'A Time to Dance, a Time to Die'; Waller J. (2009) The Lancet 373, 'A forgotten plague: making sense of dancing mania'; Encyclopaedia Britannica, 'Dancing plague of 1518'.\n\n#Shorts #history #mysteries #creepy #strangehistory",
+    "tags": [
+      "Shorts",
+      "dancing plague",
+      "1518",
+      "Strasbourg",
+      "history mysteries",
+      "strange history",
+      "mass hysteria"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In 1518, up to 400 people danced and could not stop.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-dancers"
+      },
+      "keywords": [
+        "danced",
+        "stop"
+      ]
+    },
+    {
+      "text": "It began in Strasbourg, with one woman dancing alone in the street.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "one-woman"
+      },
+      "keywords": [
+        "strasbourg",
+        "alone"
+      ]
+    },
+    {
+      "text": "She danced for days, and within weeks dozens of strangers joined her.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "joiners"
+      },
+      "keywords": [
+        "days",
+        "strangers"
+      ]
+    },
+    {
+      "text": "Doctors blamed hot blood, so the city hired musicians and built a stage.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "stage"
+      },
+      "keywords": [
+        "musicians",
+        "stage"
+      ]
+    },
+    {
+      "text": "That only made it spread.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "spread"
+      },
+      "keywords": [
+        "spread"
+      ]
+    },
+    {
+      "text": "Later chronicles claim some danced until they collapsed and died.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "collapse"
+      },
+      "keywords": [
+        "collapsed",
+        "died"
+      ]
+    },
+    {
+      "text": "Historians blame famine and fear, which can push a whole town into a trance.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "famine"
+      },
+      "keywords": [
+        "famine",
+        "trance"
+      ]
+    },
+    {
+      "text": "I'd never believe it if the city's own records didn't say that",
+      "visual": {
+        "type": "stickfig",
+        "shot": "records"
+      },
+      "keywords": [
+        "records"
+      ]
+    }
+  ]
+}

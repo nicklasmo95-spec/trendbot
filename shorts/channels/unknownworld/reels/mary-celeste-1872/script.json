@@ -1,0 +1,109 @@
+{
+  "title": "A ship was found sailing with 10 people missing",
+  "slug": "mary-celeste-1872",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Ghost Ship Found With Its Crew Gone (Mary Celeste) #Shorts",
+    "description": "In December 1872, the crew of the Dei Gratia found the brigantine Mary Celeste drifting between the Azores and Portugal. Her cargo of 1,701 barrels of alcohol was nearly intact (nine were empty), there were about six months of food and water aboard, and the only lifeboat was gone. Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia and seven crew were never found.\n\nSources: Royal Museums Greenwich, 'The mystery of the Mary Celeste'; Encyclopaedia Britannica, 'Mary Celeste'; Smithsonian Magazine (2024), abandoned merchant ship 1872.\n\n#Shorts #mysteries #unsolved #history #ghostship",
+    "tags": [
+      "Shorts",
+      "Mary Celeste",
+      "ghost ship",
+      "unsolved mysteries",
+      "1872",
+      "history mysteries",
+      "ocean mysteries"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In 1872, a ship was found sailing with 10 people missing.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-ghost-ship"
+      },
+      "keywords": [
+        "ship",
+        "missing"
+      ]
+    },
+    {
+      "text": "The Mary Celeste was drifting off the Azores, still in good shape.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "drifting"
+      },
+      "keywords": [
+        "celeste",
+        "azores"
+      ]
+    },
+    {
+      "text": "Her cargo of 1,701 barrels of alcohol was almost untouched.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "barrels"
+      },
+      "keywords": [
+        "barrels",
+        "alcohol"
+      ]
+    },
+    {
+      "text": "There was six months of food and water on board.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "galley"
+      },
+      "keywords": [
+        "food",
+        "water"
+      ]
+    },
+    {
+      "text": "The captain, his wife, their two-year-old daughter and seven crew were gone.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "family"
+      },
+      "keywords": [
+        "captain",
+        "daughter"
+      ]
+    },
+    {
+      "text": "Only the lifeboat was missing, as if they left in a hurry.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "lifeboat"
+      },
+      "keywords": [
+        "lifeboat",
+        "hurry"
+      ]
+    },
+    {
+      "text": "Not one of them was ever seen again.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "empty-sea"
+      },
+      "keywords": [
+        "seen"
+      ]
+    },
+    {
+      "text": "I've read every theory, and none of them explains why",
+      "visual": {
+        "type": "stickfig",
+        "shot": "narrator"
+      },
+      "keywords": [
+        "theory"
+      ]
+    }
+  ]
+}

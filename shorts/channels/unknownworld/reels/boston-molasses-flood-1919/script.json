@@ -1,0 +1,109 @@
+{
+  "title": "A wave of molasses killed 21 people",
+  "slug": "boston-molasses-flood-1919",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "Boston's Deadly Wave of Molasses (1919) #Shorts",
+    "description": "On 15 January 1919, a storage tank holding about 2.3 million US gallons of molasses burst in Boston's North End. A wave estimated at around 25 feet high and 35 mph killed 21 people and injured about 150. It damaged the elevated railway and trapped people and horses. Locals long said the area smelled sweet on hot days.\n\nSources: Puleo S. (2003) 'Dark Tide: The Great Boston Molasses Flood of 1919'; Sharp N. et al. (2016) American Physical Society DFD, molasses flood fluid dynamics; Encyclopaedia Britannica, 'Great Molasses Flood'.\n\n#Shorts #history #boston #strangehistory #mysteries",
+    "tags": [
+      "Shorts",
+      "molasses flood",
+      "Boston",
+      "1919",
+      "strange history",
+      "disaster",
+      "history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In 1919, a wave of molasses killed 21 people in Boston.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-wave"
+      },
+      "keywords": [
+        "molasses",
+        "boston"
+      ]
+    },
+    {
+      "text": "A giant tank holding about 2.3 million gallons burst on a mild January day.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "tank-burst"
+      },
+      "keywords": [
+        "tank",
+        "burst"
+      ]
+    },
+    {
+      "text": "The wave was around 25 feet tall and moved at 35 miles an hour.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "wave-size"
+      },
+      "keywords": [
+        "feet",
+        "miles"
+      ]
+    },
+    {
+      "text": "It flattened buildings and bent the steel of an elevated railway.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "railway"
+      },
+      "keywords": [
+        "buildings",
+        "railway"
+      ]
+    },
+    {
+      "text": "People and horses got stuck like flies on flypaper.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "stuck"
+      },
+      "keywords": [
+        "horses",
+        "stuck"
+      ]
+    },
+    {
+      "text": "Rescuers waded through cold syrup that was hardening around them.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "rescuers"
+      },
+      "keywords": [
+        "rescuers",
+        "syrup"
+      ]
+    },
+    {
+      "text": "For decades, locals said the street smelled sweet on hot days.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "sweet-smell"
+      },
+      "keywords": [
+        "sweet"
+      ]
+    },
+    {
+      "text": "I can't look at molasses now without remembering that",
+      "visual": {
+        "type": "stickfig",
+        "shot": "narrator"
+      },
+      "keywords": [
+        "jar"
+      ]
+    }
+  ]
+}
