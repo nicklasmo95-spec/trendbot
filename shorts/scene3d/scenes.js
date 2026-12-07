@@ -490,7 +490,7 @@ export const SCENES = {
           s.position.set((i - 1) * 1.7, 2.4 + kk * 1.4, 0.6); s.material.opacity = Math.min(1, (1 - kk) * 2);
           s.material.rotation = Math.sin(t * 3 + i) * 0.25;
         });
-        if (word) { word.position.set(1.9, 3.3, 0.5); word.material.opacity = 1; }
+        if (word) { word.position.set(1.95, 1.1, 0.8); word.material.opacity = 1; }
       };
     } else if (action === "point") {
       // explaining: arm points at a big pulsing word, mouth talking
