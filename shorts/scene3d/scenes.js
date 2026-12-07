@@ -792,8 +792,8 @@ export const SCENES = {
       cam.position.x = Math.sin(t * 0.5) * 0.3;
       // sound words sit beside the head, never up in the 2D headline zone
       if (word && camZ === null) { word.position.y = Math.min(word.position.y, 2.55); if (Math.abs(word.position.x) < 1.75) word.position.x = Math.sign(word.position.x || -1) * 1.75;
-        // keep the word off the face and inside the frame (inner edge >= 1.15, outer edge <= 3.4)
-        if (!params.free) { const w = Math.min(word.scale.x, 2.25), sg = Math.sign(word.position.x); word.scale.set(w, w / 2, 1); word.position.x = sg * Math.max(Math.abs(word.position.x), 1.15 + w / 2); word.position.x = sg * Math.min(Math.abs(word.position.x), 3.4 - w / 2); } }
+        // keep the word off the face and inside the frame (inner edge >= 1.15, outer edge <= 3.15, survives the beat zoom)
+        if (!params.free) { const w = Math.min(word.scale.x, 2.0), sg = Math.sign(word.position.x); word.scale.set(w, w / 2, 1); word.position.x = sg * Math.max(Math.abs(word.position.x), 1.15 + w / 2); word.position.x = sg * Math.min(Math.abs(word.position.x), 3.15 - w / 2); } }
       if (camZ !== null) cam.position.z = camZ;
       cam.lookAt(0, camLook, 0);
     };
