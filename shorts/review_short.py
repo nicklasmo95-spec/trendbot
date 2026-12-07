@@ -237,7 +237,8 @@ def review(meta_path):
         f"longest stretch without a clear visual change: {gap:.1f}s (max {R.BEAT_S}s)")
     if gap > R.BEAT_S + 0.5:
         hard.append(f"Rule 4: {gap:.1f}s without a clear visual change (max {R.BEAT_S}s)")
-    types = [s.get("type") for s in scenes]
+    types = ([R.vkey(sc.get("visual", {})) for sc in script["scenes"]] if script.get("scenes")
+             else [s.get("type") for s in scenes])
     variety = len(set(types))
     repeats = max((len(list(g)) for g in _runs(types)), default=0)
     add("Visual", "Scene variety", 5 * min(variety / 4, 1) * (1 if repeats < 3 else 0.5), 5,

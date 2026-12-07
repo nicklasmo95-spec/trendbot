@@ -33,6 +33,8 @@ function textSprite(txt, color, size = 1) {
   c.width = 512; c.height = 256;
   const x = c.getContext("2d");
   x.font = "900 150px Inter, Arial Black, sans-serif";
+  const tw = x.measureText(txt).width;
+  if (tw > 460) x.font = `900 ${Math.floor(150 * 460 / tw)}px Inter, Arial Black, sans-serif`;
   x.textAlign = "center"; x.textBaseline = "middle";
   x.lineJoin = "round"; x.lineWidth = 26; x.strokeStyle = "#0a0f1e";
   x.strokeText(txt, 256, 128);
@@ -228,7 +230,7 @@ export const SCENES = {
     const word = params.word ? textSprite(params.word, P.css.accent, 1.4) : null;
     if (word) scene.add(word);
     const period = params.period || 1.0;
-    let update;
+    let update, camZ = null, camLook = 0.65;
 
     if (action === "heartbeat") {
       const sh = new THREE.Shape();
@@ -365,6 +367,125 @@ export const SCENES = {
         ch.mouth.scale.set(1.3, 0.35 + 0.2 * w, 0.5);
         if (word) { word.position.set(-1.9, 2.7 + w * 0.1, 0.5); word.material.opacity = 1; word.material.rotation = 0.15; }
       };
+    } else if (action === "lift") {
+      // hoisting a cartoon hog; every hic makes the hog bounce
+      const pig = new THREE.Group();
+      const pink = 0xffa3b5;
+      const pb = inked(new THREE.SphereGeometry(0.75, 28, 20), pink, 0.05); pb.scale.set(1.45, 1, 1); pig.add(pb);
+      const ph = inked(new THREE.SphereGeometry(0.5, 24, 18), pink, 0.04); ph.position.set(1.05, 0.25, 0); pig.add(ph);
+      const sn = inked(new THREE.CylinderGeometry(0.2, 0.2, 0.18, 20), 0xff8da4, 0.03); sn.rotation.z = Math.PI / 2; sn.position.set(1.52, 0.2, 0); pig.add(sn);
+      for (const s of [-1, 1]) {
+        const ear = inked(new THREE.ConeGeometry(0.15, 0.3, 12), pink, 0.03); ear.position.set(0.95, 0.72, s * 0.25); ear.rotation.z = -0.3; pig.add(ear);
+        const eye = new THREE.Mesh(new THREE.SphereGeometry(0.06, 10, 8), new THREE.MeshBasicMaterial({ color: 0x0a0f1e })); eye.position.set(1.42, 0.42, s * 0.2); pig.add(eye);
+        for (const fx of [-0.55, 0.55]) { const l = inked(new THREE.CylinderGeometry(0.11, 0.11, 0.4, 10), pink, 0.03); l.position.set(fx, -0.8, s * 0.35); pig.add(l); }
+      }
+      const tail = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.035, 8, 16, Math.PI * 1.6), toon(pink)); tail.position.set(-1.12, 0.25, 0); pig.add(tail);
+      pig.scale.setScalar(0.75); pig.rotation.y = -0.5;
+      scene.add(pig);
+      update = (t) => {
+        const k = (t + 0.1) % 1.2, hic = pulse(k / 0.3);
+        const strain = 0.5 + 0.5 * Math.sin(t * 9);
+        ch.arms[0].rotation.set(-1.2, 0, -0.1); ch.arms[1].rotation.set(-1.2, 0, 0.1);
+        ch.body.scale.set(1 + 0.04 * strain, 1 - 0.04 * strain + 0.08 * hic, 1);
+        ch.body.position.y = 0.25 * hic;
+        pig.position.set(0, 1.2 + ch.body.position.y + 0.45 * hic, 1.55);
+        pig.rotation.z = Math.sin(t * 3) * 0.08 + 0.2 * hic;
+        for (const e of ch.eyes) { e.scale.set(1 + 0.3 * hic, 0.6 + 0.6 * hic, 1); }
+        ch.mouth.scale.set(1.2, 0.3 + 1.2 * hic, 0.5);
+        ch.head.rotation.x = -0.25 * hic;
+        if (word) { word.position.set(-1.9, 3.3, 0.5); word.material.opacity = 1; }
+      };
+    } else if (action === "diaphragm" || action === "gasp") {
+      // see-through body: lungs + diaphragm dome (diaphragm) or the throat flap close-up (gasp)
+      const front = (m) => { m.renderOrder = 2; m.material.depthTest = false; return m; };
+      const lungs = [-1, 1].map((sx) => {
+        const l = front(new THREE.Mesh(new THREE.SphereGeometry(0.42, 24, 18), glow(0x7fd8ff, 0.9)));
+        l.scale.set(0.85, 1.25, 0.6); l.position.set(sx * 0.42, 1.35, 0.4); ch.body.add(l); return l;
+      });
+      const dome = front(new THREE.Mesh(new THREE.SphereGeometry(0.85, 32, 12, 0, Math.PI * 2, 0, Math.PI / 2), glow(0xff8a3d, 0.95)));
+      dome.scale.set(1, 0.35, 0.6); dome.position.set(0, 0.72, 0.4); ch.body.add(dome);
+      const pipe = front(new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.75, 16), glow(0xffd1dc, 0.9)));
+      pipe.position.set(0, 1.62, 0.9); ch.body.add(pipe);
+      const flapPivot = new THREE.Group(); flapPivot.position.set(-0.12, 1.92, 0.95); ch.body.add(flapPivot);
+      const flap = front(new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.06, 0.12), glow(0xff3355, 1)));
+      flap.position.x = 0.15; flapPivot.add(flap);
+      const ringA = ring();
+      update = (t) => {
+        const k = (t + 0.08) % 0.9, hic = pulse(k / 0.25), snap = k < 0.3 ? ease(k / 0.12) : 1 - ease((k - 0.3) / 0.4);
+        dome.scale.set(1, 0.35 - 0.2 * hic, 0.6); dome.position.y = 0.72 - 0.12 * hic;
+        lungs.forEach((l) => l.scale.set(0.85 + 0.15 * hic, 1.25 + 0.2 * hic, 0.6));
+        flapPivot.rotation.z = action === "gasp" ? -1.2 + 1.2 * snap : -1.2 + 0.8 * hic;
+        ch.mouth.scale.set(1.1, 0.4 + 1.3 * hic, 0.5);
+        ch.body.position.y = 0.15 * hic;
+        ringA.position.set(0, action === "gasp" ? 2.0 : 0.25, 1.0);
+        ringA.scale.setScalar(1 + k * 2.5); ringA.material.opacity = Math.max(0, 0.8 - k * 1.3);
+        if (action === "gasp") { camZ = 12.5; camLook = 1.25; } else { camZ = 15; camLook = 0.9; }
+        if (word) {
+          word.position.set(action === "gasp" ? -1.0 : -1.15, action === "gasp" ? 2.45 : 3.5, 0.8);
+          word.material.opacity = Math.max(hic, 0.25); const s = action === "gasp" ? 0.6 : 0.85; word.scale.set(1.8 * s * (1 + 0.2 * hic), 0.9 * s * (1 + 0.2 * hic), 1);
+        }
+      };
+    } else if (action === "rain") {
+      // the lifetime pile: HIC! signs rain down and stack up
+      const N = 26, signs = [];
+      for (let i = 0; i < N; i++) { const s = textSprite("HIC!", i % 3 ? P.css.accent : P.css.accent2, 0.7); scene.add(s); signs.push(s); }
+      update = (t) => {
+        signs.forEach((s, i) => {
+          const t0 = (i * 0.11) % 2.9 - 0.4, x = Math.sin(i * 12.9898) * 2.4, rest = -0.95 + Math.floor(i / 6) * 0.38 + (i % 2) * 0.1;
+          const u = Math.max(0, t - t0), y = Math.max(rest, 2.9 - 0.5 * 18 * u * u);
+          s.position.set(x, y, 1.0 + (i % 5) * 0.1); s.material.rotation = Math.sin(i * 3.1) * 0.35 + (y > rest ? Math.sin(t * 6 + i) * 0.15 : 0);
+          s.material.opacity = 1;
+        });
+        ch.head.rotation.x = -0.35; ch.eyes.forEach((e) => e.scale.setScalar(1.35));
+        ch.mouth.scale.set(1.1, 1.2, 0.5);
+        ch.arms[0].rotation.z = -2.4 + Math.sin(t * 7) * 0.2; ch.arms[1].rotation.z = 2.4 - Math.sin(t * 7) * 0.2;
+        ch.body.position.y = Math.abs(Math.sin(t * 3.5)) * 0.12;
+        if (word) { word.position.set(1.9, 3.3, 0.5); word.material.opacity = 1; word.scale.set(2.2, 1.1, 1); }
+      };
+    } else if (action === "fish") {
+      // gill theory: a fish circles him, gill slits on his neck light up
+      const fish = new THREE.Group();
+      const fb = inked(new THREE.SphereGeometry(0.5, 24, 16), 0xffa53d, 0.04); fb.scale.set(1.5, 0.9, 0.7); fish.add(fb);
+      const ft = inked(new THREE.ConeGeometry(0.38, 0.6, 3), 0xff7b2e, 0.03); ft.rotation.z = Math.PI / 2; ft.position.x = -0.9; fish.add(ft);
+      const fe = new THREE.Mesh(new THREE.SphereGeometry(0.08, 10, 8), new THREE.MeshBasicMaterial({ color: 0x0a0f1e })); fe.position.set(0.45, 0.12, 0.3); fish.add(fe);
+      const fishGills = [0, 1, 2].map((i) => { const g = new THREE.Mesh(new THREE.TorusGeometry(0.16, 0.025, 6, 12, Math.PI), glow(0xc0392b)); g.position.set(0.18 - i * 0.12, 0, 0.33); g.rotation.z = -Math.PI / 2; fish.add(g); return g; });
+      scene.add(fish);
+      const gills = [];
+      for (const sx of [-1, 1]) for (let i = 0; i < 3; i++) {
+        const g = new THREE.Mesh(new THREE.TorusGeometry(0.12, 0.03, 6, 12, Math.PI), glow(P.accent, 0.9));
+        g.position.set(sx * (0.62 + i * 0.08), -0.55 - i * 0.12, 0.62); g.rotation.z = sx > 0 ? -Math.PI / 2 : Math.PI / 2; ch.head.add(g); gills.push(g);
+      }
+      const bubbles = Array.from({ length: 6 }, () => { const b = new THREE.Mesh(new THREE.SphereGeometry(0.08, 10, 8), glow(0xbfefff, 0.8)); scene.add(b); return b; });
+      update = (t) => {
+        const a = t * 1.3 + 0.6;
+        fish.position.set(Math.cos(a) * 2.3, 1.3 + Math.sin(t * 2.6) * 0.2, Math.sin(a) * 1.4 + 0.5);
+        fish.rotation.y = -a - Math.PI / 2; fish.rotation.z = Math.sin(t * 6) * 0.1;
+        ft.rotation.y = Math.sin(t * 12) * 0.5;
+        const g = 0.5 + 0.5 * Math.sin(t * 5);
+        gills.forEach((m, i) => { m.material.opacity = 0.35 + 0.65 * g; m.scale.setScalar(1 + 0.15 * g); });
+        fishGills.forEach((m) => m.scale.setScalar(1 + 0.2 * g));
+        bubbles.forEach((b, i) => { const kk = (t * 0.7 + i / 6) % 1; b.position.set(fish.position.x + 0.3, fish.position.y + kk * 1.2, fish.position.z); b.material.opacity = 1 - kk; });
+        ch.head.rotation.y = Math.sin(a) * 0.5; ch.head.rotation.z = -0.12;
+        ch.arms[1].rotation.z = 0.25; ch.arms[0].rotation.set(-0.4, 0, -0.9 + Math.sin(t * 2) * 0.1);
+        ch.mouth.scale.set(0.9, 0.5, 0.5);
+        if (word) { word.position.set(-1.9, 3.4, 0.5); word.material.opacity = 1; }
+      };
+    } else if (action === "shrug") {
+      // nobody knows: shrug + question marks
+      const qs = [0, 1, 2].map((i) => { const s = textSprite("?", i === 1 ? P.css.accent2 : P.css.accent, 2.0); scene.add(s); return s; });
+      update = (t) => {
+        const k = (t % 1.6) / 1.6, sh = pulse(k / 0.55);
+        ch.arms[0].rotation.set(0, 0, -1.0 - 0.6 * sh); ch.arms[1].rotation.set(0, 0, 1.0 + 0.6 * sh);
+        ch.body.position.y = 0.12 * sh; ch.head.rotation.z = 0.18 * Math.sin(t * 2);
+        ch.eyes.forEach((e) => { e.userData.brow.position.y = 0.47 + 0.15 * sh; e.scale.setScalar(1.1); });
+        ch.mouth.scale.set(1.1, 0.25, 0.5);
+        qs.forEach((s, i) => {
+          const kk = (t * 0.45 + i / 3) % 1;
+          s.position.set((i - 1) * 1.7, 2.4 + kk * 1.4, 0.6); s.material.opacity = Math.min(1, (1 - kk) * 2);
+          s.material.rotation = Math.sin(t * 3 + i) * 0.25;
+        });
+        if (word) { word.position.set(1.9, 3.3, 0.5); word.material.opacity = 1; }
+      };
     } else if (action === "idea") {
       ch.hair.visible = false;
       const brain = new THREE.Mesh(new THREE.IcosahedronGeometry(0.85, 3), toon(0xff8fb8));
@@ -410,7 +531,10 @@ export const SCENES = {
       update(t);
       shadow.scale.setScalar(1 - ch.body.position.y * 0.5);
       cam.position.x = Math.sin(t * 0.5) * 0.3;
-      cam.lookAt(0, 0.65, 0);
+      // sound words sit beside the head, never up in the 2D headline zone
+      if (word && camZ === null) { word.position.y = Math.min(word.position.y, 2.55); if (Math.abs(word.position.x) < 1.75) word.position.x = Math.sign(word.position.x || -1) * 1.75; }
+      if (camZ !== null) cam.position.z = camZ;
+      cam.lookAt(0, camLook, 0);
     };
   },
 };

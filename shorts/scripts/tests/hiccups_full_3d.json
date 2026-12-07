@@ -1,0 +1,148 @@
+{
+  "title": "A man hiccuped for 68 years (full 3D)",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "One man hiccuped nonstop for 68 years.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "hiccup",
+        "params": {
+          "every": 0.9
+        },
+        "headline": "68 years of hiccups"
+      },
+      "keywords": [
+        "hiccuped",
+        "nonstop"
+      ]
+    },
+    {
+      "text": "Charles Osborne started in 1922, while hoisting a 350-pound hog.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "lift",
+          "word": "1922"
+        },
+        "headline": "It started with a hog"
+      },
+      "keywords": [
+        "osborne",
+        "hog"
+      ]
+    },
+    {
+      "text": "Every hiccup is your diaphragm suddenly cramping.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "diaphragm",
+          "word": "CRAMP!"
+        },
+        "headline": "Your diaphragm cramps"
+      },
+      "keywords": [
+        "diaphragm",
+        "cramping"
+      ]
+    },
+    {
+      "text": "You gasp, and a flap in your throat slams shut. That snap is the hic.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "gasp",
+          "word": "SNAP!"
+        },
+        "headline": "The flap snaps shut"
+      },
+      "keywords": [
+        "flap",
+        "snap",
+        "hic"
+      ]
+    },
+    {
+      "text": "At his worst: 40 hiccups a minute.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "hiccup",
+        "params": {
+          "every": 0.38,
+          "word": "HIC!"
+        },
+        "headline": "40 per minute"
+      },
+      "keywords": [
+        "worst"
+      ]
+    },
+    {
+      "text": "His lifetime total? Roughly 430 million.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "rain",
+          "word": "430M"
+        },
+        "headline": "430 million hiccups"
+      },
+      "keywords": [
+        "lifetime",
+        "total"
+      ]
+    },
+    {
+      "text": "My favourite theory: it's a leftover reflex from ancient ancestors that breathed with gills.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "fish",
+          "word": "GILLS?"
+        },
+        "headline": "A leftover from fish?"
+      },
+      "keywords": [
+        "gills",
+        "reflex"
+      ]
+    },
+    {
+      "text": "In 1990 they suddenly stopped, and doctors still can't explain how",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug"
+        },
+        "headline": "Still unexplained"
+      },
+      "keywords": [
+        "stopped"
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "This Man Hiccuped for 68 Years Straight #Shorts",
+    "description": "Charles Osborne hiccuped from 1922 to 1990. Here's what a hiccup actually is, and why scientists think we still have them.\n\nSources: Guinness World Records, longest attack of hiccups (Charles Osborne); Straus C. et al. (2003) BioEssays, 'A phylogenetic hypothesis for the origin of hiccough'. Guinness World Records: Osborne's hiccups began in 1922 while weighing a hog, at up to 40 per minute.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "hiccups",
+      "human body",
+      "diaphragm",
+      "weird records",
+      "science facts",
+      "biology"
+    ]
+  },
+  "slug": "hiccups-full-3d"
+}

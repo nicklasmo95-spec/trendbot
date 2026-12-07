@@ -70,6 +70,15 @@ def scene_keywords(scene):
     return {w for w in content(txt) if len(w) >= 4}
 
 
+def vkey(v):
+    """Visual identity for variety checks: 3D scenes differ by scene/action, clips by grammar."""
+    if v.get("type") == "scene3d":
+        return f"scene3d:{v.get('scene')}:{v.get('params', {}).get('action', '')}"
+    if v.get("type") == "clip":
+        return f"clip:{v.get('grammar')}"
+    return v.get("type")
+
+
 def icons_used(spec):
     out = []
     for sc in spec.get("scenes", []):
@@ -123,7 +132,7 @@ def check(spec):
     dup = sorted({i for i in icons if icons.count(i) > 1})
     if dup:
         err.append(f"Rule 4: icon/organ used more than once: {', '.join(dup)}")
-    types = [s.get("visual", {}).get("type") for s in scenes]
+    types = [vkey(s.get("visual", {})) for s in scenes]
     for k in range(len(types) - 2):
         if types[k] == types[k + 1] == types[k + 2]:
             err.append(f"Rule 4: three '{types[k]}' scenes in a row (scenes {k + 1}-{k + 3})")
