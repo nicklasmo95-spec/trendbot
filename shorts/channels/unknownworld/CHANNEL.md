@@ -50,5 +50,10 @@ unsolved mysteries, mysteries, creepy places, history mysteries, unexplained, fo
 - Hold 7 videoer i køen. Kun `PUBLISH` fra short-reviewer går ud.
 - Efter 30 uploads: kig i `performance_log.csv` i denne mappe, dobl op på de 3 bedste emnetyper, dræb de 3 dårligste.
 
+Stick-figure-uge 14.-20. dec 2026 (planlagt): Lake Nyos 1986, Boston-sirupfloden 1919, Hessdalen-lysene, latterepidemien i Tanganyika 1962, danseplagen 1518, The Great Stink 1858, Mary Celeste 1872.
+
+## Næste batch: skift skabelon
+Reviewer-note 7. dec: 5 af 7 hooks starter med "In <årstal>," og alle slutter med fortælleren i hat. Det giver risiko for "inauthentic content". Brug mindst 3 nye formater i næste uge: myte mod kilde, top 3, to sager sammenlignet, eller "jeg tjekkede kilden". Højst 2 hooks må starte med et årstal.
+
 ## Branding
 Kanalen har allerede avatar og banner. Pipelinen lægger ikke vandmærke ind i videoerne; brug Studio → Tilpasning → Branding → Vandmærke, hvis du vil have ét.

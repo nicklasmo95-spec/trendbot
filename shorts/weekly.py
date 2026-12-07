@@ -1,7 +1,7 @@
 """Sunday routine without the YouTube API (manual upload in YouTube Studio).
 
     python shorts/weekly.py status                          # what is approved, uploaded, waiting for views
-    python shorts/weekly.py plan [--start 2026-12-07] [--time 17:00]
+    python shorts/weekly.py plan [--start 2026-12-07] [--time 17:00] [--order slug1,slug2,...]
                                                             # UPLOAD_PLAN.md: copy-paste sheet for YouTube Studio
     python shorts/weekly.py uploaded <slug> [<slug> ...]    # after uploading in Studio: add to the similarity library
     python shorts/weekly.py views <slug> <views> [likes] [comments] --stayed 24.6 --avg 23
@@ -76,6 +76,9 @@ def cmd_plan(a):
     if not approved:
         print("No approved videos. Run short-reviewer first.")
         return
+    if a.order:
+        rank = {slug: i for i, slug in enumerate(a.order.split(","))}
+        approved.sort(key=lambda x: rank.get(x[0], len(rank)))
     lines = ["# Upload plan - YouTube Studio\n",
              "For each video: Studio → Create → Upload → drag the file → paste title + description → "
              "Visibility: **Schedule** at the date below. Then run `python shorts/weekly.py uploaded <slug>`.\n"]
@@ -133,6 +136,7 @@ def main():
     p = sub.add_parser("plan")
     p.add_argument("--start")
     p.add_argument("--time", default="17:00")
+    p.add_argument("--order", help="comma-separated slugs, first = first day")
     p = sub.add_parser("uploaded")
     p.add_argument("slugs", nargs="+")
     p.add_argument("--force", action="store_true")

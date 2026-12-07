@@ -29,7 +29,7 @@ const SHOTS = [];
 // A - hook: up to 400 dancers, on frame 1
 SHOTS.push({ start: 0, end: 3.34, tr: 'cut', draw(ctx, lt, t) {
   const hh = handheld(t, 4);
-  const cam = { x: 540 + hh[0], y: 900 + hh[1], z: 1.05 + lt * .05 };
+  const cam = { x: 540 + hh[0], y: 900 + hh[1] + (lt > 1.5 ? 80 : 0), z: (lt > 1.5 ? 1.3 : 1.05) + lt * .05 };
   oldStreet(ctx, t, cam, { night: true });
   for (let r = 0; r < 3; r++) for (let i = 0; i < 6; i++) {
     const x = 60 + i * 190 + (r % 2) * 90, y = 1010 + r * 70, d = dance(t, i * 1.3 + r);
@@ -40,6 +40,7 @@ SHOTS.push({ start: 0, end: 3.34, tr: 'cut', draw(ctx, lt, t) {
   ctx.save(); ctx.translate(540, 360); ctx.scale(punch, punch); text(ctx, '400', 0, 0, 230, '#ffd23a', INK, 32); ctx.restore();
   text(ctx, 'UP TO', 540, 205, 60, '#fff', INK, 12);
   text(ctx, 'PEOPLE DANCING', 540, 530, 70, '#fff', INK, 14);
+  tag(ctx, '1518 STRASBOURG', 540, 640, 54, '#ff5a4a', '#fff', clamp((lt - 1.5) / .15));
   darkVignette(ctx, .45);
 } });
 // B - close up: can't stop
@@ -122,7 +123,7 @@ SHOTS.push({ start: 23.07, end: 28.66, tr: 'whip', draw(ctx, lt, t) {
   applyCam(ctx, cam, 1);
   ctx.fillStyle = '#b8955a'; ctx.fillRect(-600, 1000, 2300, 1700);
   for (let i = 0; i < 14; i++) line(ctx, -200 + i * 110, 1000, -180 + i * 110, 920 + (i % 3) * 20, 7, '#8a6a3a');
-  if (lt < 4.3) {
+  if (lt < 3.1) {
     // empty bread basket
     ctx.beginPath(); ctx.moveTo(360, 1000); ctx.lineTo(720, 1000); ctx.lineTo(680, 1150); ctx.lineTo(400, 1150); ctx.closePath(); fillStroke(ctx, '#c08a4a', 7);
     drawStick(ctx, C(TOWNS[4], { x: 860, y: 1200, s: 330, flip: -1, face: { eyes: 'normal', look: [-1, .6], mouth: 'frown', browAng: .3 } }));
@@ -132,7 +133,8 @@ SHOTS.push({ start: 23.07, end: 28.66, tr: 'whip', draw(ctx, lt, t) {
   } else {
     for (let i = 0; i < 6; i++) drawStick(ctx, C(TOWNS[i % 5], { x: 120 + i * 170, y: 1180, s: 300, lean: Math.sin(t * 2 + i) * .15, face: { eyes: 'spiral', mouth: 'flat' }, t, arms: { L: [.6, -.2], R: [.6, -.2] } }));
     ctx.setTransform(1, 0, 0, 1, 0, 0);
-    tag(ctx, 'TRANCE', 540, 320, 70, '#ffd23a', INK, clamp((lt - 4.35) / .2));
+    tag(ctx, 'TRANCE', 540, 320, 70, '#ffd23a', INK, clamp((lt - 4.6) / .2));
+    tag(ctx, 'WHOLE TOWN', 540, 450, 54, '#fff', INK, clamp((lt - 3.2) / .2));
   }
 } });
 // I - loop line: the narrator and the city's records

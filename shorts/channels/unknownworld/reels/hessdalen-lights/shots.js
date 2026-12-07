@@ -11,7 +11,7 @@ function valley(ctx, t, cam, o = {}) {
 
 const SHOTS = [];
 // A - hook: 188 glowing lights, on frame 1
-SHOTS.push({ start: 0, end: 3.15, tr: 'cut', draw(ctx, lt, t) {
+SHOTS.push({ start: 0, end: 3.38, tr: 'cut', draw(ctx, lt, t) {
   const hh = handheld(t, 3);
   const cam = { x: 540 + hh[0], y: 880 + hh[1], z: 1.04 + lt * .05 };
   valley(ctx, t, cam);
@@ -21,10 +21,10 @@ SHOTS.push({ start: 0, end: 3.15, tr: 'cut', draw(ctx, lt, t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   const punch = kf(lt, [[0, 1], [.1, 1.1, backOut], [.4, 1]]);
   ctx.save(); ctx.translate(540, 270); ctx.scale(punch, punch); text(ctx, '188', 0, 0, 200, '#fff6c4', INK, 30); ctx.restore();
-  tag(ctx, 'GLOWING LIGHTS', 540, 430, 62, '#ffd23a', INK, 1);
+  tag(ctx, 'SIGHTINGS', 540, 430, 66, '#ffd23a', INK, 1);
 } });
 // A2 - one Norwegian valley
-SHOTS.push({ start: 3.15, end: 4.29, tr: 'cut', draw(ctx, lt, t) {
+SHOTS.push({ start: 3.38, end: 4.61, tr: 'cut', draw(ctx, lt, t) {
   const cam = { x: 540, y: 900, z: 1.2 - lt * .12 };
   valley(ctx, t, cam);
   applyCam(ctx, cam, .5); glowOrb(ctx, 400, 640 + Math.sin(t * 2) * 12, 24, 1); glowOrb(ctx, 700, 590, 18, .9, '255,200,140');
@@ -33,7 +33,7 @@ SHOTS.push({ start: 3.15, end: 4.29, tr: 'cut', draw(ctx, lt, t) {
   tag(ctx, 'NORWAY', 540, 420, 60, '#ffd23a', INK, clamp((lt - .1) / .2));
 } });
 // B - in just five weeks
-SHOTS.push({ start: 4.29, end: 5.72, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 4.61, end: 6.01, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 960, z: 1 + lt * .04 };
   applyCam(ctx, cam, 1); ctx.fillStyle = '#1a2240'; ctx.fillRect(-600, -600, 2300, 3200);
   for (let i = 0; i < 5; i++) { const k = clamp((lt - .1 - i * .12) / .15); const x = 180 + i * 180;
@@ -43,24 +43,24 @@ SHOTS.push({ start: 4.29, end: 5.72, tr: 'whip', draw(ctx, lt, t) {
   bigNumber(ctx, '5 WEEKS', 540, 300, 140, clamp(lt / .15), '#ffd23a');
 } });
 // C - Hessdalen: the lights hang in the air, then shoot away
-SHOTS.push({ start: 5.72, end: 10.55, tr: 'whip', draw(ctx, lt, t) {
-  const cam = { x: 540, y: kf(lt, [[0, 760], [1.1, 900]]), z: kf(lt, [[0, 1.0], [3.8, 1.12], [3.9, 1.0]]) };
+SHOTS.push({ start: 6.01, end: 10.98, tr: 'whip', draw(ctx, lt, t) {
+  const cam = { x: 540, y: kf(lt, [[0, 760], [1.1, 900]]), z: kf(lt, [[0, 1.0], [3.9, 1.12], [4.0, 1.0]]) };
   valley(ctx, t, cam);
   applyCam(ctx, cam, .5);
-  const go = clamp((lt - 3.84) / .3);
+  const go = clamp((lt - 3.93) / .3);
   const ox = 540 + go * 900, oy = 640 - go * 500;
   if (go > 0) { ctx.save(); ctx.globalAlpha = .6; line(ctx, 540, 640, ox, oy, 30 * (1 - go * .5), 'rgba(255,240,180,.5)'); ctx.restore(); }
   glowOrb(ctx, ox, oy + (go ? 0 : Math.sin(t * 1.5) * 12), 30, 1 - go * .3);
   drawStick(ctx, C(LOCAL(['#2a3f8f', '#2a3f8f']), { x: 300, y: 1180, s: 300, face: { eyes: go > 0 ? 'wide' : 'normal', look: go > 0 ? [1, -1] : [.6, -.8], mouth: go > 0 ? 'o' : 'flat' } }));
   ctx.setTransform(1, 0, 0, 1, 0, 0);
-  tag(ctx, 'HESSDALEN', 540, 300, 66, '#ffd23a', INK, clamp((lt - .9) / .2));
-  tag(ctx, 'HOVERS...', 540, 430, 52, '#fff', INK, clamp((lt - 2.43) / .2) * (1 - go));
+  tag(ctx, 'HESSDALEN', 540, 300, 66, '#ffd23a', INK, clamp((lt - 1.07) / .2));
+  tag(ctx, 'HOVERS...', 540, 430, 52, '#fff', INK, clamp((lt - 2.63) / .2) * (1 - go));
   if (go > 0) tag(ctx, 'ZOOM', 540, 430, 64, '#ff5a4a', '#fff', go);
 } });
 // D - scientists counted them in 1984; some showed up on radar
-SHOTS.push({ start: 10.55, end: 14.96, tr: 'cut', draw(ctx, lt, t) {
-  if (lt < 3.05) {
-    const cam = { x: 540, y: 900, z: kf(lt, [[0, 1.1], [3, 1.0]]) };
+SHOTS.push({ start: 10.98, end: 15.48, tr: 'cut', draw(ctx, lt, t) {
+  if (lt < 1.4) {
+    const cam = { x: 540, y: 900, z: kf(lt, [[0, 1.1], [1.4, 1.0]]) };
     valley(ctx, t, cam);
     line(ctx, 700, 1180, 760, 960, 8); line(ctx, 820, 1180, 760, 960, 8); line(ctx, 760, 1180, 760, 960, 8);
     rrect(ctx, 700, 900, 140, 80, 10); fillStroke(ctx, '#3b4250', 6); circle(ctx, 850, 940, 28); fillStroke(ctx, '#9fd3e6', 6);
@@ -68,19 +68,18 @@ SHOTS.push({ start: 10.55, end: 14.96, tr: 'cut', draw(ctx, lt, t) {
     rrect(ctx, 390, 980, 130, 100, 8); fillStroke(ctx, '#f1e3c4', 5);
     applyCam(ctx, cam, .5); for (let i = 0; i < 3; i++) glowOrb(ctx, 300 + i * 260 + Math.sin(t + i) * 20, 600 + Math.sin(t * 1.4 + i) * 20, 14, .8);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
-    const n = Math.round(188 * ease(clamp((lt - .1) / 1.2)));
-    bigNumber(ctx, n + ' COUNTED', 540, 260, 100, 1, '#ffd23a');
-    bigNumber(ctx, '1984', 540, 390, 90, clamp((lt - 1.5) / .2), '#fff');
+    tag(ctx, 'CAMERAS', 540, 300, 70, '#ffd23a', INK, clamp((lt - .7) / .2));
   } else {
-    const cam = { x: 540, y: 960, z: 1.0 + (lt - 3.05) * .04 };
+    const cam = { x: 540, y: 960, z: 1.0 + (lt - 1.4) * .04 };
     applyCam(ctx, cam, 1); ctx.fillStyle = '#1a2230'; ctx.fillRect(-600, -600, 2300, 3200);
-    radarScreen(ctx, 540, 760, 340, t, lt > 3.4 ? [[.35, -.3, 1], [-.4, .2, .8], [.1, .45, .6]] : []);
+    radarScreen(ctx, 540, 760, 340, t, lt > 3.45 ? [[.35, -.3, 1], [-.4, .2, .8], [.1, .45, .6]] : []);
     ctx.setTransform(1, 0, 0, 1, 0, 0);
-    tag(ctx, 'ON RADAR', 540, 270, 70, '#9be36a', INK, clamp((lt - 3.15) / .2));
+    bigNumber(ctx, '1984', 540, 250, 110, clamp((lt - 1.45) / .15), '#fff');
+    tag(ctx, lt > 3.45 ? 'CAUGHT SOME' : 'RADAR', 540, 390, 64, '#9be36a', INK, clamp((lt - 1.45) / .2));
   }
 } });
 // E - locals have reported them for more than 40 years
-SHOTS.push({ start: 14.96, end: 17.91, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 15.48, end: 18.51, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 900, z: 1.12 - lt * .05 };
   valley(ctx, t, cam);
   drawHut(ctx, 800, 1120, .8, 1);
@@ -89,11 +88,11 @@ SHOTS.push({ start: 14.96, end: 17.91, tr: 'whip', draw(ctx, lt, t) {
   applyCam(ctx, cam, .5); glowOrb(ctx, 560 + Math.sin(t) * 30, 620, 26, 1);
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   tag(ctx, 'LOCALS', 540, 420, 56, '#fff', INK, clamp((lt - .1) / .2));
-  const n = Math.round(40 * easeOut(clamp((lt - 1.5) / .5)));
-  if (lt > 1.45) bigNumber(ctx, n + '+ YEARS', 540, 280, 130, 1, '#ffd23a');
+  const n = Math.round(40 * easeOut(clamp((lt - 1.77) / .5)));
+  if (lt > 1.72) bigNumber(ctx, n + '+ YEARS', 540, 280, 130, 1, '#ffd23a');
 } });
 // F - since 1998 a robot station watches around the clock
-SHOTS.push({ start: 17.91, end: 22.36, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 18.51, end: 23.24, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 900, z: kf(lt, [[0, 1.0], [4.5, 1.1]]) };
   valley(ctx, t, cam);
   // station hut
@@ -104,14 +103,14 @@ SHOTS.push({ start: 17.91, end: 22.36, tr: 'whip', draw(ctx, lt, t) {
   ctx.save(); ctx.globalAlpha = .25; ctx.translate(705, 850); ctx.rotate(sweep - .4); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(600, -200); ctx.lineTo(600, 150); ctx.closePath(); ctx.fillStyle = '#fff6c4'; ctx.fill(); ctx.restore();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   bigNumber(ctx, 'SINCE 1998', 540, 280, 110, clamp((lt - .6) / .2), '#fff');
-  tag(ctx, 'AROUND THE CLOCK', 540, 410, 54, '#ffd23a', INK, clamp((lt - 3.3) / .2));
+  tag(ctx, 'AROUND THE CLOCK', 540, 410, 54, '#ffd23a', INK, clamp((lt - 3.56) / .2));
 } });
 // G - theories: burning dust, radon, a rock battery
-SHOTS.push({ start: 22.36, end: 27.68, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 23.24, end: 28.63, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 900, z: 1.0 };
   valley(ctx, t, cam);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = 'rgba(10,14,40,.55)'; ctx.fillRect(0, 0, W, H);
-  const cards = [[1.05, 'BURNING DUST', '#ff8a1f'], [2.18, 'RADON', '#9be36a'], [2.92, 'ROCK BATTERY', '#ffd23a']];
+  const cards = [[.92, 'BURNING DUST', '#ff8a1f'], [1.85, 'RADON', '#9be36a'], [2.68, 'ROCK BATTERY', '#ffd23a']];
   cards.forEach(([at, s, col], i) => { const k = clamp((lt - at) / .25); if (k <= 0) return;
     ctx.save(); ctx.translate(540, 380 + i * 230); ctx.scale(backOut(k), backOut(k)); ctx.rotate(i % 2 ? .03 : -.03);
     rrect(ctx, -380, -85, 760, 170, 20); fillStroke(ctx, '#fdf6e3', 7); text(ctx, s + '?', 40, 4, 60, INK);
@@ -119,13 +118,13 @@ SHOTS.push({ start: 22.36, end: 27.68, tr: 'whip', draw(ctx, lt, t) {
   if (lt > 3.8) { const k = clamp((lt - 3.8) / .3); ctx.save(); ctx.globalAlpha = k; text(ctx, 'NONE PROVEN', 540, 1110, 64, '#ff5a4a', '#fff', 12); ctx.restore(); }
 } });
 // H - loop line: I'd camp there for a week, nobody can explain why
-SHOTS.push({ start: 27.68, end: 31.37, tr: 'cut', draw(ctx, lt, t) {
-  const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [3.7, 1.18]]) };
+SHOTS.push({ start: 28.63, end: 32.3, tr: 'cut', draw(ctx, lt, t) {
+  const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [3.67, 1.18]]) };
   valley(ctx, t, cam);
   // tent
   ctx.beginPath(); ctx.moveTo(620, 1180); ctx.lineTo(800, 920); ctx.lineTo(980, 1180); ctx.closePath(); fillStroke(ctx, '#e0a23a', 6); ctx.beginPath(); ctx.moveTo(760, 1180); ctx.lineTo(800, 1000); ctx.lineTo(840, 1180); ctx.closePath(); fillStroke(ctx, '#7a4a2a', 5);
   drawLantern(ctx, 560, 1170, .7, 1, t);
-  const orb = clamp((lt - 1.3) / .5), turn = lt > 1.8;
+  const orb = clamp((lt - 1.4) / .5), turn = lt > 1.9;
   applyCam(ctx, cam, .5); glowOrb(ctx, 260, 600, 26, orb); applyCam(ctx, cam, 1);
   drawStick(ctx, C(NARRATOR, { x: 400, y: 1200, s: 420, flip: turn ? -1 : 1, face: { eyes: turn ? 'wide' : 'happy', look: turn ? [0, -.6] : [0, 0], mouth: turn ? 'o' : 'smile' }, arms: { L: [.3, -.1], R: turn ? [2.4, .3] : [.9, -2.2] } }));
   darkVignette(ctx, .4);
