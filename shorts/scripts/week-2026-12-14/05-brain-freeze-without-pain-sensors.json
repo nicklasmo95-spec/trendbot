@@ -7,7 +7,7 @@
   "slug": "brain-freeze-without-pain-sensors",
   "youtube": {
     "title": "Your Brain Can't Feel Pain. So Why Does Brain Freeze Hurt? #Shorts",
-    "description": "Brain tissue has no pain receptors. Brain freeze comes from blood vessels in the roof of your mouth and head clamping, then flooding open.\n\nSources: Serrador J.M. et al. (2012) FASEB Journal, 'Cerebral vasodilation as a mechanism of ice-cream headache' (13 adults, transcranial Doppler); Hulihan J. (1997) BMJ, 'Ice cream headache'.\n\n#Shorts #science #humanbody #biology",
+    "description": "Brain tissue has no pain receptors. Brain freeze comes from a brain artery suddenly widening when cold hits the roof of your mouth.\n\nSources: Serrador J.M. et al. (2012) FASEB Journal, 'Cerebral vasodilation as a mechanism of ice-cream headache' (13 adults, transcranial Doppler); Hulihan J. (1997) BMJ, 'Ice cream headache'.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "brain freeze",
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "text": "The brain itself has no pain sensors at all.",
+      "text": "The brain itself has no pain sensors.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "text": "When something ice cold hits the roof of your mouth, blood vessels there clamp shut.",
+      "text": "When ice cold hits the roof of your mouth, an artery at the front of your brain widens.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -59,16 +59,16 @@
           "action": "shiver",
           "word": "COLD"
         },
-        "headline": "Vessels clamp shut"
+        "headline": "An artery widens"
       },
       "keywords": [
         "ice",
-        "vessels",
-        "clamp"
+        "artery",
+        "widens"
       ]
     },
     {
-      "text": "Then they rush wide open, and nerves read that flood as pain in your forehead.",
+      "text": "Blood floods in, and nerves around that artery read the pressure as pain in your forehead.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -76,10 +76,11 @@
           "action": "shock",
           "word": "FLOOD"
         },
-        "headline": "Then they flood"
+        "headline": "Blood floods in"
       },
       "keywords": [
-        "flood",
+        "floods",
+        "pressure",
         "forehead"
       ]
     },
@@ -116,7 +117,7 @@
       ]
     },
     {
-      "text": "I've tested it, and it works every time, which is strange, because",
+      "text": "I've tested it, and it works. It's not your brain hurting, because",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -128,7 +129,7 @@
       },
       "keywords": [
         "tested",
-        "strange"
+        "works"
       ]
     }
   ]

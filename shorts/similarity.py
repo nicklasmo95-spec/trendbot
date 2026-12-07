@@ -95,7 +95,9 @@ def fingerprint(meta, script):
         "topic": sorted({w for w in words if len(w) > 4 and w not in STOP}),
         "hook_open": " ".join(first[:3]),
         "structure": [s.get("visual", {}).get("type", "?") + ":" + str(s.get("visual", {}).get("icon") or
-                                                                       s.get("visual", {}).get("pose") or "")
+                                                                       s.get("visual", {}).get("pose") or
+                                                                       s.get("visual", {}).get("params", {}).get("action") or
+                                                                       s.get("visual", {}).get("grammar") or "")
                       for s in scenes],
         "cta": " ".join(_words(re.split(r"(?<=[.!?])\s+", last.strip())[-1])) if last else "",
         "frames": frame_hashes(meta["file"], meta.get("duration_s", 30)),

@@ -7,7 +7,7 @@
   "slug": "pruney-fingers-are-no-accident",
   "youtube": {
     "title": "Wrinkly Fingers in Water Are Not an Accident #Shorts",
-    "description": "Fingers wrinkle in water because nerves shrink the blood vessels under the skin. Fingers with cut nerves don't wrinkle, and wrinkly fingers handle wet objects faster.\n\nSources: Lewis T. & Pickering G.W. (1935) Clinical Science, wrinkling absent after nerve injury; Wilder-Smith E. & Chow A. (2003) Muscle & Nerve, vasoconstriction in water-immersion wrinkling; Kareklas K., Nettle D. & Smulders T.V. (2013) Biology Letters, 'Water-induced finger wrinkles improve handling of wet objects'.\n\n#Shorts #science #humanbody #biology",
+    "description": "Fingers wrinkle in water because nerves shrink the blood vessels under the skin. Fingers with cut nerves don't wrinkle, and one study found wrinkly fingers handle wet objects faster (a later retest did not).\n\nSources: Lewis T. & Pickering G.W. (1935) Clinical Science, wrinkling absent after nerve injury; Wilder-Smith E. & Chow A. (2003) Muscle & Nerve, vasoconstriction in water-immersion wrinkling; Kareklas K., Nettle D. & Smulders T.V. (2013) Biology Letters, 'Water-induced finger wrinkles improve handling of wet objects'; Haseleu J. et al. (2014) PLOS ONE, 'Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects'.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "pruney fingers",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "Wrinkly fingers after about 5 minutes in water are no accident.",
+      "text": "After 5 minutes in water, your fingers wrinkle on purpose.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "text": "The wrinkles work like tire treads, channeling water away.",
+      "text": "Scientists think the wrinkles work like tire treads, channeling water away.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "text": "In 2013, people with wrinkly fingers moved wet marbles noticeably faster.",
+      "text": "In one 2013 test, wrinkly fingers moved wet marbles 12% faster, but a 2014 retest found no difference.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -109,11 +109,12 @@
           "word": "FASTER",
           "marbles": true
         },
-        "headline": "Faster with wet marbles"
+        "headline": "Faster? Still debated"
       },
       "keywords": [
         "marbles",
-        "faster"
+        "12%",
+        "retest"
       ]
     },
     {

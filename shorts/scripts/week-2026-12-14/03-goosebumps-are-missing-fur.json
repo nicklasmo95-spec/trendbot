@@ -36,7 +36,7 @@
       ]
     },
     {
-      "text": "Every hair on your skin has a tiny muscle attached at its root.",
+      "text": "Almost every hair on your skin has a tiny muscle attached at its root.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "text": "On you, with so little hair, it just makes bumps.",
+      "text": "On you, it just makes bumps.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "text": "But in 2020, Harvard researchers found the same system also wakes up hair stem cells.",
+      "text": "But in 2020, Harvard researchers found the same system also wakes up hair stem cells in mice.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -109,7 +109,7 @@
           "action": "idea",
           "word": "2020"
         },
-        "headline": "It can regrow hair"
+        "headline": "Wakes hair stem cells"
       },
       "keywords": [
         "harvard",
