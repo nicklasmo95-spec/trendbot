@@ -1,0 +1,109 @@
+{
+  "title": "London's river smelled so bad Parliament nearly fled",
+  "slug": "great-stink-1858",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Smell That Almost Shut Down Parliament (1858) #Shorts",
+    "description": "In the hot summer of 1858, raw sewage in the River Thames made London stink so badly that newspapers called it the Great Stink. The curtains of the Houses of Parliament were reportedly soaked in chloride of lime to mask the smell. A sewer bill was introduced on 15 July and became law on 2 August 1858, and Joseph Bazalgette's sewer network, much of it still in use, followed.\n\nSources: London Museum, 'The Great Stink of 1858'; Museum of London, 'How Bazalgette built London's first super-sewer'; History.co.uk, 'The Great Stink: London's unbearable summer of 1858'.\n\n#Shorts #history #london #strangehistory #disgusting",
+    "tags": [
+      "Shorts",
+      "Great Stink",
+      "London",
+      "1858",
+      "Thames",
+      "strange history",
+      "disgusting history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In 1858, London's river smelled so bad that Parliament nearly fled.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-parliament"
+      },
+      "keywords": [
+        "smelled",
+        "parliament"
+      ]
+    },
+    {
+      "text": "For years, the city's toilets had emptied straight into the River Thames.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "toilets"
+      },
+      "keywords": [
+        "toilets",
+        "thames"
+      ]
+    },
+    {
+      "text": "Then a heat wave hit, and the sewage started to cook in the sun.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "heatwave"
+      },
+      "keywords": [
+        "heat",
+        "sewage"
+      ]
+    },
+    {
+      "text": "Newspapers called it the Great Stink.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "newspaper"
+      },
+      "keywords": [
+        "stink"
+      ]
+    },
+    {
+      "text": "Lawmakers reportedly soaked their curtains in lime to block the smell.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "curtains"
+      },
+      "keywords": [
+        "curtains",
+        "lime"
+      ]
+    },
+    {
+      "text": "It didn't work, so they passed a sewer law in just 18 days.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "law"
+      },
+      "keywords": [
+        "sewer",
+        "days"
+      ]
+    },
+    {
+      "text": "Engineer Joseph Bazalgette then built the sewers London still uses today.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "sewers"
+      },
+      "keywords": [
+        "bazalgette",
+        "sewers"
+      ]
+    },
+    {
+      "text": "I love that nothing changed until",
+      "visual": {
+        "type": "stickfig",
+        "shot": "narrator"
+      },
+      "keywords": [
+        "nothing"
+      ]
+    }
+  ]
+}

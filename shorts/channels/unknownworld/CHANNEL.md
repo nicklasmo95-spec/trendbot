@@ -22,8 +22,19 @@ Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen. Videoer
 **Mønster:** Et konkret sted eller en konkret begivenhed + en ekstrem/ulækker detalje vinder. Vage titler ("Glitch in the Matrix?", "Time Travel is Real Here") taber. Titler skal kunne forstås uden emoji.
 
 ## Allerede lavet (gentag ikke uden en ny vinkel)
-Navnene i parentes er mit gæt ud fra titlen. Ret dem, hvis de er forkerte.
-Desert gate to nowhere · Electric blue volcano (Kawah Ijen) · Lake Natron (dyr bliver til sten) · Kowloon Walled City / tætteste sted som spøgelsesby · Pennsylvania-spøgelsesby (Centralia) · Door to Hell (Darvaza) · Sted tættere på rummet end jorden (Point Nemo) · Tidsrejse Rusland vs. USA (Diomede-øerne) · Land ingen vil have (Bir Tawil) · Max Headroom TV-hack 1987 · Mest foruroligende mysterium (Dyatlov) · De grønne børn fra Woolpit · Amerikas mest ulækre mysterium · Mona Lisa-tyveriet 1911 · Kejseren der erklærede havet krig (Caligula) · Ulækkert skønhedstrick i historien · Glitch in the Matrix · McArthur Wheeler (citronsaft-røveren) · Voksdukken der trak vejret · Emu-krigen
+Bekræftet fra YouTube Studio 7. dec 2026 (titel → emne):
+- America's Most Disgusting Unsolved Mystery → **Kentucky-kødregnen 1876**
+- The GROSSEST beauty secret in history → **romersk tandpasta af urin**
+- The Only Land on Earth Nobody Wants → Bir Tawil
+- The Unexplained 1987 Max Headroom TV Hack → Max Headroom-hacket, Chicago
+- The Lake That Turns Animals into Stone → Lake Natron, Tanzania
+- The Most Crowded Place on Earth is Now a Ghost Town → **Hashima Island (Battleship Island)**
+- The man who stole the Mona Lisa → Vincenzo Peruggia 1911
+- The Mystery of the GREEN Children → Woolpit, 1100-tallet
+
+Gæt ud fra titlen (ikke bekræftet): Desert gate to nowhere · Electric blue volcano (Kawah Ijen) · Pennsylvania-spøgelsesby (Centralia) · Door to Hell (Darvaza) · Sted tættere på rummet end jorden (Point Nemo) · Tidsrejse Rusland vs. USA (Diomede-øerne) · Most Disturbing Mystery (Dyatlov?) · Kejseren der erklærede havet krig (Caligula) · Glitch in the Matrix · McArthur Wheeler · Voksdukken der trak vejret · Emu-krigen
+
+Lavet i ny stil (stick-figure): se `reels/`.
 
 ## Kanalbeskrivelse (kopiér ind i Studio)
 A lake that killed 1,700 people in one night. A fire that has burned for 50 years. A town nobody is allowed to visit.
