@@ -21,3 +21,4 @@ shorts/channels/*/token.json
 # local environment
 .venv/
 .DS_Store
+download/
