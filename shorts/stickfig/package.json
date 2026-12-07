@@ -1,0 +1,6 @@
+{
+  "name": "stickfig-render",
+  "private": true,
+  "description": "Headless renderer for stick-figure reels (render.js)",
+  "dependencies": { "playwright": "^1.45.0" }
+}

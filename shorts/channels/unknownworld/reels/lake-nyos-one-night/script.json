@@ -1,0 +1,131 @@
+{
+  "title": "The lake that killed 1,746 people in one night",
+  "style": "stick_figure",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "slug": "lake-nyos-one-night",
+  "youtube": {
+    "title": "The Lake That Killed 1,746 People in One Night #Shorts",
+    "description": "On 21 August 1986, Lake Nyos in Cameroon released a huge cloud of carbon dioxide that had built up in its deep water. The gas was heavier than air, flowed down the valleys and suffocated 1,746 people and about 3,500 cattle. Since 2001, pipes have pumped the gas out of the lake.\n\nSources: Kling G.W. et al. (1987) Science 236, 'The 1986 Lake Nyos gas disaster in Cameroon, West Africa'; USGS, 'Lake Nyos and Monoun: Cameroon'; Kling G.W. et al. (2005) PNAS, 'Degassing Lakes Nyos and Monoun'.\n\n#Shorts #mysteries #creepy #history #unexplained",
+    "tags": [
+      "Shorts",
+      "Lake Nyos",
+      "mysteries",
+      "creepy places",
+      "unexplained",
+      "history",
+      "Cameroon",
+      "limnic eruption"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "One lake killed 1,746 people",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-number"
+      },
+      "keywords": [
+        "lake"
+      ]
+    },
+    {
+      "text": "in a single night.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-village"
+      },
+      "keywords": [
+        "night"
+      ]
+    },
+    {
+      "text": "It happened at Lake Nyos in Cameroon, in August 1986.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "map"
+      },
+      "keywords": [
+        "nyos",
+        "cameroon"
+      ]
+    },
+    {
+      "text": "No flood, no fire, no poison in the water.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "what-killed"
+      },
+      "keywords": [
+        "flood",
+        "fire",
+        "poison"
+      ]
+    },
+    {
+      "text": "Deep down, the lake had stored carbon dioxide for years.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "lake-co2"
+      },
+      "keywords": [
+        "carbon",
+        "dioxide"
+      ]
+    },
+    {
+      "text": "That night it burst out as an invisible cloud, heavier than air.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "burst"
+      },
+      "keywords": [
+        "invisible",
+        "cloud"
+      ]
+    },
+    {
+      "text": "It rolled downhill into villages up to 25 kilometers away.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "creep"
+      },
+      "keywords": [
+        "downhill",
+        "villages"
+      ]
+    },
+    {
+      "text": "About 3,500 cattle died beside the people.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "cattle"
+      },
+      "keywords": [
+        "cattle"
+      ]
+    },
+    {
+      "text": "Today pipes pump the gas out, so it can't build up again.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "pipes"
+      },
+      "keywords": [
+        "pipes",
+        "gas"
+      ]
+    },
+    {
+      "text": "I've read the survivor stories, and I still can't believe",
+      "visual": {
+        "type": "stickfig",
+        "shot": "survivor"
+      },
+      "keywords": [
+        "survivor"
+      ]
+    }
+  ]
+}

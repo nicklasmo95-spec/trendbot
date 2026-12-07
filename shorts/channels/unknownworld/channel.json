@@ -2,7 +2,9 @@
   "name": "The Unknown & Unsolved World",
   "handle": "@TheUnknownworld-e8r",
   "lang": "en",
-  "styles": ["night_file", "dark_atlas"],
+  "styles": [
+    "stick_figure"
+  ],
   "publish_time": "18:00",
-  "note": "night_file = unsolved cases and strange people; dark_atlas = cursed/forbidden places and lost history. Only these count as on-niche."
+  "note": "All videos are stick-figure reels (shorts/stickfig, look from /stick-figure). Only this style counts as on-niche."
 }

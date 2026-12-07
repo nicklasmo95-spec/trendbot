@@ -45,14 +45,18 @@ python shorts/upload_youtube.py shorts/output/what-happens-if-you-never-sleep.js
 | Kanal | `SHORTS_CHANNEL` | Mappe | Stilarter |
 |---|---|---|---|
 | What If Wire | *(ingen, standard)* | `shorts/` | deep_dive, inside_out |
-| The Unknown & Unsolved World | `unknownworld` | `shorts/channels/unknownworld/` | night_file, dark_atlas |
+| The Unknown & Unsolved World | `unknownworld` | `shorts/channels/unknownworld/` | stick_figure (`/stick-figure`) |
 
 ```bash
 export SHORTS_CHANNEL=unknownworld
-python shorts/make_short.py shorts/channels/unknownworld/scripts/tests/lake-nyos.json --preview
+python shorts/stickfig/build.py shorts/channels/unknownworld/reels/lake-nyos-one-night
 python shorts/weekly.py status
 ```
 Hver kanal har sin egen `channel.json`, `CHANNEL.md`, `scripts/`, `output/`, `library.jsonl` (kopi-tjek), `performance_log.csv` og `token.json` (YouTube-login). Koden, stilarterne og 3D-maskotten er fælles; maskotten får kanalens tøj via `mascot` i stilen. Ny kanal: lav `shorts/channels/<id>/channel.json` (se `chan.py`).
+
+## Stick-figure-reels (`/stick-figure`)
+`stickfig/` er stick-figure-motoren fra [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) (MIT, upstream-commit i `stickfig/UPSTREAM_COMMIT`), koblet på vores pipeline: edge-tts-stemme med ordtider, `rules.py`, samme metadata-JSON som `make_short.py` (så QA, kopi-tjek og upload virker), egne mystery-rekvisitter (`stickfig/web/props.js`) og et roligt mystery-underlægningsspor (`stickfig/sound.py`). En video er en mappe med `script.json`, håndskrevet `shots.js` og `cues.json`. Opskrift: `.claude/skills/stick-figure/SKILL.md`.
+Kræver Node.js og `cd shorts/stickfig && npm install` (Playwright til Node).
 
 ## Flow
 idé → manuskript + faktatjek → `make_short.py` → `short-reviewer` (FIX-loop) → `upload_youtube.py --queue` → `track_performance.py`

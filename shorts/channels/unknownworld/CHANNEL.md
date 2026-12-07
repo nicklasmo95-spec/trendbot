@@ -3,9 +3,9 @@
 **Navn:** The Unknown & Unsolved World  **Handle:** @TheUnknownworld-e8r  **Kanal-id:** UCDU1nSpS3KEU-ta2mIvpYiQ
 **Status 7. dec 2026:** 28 abonnenter, 20 Shorts, typisk 0-1.800 visninger pr. Short.
 **Niche:** mysterier, uforklarlige steder og mærkelig historie. Engelsk.
-**Stil:** `night_file` (uopklarede sager og mærkelige personer) + `dark_atlas` (forbudte/forbandede steder, kort). Ingen andre stilarter før 30 uploads i den nye pipeline.
+**Stil:** stick-figure (`/stick-figure`, motoren i `shorts/stickfig/`). Alle videoer laves sådan. Fortælleren med fedora og kakijakke er kanalens faste figur. Skift ikke stil før 30 uploads.
 
-Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen (se `shorts/README.md`).
+Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen. Videoer ligger i `reels/<slug>/` (se `.claude/skills/stick-figure/SKILL.md`).
 
 ## Hvad har virket indtil nu (fra kanalsiden 7. dec 2026)
 | Short | Visninger |

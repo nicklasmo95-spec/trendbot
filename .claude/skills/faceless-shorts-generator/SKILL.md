@@ -11,14 +11,14 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 | Kanal | Sæt i hver kommando | Kanalmappe (`<K>`) | Stilarter |
 |---|---|---|---|
 | What If Wire (videnskab/krop) | *(intet)* | `shorts/` | deep_dive, inside_out |
-| The Unknown & Unsolved World (mysterier, steder, mærkelig historie) | `SHORTS_CHANNEL=unknownworld` | `shorts/channels/unknownworld/` | night_file, dark_atlas |
+| The Unknown & Unsolved World (mysterier, steder, mærkelig historie) | `SHORTS_CHANNEL=unknownworld` | `shorts/channels/unknownworld/` | stick_figure — **brug skillen `/stick-figure`** til produktionen (Trin 2 her gælder ikke) |
 
 Spørg, hvis det ikke fremgår af emnet. Alle stier nedenfor (`shorts/scripts/`, `shorts/output/`, `shorts/library.jsonl`, `shorts/performance_log.csv`, `shorts/channel.json`, `shorts/brand/CHANNEL.md`) betyder **kanalens** mappe `<K>` (for unknownworld ligger CHANNEL.md direkte i `<K>`). Læs `<K>/CHANNEL.md` før emnevalg: den viser, hvad der allerede er lavet, og hvad der har virket.
-Unknown World-regler oveni: hook'en er et konkret sted, navn eller dødstal (aldrig "mystery"/"glitch" alene), og YouTube-titlen skal give mening uden emoji. Maskothandlinger, der passer til mysterier: `shock`, `peek`, `think`, `point`, `shiver`, `shrug`, `freeze`.
+Unknown World-regler oveni: hook'en er et konkret sted, navn eller dødstal (aldrig "mystery"/"glitch" alene), og YouTube-titlen skal give mening uden emoji. Manuskriptreglerne (Trin 1) gælder også for stick-figure-videoerne.
 
 ## Trin 1: Planlægning & faktatjek
 1. Hvis brugeren ikke har valgt stil, foreslå én ud fra emnet (nøglen i parentes er `style` i JSON):
-   - **Dark Atlas** (`dark_atlas`): forbudte/forbandede steder og tabt historie med kort (Unknown World).
+   - **Dark Atlas** (`dark_atlas`): forbudte/forbandede steder og tabt historie med kort.
    - **Deep Dive** (`deep_dive`): "Hvad sker der hvis..." videnskab og krop.
    - **Night File** (`night_file`): uløste mysterier og true crime.
    - **Inside Out** (`inside_out`): flade 2D røntgen-/anatomiforklaringer.
