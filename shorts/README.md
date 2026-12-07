@@ -39,6 +39,21 @@ python shorts/upload_youtube.py shorts/output/what-happens-if-you-never-sleep.js
 | `deploy/` | `setup_mac.sh`, `install_launchd.sh`, `setup_gcp.sh`, `daily_server.sh` |
 | `brand/` | Kanal "What If Wire": avatar, banner, vandmærke, kanaltekst (`make_brand.py` genskaber dem) |
 
+## Flere kanaler
+Én pipeline, flere YouTube-kanaler. Vælg kanal med `SHORTS_CHANNEL` foran kommandoen:
+
+| Kanal | `SHORTS_CHANNEL` | Mappe | Stilarter |
+|---|---|---|---|
+| What If Wire | *(ingen, standard)* | `shorts/` | deep_dive, inside_out |
+| The Unknown & Unsolved World | `unknownworld` | `shorts/channels/unknownworld/` | night_file, dark_atlas |
+
+```bash
+export SHORTS_CHANNEL=unknownworld
+python shorts/make_short.py shorts/channels/unknownworld/scripts/tests/lake-nyos.json --preview
+python shorts/weekly.py status
+```
+Hver kanal har sin egen `channel.json`, `CHANNEL.md`, `scripts/`, `output/`, `library.jsonl` (kopi-tjek), `performance_log.csv` og `token.json` (YouTube-login). Koden, stilarterne og 3D-maskotten er fælles; maskotten får kanalens tøj via `mascot` i stilen. Ny kanal: lav `shorts/channels/<id>/channel.json` (se `chan.py`).
+
 ## Flow
 idé → manuskript + faktatjek → `make_short.py` → `short-reviewer` (FIX-loop) → `upload_youtube.py --queue` → `track_performance.py`
 

@@ -21,7 +21,8 @@ import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LIB = os.path.join(HERE, "library.jsonl")
+import chan  # noqa: E402
+LIB = chan.LIBRARY
 STOP = set("""a an the and or but if of to in on at for with from by as is are was were be been being it its this
 that these those you your we our they their he his she her i me my so just than then there here what when where
 which who whom why how not no do does did can could would should will shall may might must have has had into out

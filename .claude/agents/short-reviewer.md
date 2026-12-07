@@ -38,7 +38,7 @@ Input: stien til `<slug>.json` (metadata fra `shorts/make_short.py`). Ingen sti 
 
 4b. **Indtjeningstjek** (YouTube Partner Program afviser kanaler for "inauthentic content" = masseproduceret og gentaget):
    - Ingen stjålne eller kopierede klip, ingen musik med ophavsret (pipelinen laver alt selv, så tjek kun manuelle tilføjelser).
-   - Kilder i beskrivelsen. Stilen ligger i `shorts/channel.json` → `styles`.
+   - Kilder i beskrivelsen. Stilen ligger i kanalens `channel.json` → `styles` (`shorts/channel.json` for What If Wire, `shorts/channels/<id>/channel.json` for andre kanaler; metadata-JSON'ens mappe viser hvilken). Kør `review_short.py` med samme `SHORTS_CHANNEL` som videoen blev lavet med.
    - Hvis ≥ 3 af de seneste 10 videoer er flagget for skabelon-gentagelse: skriv en advarsel om, at kanalen samlet nærmer sig "inauthentic", og foreslå et nyt format.
 
 5. **Skriv resultatet tilbage** i `<slug>.review.json` (bevar eksisterende felter):

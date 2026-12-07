@@ -21,6 +21,7 @@ import json
 import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+import chan  # noqa: E402
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly",
           "https://www.googleapis.com/auth/yt-analytics.readonly"]
 
@@ -31,13 +32,13 @@ def credentials():
     from google.oauth2.credentials import Credentials
     from google_auth_oauthlib.flow import InstalledAppFlow
 
-    tok = os.path.join(HERE, "token.json")
+    tok = chan.TOKEN
     creds = Credentials.from_authorized_user_file(tok, SCOPES) if os.path.exists(tok) else None
     if not creds or not creds.valid:
         if creds and creds.expired and creds.refresh_token:
             creds.refresh(Request())
         else:
-            flow = InstalledAppFlow.from_client_secrets_file(os.path.join(HERE, "client_secret.json"), SCOPES)
+            flow = InstalledAppFlow.from_client_secrets_file(chan.CLIENT_SECRET, SCOPES)
             creds = flow.run_local_server(port=0)
         with open(tok, "w") as f:
             f.write(creds.to_json())

@@ -55,7 +55,7 @@ function character(p) {
   const body = new THREE.Group();
   root.add(body);
 
-  const shirt = inked(new THREE.CapsuleGeometry(1.0, 0.55, 16, 40), p.accent2, 0.06);
+  const shirt = inked(new THREE.CapsuleGeometry(1.0, 0.55, 16, 40), p.shirt ?? p.accent2, 0.06);
   shirt.position.y = 0.95;
   shirt.scale.set(1.05, 1, 0.9);
   body.add(shirt);
@@ -117,7 +117,7 @@ function character(p) {
   for (const sx of [-1, 1]) {
     const a = new THREE.Group();
     a.position.set(sx * 0.98, 1.45, 0);
-    const arm = inked(new THREE.CapsuleGeometry(0.2, 0.7, 8, 16), p.accent2, 0.035);
+    const arm = inked(new THREE.CapsuleGeometry(0.2, 0.7, 8, 16), p.shirt ?? p.accent2, 0.035);
     arm.position.y = -0.48;
     const hand = inked(new THREE.SphereGeometry(0.24, 16, 12), p.skin, 0.03);
     hand.position.y = -1.0;

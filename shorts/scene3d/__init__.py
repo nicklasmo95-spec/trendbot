@@ -22,13 +22,16 @@ def _hex(c):
 
 def palette(S):
     """Map a pipeline style to the 3D palette (character colours follow the channel brand)."""
-    return {
+    pal = {
         "accent": _hex(S["accent"]),
         "accent2": _hex(S.get("accent2", S["accent"])),
         "skin": "#f2c29b",
         "hair": "#3b2a20",
         "pants": "#24304f",
     }
+    # a style may dress the mascot differently (one look per channel): {"shirt": (r,g,b), "hair": ..., "pants": ...}
+    pal.update({k: _hex(v) for k, v in S.get("mascot", {}).items()})
+    return pal
 
 
 def _cache_key(v, dur, W, H, S):

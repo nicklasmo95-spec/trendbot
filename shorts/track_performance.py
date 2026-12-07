@@ -21,7 +21,8 @@ import os
 import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOG = os.path.join(HERE, "performance_log.csv")
+import chan  # noqa: E402
+LOG = chan.PERF_LOG
 FIELDS = ["slug", "youtube_id", "uploaded_at", "style", "duration_s", "score", "final_score", "verdict",
           "views_48h", "likes_48h", "comments_48h", "stayed_pct", "avg_view_s", "logged_at"]
 
@@ -36,7 +37,7 @@ def norm(t):
 
 def scripts_by_title():
     out = {}
-    for p in glob.glob(os.path.join(HERE, "scripts", "**", "*.json"), recursive=True):
+    for p in glob.glob(os.path.join(chan.SCRIPTS, "**", "*.json"), recursive=True):
         try:
             s = json.load(open(p, encoding="utf-8"))
         except (OSError, ValueError):
@@ -48,7 +49,7 @@ def scripts_by_title():
 
 
 def review_for(slug):
-    rp = os.path.join(HERE, "output", slug + ".review.json")
+    rp = os.path.join(chan.OUTPUT, slug + ".review.json")
     return json.load(open(rp, encoding="utf-8")) if os.path.exists(rp) else {}
 
 

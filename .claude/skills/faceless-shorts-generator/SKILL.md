@@ -5,10 +5,20 @@ description: Skaber komplette "faceless" YouTube Shorts (manuskript, visuel shot
 
 # Faceless YouTube Shorts Generator
 
-Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSON i `shorts/scripts/`.
+Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSON i kanalens `scripts/`.
+
+## Trin 0: Vælg kanal (altid først)
+| Kanal | Sæt i hver kommando | Kanalmappe (`<K>`) | Stilarter |
+|---|---|---|---|
+| What If Wire (videnskab/krop) | *(intet)* | `shorts/` | deep_dive, inside_out |
+| The Unknown & Unsolved World (mysterier, steder, mærkelig historie) | `SHORTS_CHANNEL=unknownworld` | `shorts/channels/unknownworld/` | night_file, dark_atlas |
+
+Spørg, hvis det ikke fremgår af emnet. Alle stier nedenfor (`shorts/scripts/`, `shorts/output/`, `shorts/library.jsonl`, `shorts/performance_log.csv`, `shorts/channel.json`, `shorts/brand/CHANNEL.md`) betyder **kanalens** mappe `<K>` (for unknownworld ligger CHANNEL.md direkte i `<K>`). Læs `<K>/CHANNEL.md` før emnevalg: den viser, hvad der allerede er lavet, og hvad der har virket.
+Unknown World-regler oveni: hook'en er et konkret sted, navn eller dødstal (aldrig "mystery"/"glitch" alene), og YouTube-titlen skal give mening uden emoji. Maskothandlinger, der passer til mysterier: `shock`, `peek`, `think`, `point`, `shiver`, `shrug`, `freeze`.
 
 ## Trin 1: Planlægning & faktatjek
 1. Hvis brugeren ikke har valgt stil, foreslå én ud fra emnet (nøglen i parentes er `style` i JSON):
+   - **Dark Atlas** (`dark_atlas`): forbudte/forbandede steder og tabt historie med kort (Unknown World).
    - **Deep Dive** (`deep_dive`): "Hvad sker der hvis..." videnskab og krop.
    - **Night File** (`night_file`): uløste mysterier og true crime.
    - **Inside Out** (`inside_out`): flade 2D røntgen-/anatomiforklaringer.
@@ -59,7 +69,7 @@ Pipelinen ligger i `shorts/` (se `shorts/README.md`). Én video = én script-JSO
 
 ## Trin 4: Publicering & automatisering
 Standard er **manuel upload i YouTube Studio** via søndagsrutinen nedenfor. API-vejene herunder er kun relevante, hvis brugeren senere sætter Google API op:
-- Kanal: **What If Wire** (`@whatifwire`) — se `shorts/brand/CHANNEL.md`. Hold dig til `deep_dive`/`inside_out` de første 30 videoer.
+- Kanal: se `<K>/channel.json` og `CHANNEL.md`. Hold dig til kanalens to stilarter de første 30 videoer. Hver kanal har sit eget YouTube-login (`<K>/token.json`): log ind med den rigtige kanal første gang.
 - **Direkte (anbefalet):** `python shorts/upload_youtube.py <slug>.json` eller daglig kø:
   `python shorts/upload_youtube.py --queue <mappe> --publish-at 17:00` med `--batch 6` (planlægger en uge frem; se `shorts/SETUP.md`).
 - **Zapier + Google Drive:** render med `--out` = Google Drive-synkmappen (fx `Videos to backup`). Hvis Google Drive- og Zapier YouTube-connectors er tilsluttet sessionen: find filen, hent delbart link, og kald Zapier YouTube "Upload Video" med titel/beskrivelse/tags fra `<slug>.json`. Er connectors ikke tilsluttet, sig det — lad være med at lade som om uploaden er sket.

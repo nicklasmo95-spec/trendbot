@@ -31,7 +31,8 @@ import rules as R
 import similarity as SIM
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-LOG = os.path.join(HERE, "performance_log.csv")
+import chan  # noqa: E402
+LOG = chan.PERF_LOG
 CTA = re.compile(r"\b(follow|subscribe|comment|part 2|like|save this|følg|abonnér|kommentér)\b", re.I)
 HOOK_TRIGGERS = re.compile(r"\?|\b\d|\byou\b|\byour\b|\bwhat if\b|\bnever\b|\bwhy\b|\bdu\b|\bdin\b|\bhvad\b", re.I)
 
@@ -283,7 +284,7 @@ def review(meta_path):
         f"{fat.get('same_cta', 0)}/{fat.get('same_structure', 0)}")
 
     # ---------- monetisation readiness (10) ----------
-    ch = json.load(open(os.path.join(HERE, "channel.json"), encoding="utf-8"))
+    ch = chan.info()
     niche_ok = meta.get("style") in ch["styles"]
     add("Monetisation", "Fits channel niche", 4 if niche_ok else 0, 4,
         f"style '{meta.get('style')}' (channel styles: {', '.join(ch['styles'])})")

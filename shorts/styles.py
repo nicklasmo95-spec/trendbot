@@ -15,6 +15,7 @@ STYLES = {
         "fg": (225, 220, 210), "accent": (220, 30, 40), "accent2": (240, 200, 80),
         "line": 8, "grid": False, "grain": 0.10, "paper": False, "scanlines": False,
         "flicker": True, "stamp": "CASE FILE",
+        "mascot": {"shirt": (176, 141, 87), "hair": (28, 22, 18), "pants": (58, 48, 36)},  # explorer jacket
         "font": "black", "caption_fg": (240, 236, 228), "caption_hl": (240, 200, 80),
         "caption_stroke": (0, 0, 0),
     },
@@ -41,6 +42,16 @@ STYLES = {
         "line": 10, "grid": False, "grain": 0.06, "paper": True, "scanlines": False,
         "font": "black", "caption_fg": (255, 250, 240), "caption_hl": (250, 210, 120),
         "caption_stroke": (50, 30, 15),
+    },
+    # Cursed places and lost history at night (The Unknown & Unsolved World): night map, lantern amber
+    "dark_atlas": {
+        "bg_top": (6, 12, 14), "bg_bottom": (16, 34, 36),
+        "fg": (232, 222, 196), "accent": (245, 176, 60), "accent2": (210, 52, 46),
+        "line": 9, "grid": True, "grain": 0.08, "paper": False, "scanlines": False,
+        "flicker": True,
+        "mascot": {"shirt": (176, 141, 87), "hair": (28, 22, 18), "pants": (58, 48, 36)},  # explorer jacket
+        "font": "black", "caption_fg": (246, 240, 226), "caption_hl": (245, 176, 60),
+        "caption_stroke": (0, 0, 0),
     },
 }
 

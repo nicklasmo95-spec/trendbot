@@ -52,9 +52,10 @@ def main():
     ap.add_argument("metas", nargs="+")
     ap.add_argument("--title", required=True)
     ap.add_argument("--out", default="output")
-    ap.add_argument("--style", default="deep_dive")
+    ap.add_argument("--style", default=None, help="default: the channel's first style")
     a = ap.parse_args()
-    S = STYLES[a.style]
+    import chan
+    S = STYLES[a.style or chan.info()["styles"][0]]
     tmp = tempfile.mkdtemp(prefix="long_")
     parts, chapters, t = [], [], 0.0
     metas = [json.load(open(m, encoding="utf-8")) for m in a.metas]

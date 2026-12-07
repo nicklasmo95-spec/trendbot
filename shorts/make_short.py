@@ -25,6 +25,7 @@ from styles import DEFAULT_STYLE, STYLES  # noqa: E402
 from tts import SR, synth  # noqa: E402
 import visuals as V  # noqa: E402
 import rules as R  # noqa: E402
+import chan  # noqa: E402
 
 FPS = 30
 GAP = 0.12        # silence between scenes
@@ -75,7 +76,7 @@ def build_audio(scene_audio, total, style, out_path):
         sfx = hit() if i == 0 else whoosh()
         mix[s:s + len(sfx)] += sfx * 0.35
     # quiet drone bed, style-tinted
-    base = {"night_file": 55, "inside_out": 82, "deep_dive": 65, "stick_story": 110, "paper_atlas": 73}.get(style, 65)
+    base = {"night_file": 55, "inside_out": 82, "deep_dive": 65, "stick_story": 110, "paper_atlas": 73, "dark_atlas": 52}.get(style, 65)
     t = np.arange(len(mix), dtype=np.float32) / SR
     drone = (np.sin(2 * math.pi * base * t) + 0.5 * np.sin(2 * math.pi * base * 1.5 * t)) * 0.025
     drone *= np.clip(t / 1.5, 0, 1) * np.clip((total - t) / 1.0, 0, 1)
@@ -241,7 +242,7 @@ def slugify(s):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("script")
-    ap.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "output"))
+    ap.add_argument("--out", default=chan.OUTPUT)
     ap.add_argument("--tts", default="auto", choices=["auto", "edge", "espeak"])
     ap.add_argument("--workers", type=int, default=os.cpu_count() or 2)
     ap.add_argument("--preview", action="store_true", help="only render a PNG contact sheet, no video")

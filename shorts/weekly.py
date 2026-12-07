@@ -19,8 +19,9 @@ import os
 import similarity
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "output")
-LOG = os.path.join(HERE, "performance_log.csv")
+import chan  # noqa: E402
+OUT = chan.OUTPUT
+LOG = chan.PERF_LOG
 FIELDS = ["slug", "youtube_id", "uploaded_at", "style", "duration_s", "score", "final_score", "verdict",
           "views_48h", "likes_48h", "comments_48h", "stayed_pct", "avg_view_s", "logged_at"]
 
@@ -81,7 +82,7 @@ def cmd_plan(a):
     for i, (slug, m, r) in enumerate(approved):
         day = start + dt.timedelta(days=i)
         lines += [f"\n## {i + 1}. {day:%a %d %b} kl. {a.time} - `{slug}`\n",
-                  f"**File:** `shorts/output/{slug}.mp4`  ",
+                  f"**File:** `{chan.REL}/output/{slug}.mp4`  ",
                   f"**Score:** {r.get('final_score')} · {r.get('expected_performance', '')}\n",
                   "**Title**\n```\n" + m["title"] + "\n```",
                   "**Description**\n```\n" + m["description"] + "\n```",

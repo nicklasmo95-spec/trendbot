@@ -1,0 +1,43 @@
+# The Unknown & Unsolved World — kanalopsætning
+
+**Navn:** The Unknown & Unsolved World  **Handle:** @TheUnknownworld-e8r  **Kanal-id:** UCDU1nSpS3KEU-ta2mIvpYiQ
+**Status 7. dec 2026:** 28 abonnenter, 20 Shorts, typisk 0-1.800 visninger pr. Short.
+**Niche:** mysterier, uforklarlige steder og mærkelig historie. Engelsk.
+**Stil:** `night_file` (uopklarede sager og mærkelige personer) + `dark_atlas` (forbudte/forbandede steder, kort). Ingen andre stilarter før 30 uploads i den nye pipeline.
+
+Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen (se `shorts/README.md`).
+
+## Hvad har virket indtil nu (fra kanalsiden 7. dec 2026)
+| Short | Visninger |
+|---|---|
+| America's Most Disgusting Unsolved Mystery | 1.800 |
+| The GROSSEST beauty secret in history | 1.500 |
+| The Only Land on Earth Nobody Wants | 1.300 |
+| The Unexplained 1987 Max Headroom TV Hack | 1.300 |
+| The Lake That Turns Animals into Stone | 1.200 |
+| The Real-life Glitch in the Matrix? | 4 |
+| The Wax Mannequin that was actually... BREATHING | 22 |
+| The Volcano That Erupts Electric Blue Fire | 45 |
+
+**Mønster:** Et konkret sted eller en konkret begivenhed + en ekstrem/ulækker detalje vinder. Vage titler ("Glitch in the Matrix?", "Time Travel is Real Here") taber. Titler skal kunne forstås uden emoji.
+
+## Allerede lavet (gentag ikke uden en ny vinkel)
+Navnene i parentes er mit gæt ud fra titlen. Ret dem, hvis de er forkerte.
+Desert gate to nowhere · Electric blue volcano (Kawah Ijen) · Lake Natron (dyr bliver til sten) · Kowloon Walled City / tætteste sted som spøgelsesby · Pennsylvania-spøgelsesby (Centralia) · Door to Hell (Darvaza) · Sted tættere på rummet end jorden (Point Nemo) · Tidsrejse Rusland vs. USA (Diomede-øerne) · Land ingen vil have (Bir Tawil) · Max Headroom TV-hack 1987 · Mest foruroligende mysterium (Dyatlov) · De grønne børn fra Woolpit · Amerikas mest ulækre mysterium · Mona Lisa-tyveriet 1911 · Kejseren der erklærede havet krig (Caligula) · Ulækkert skønhedstrick i historien · Glitch in the Matrix · McArthur Wheeler (citronsaft-røveren) · Voksdukken der trak vejret · Emu-krigen
+
+## Kanalbeskrivelse (kopiér ind i Studio)
+A lake that killed 1,700 people in one night. A fire that has burned for 50 years. A town nobody is allowed to visit.
+The Unknown & Unsolved World tells one real mystery, cursed place or strange piece of history every day — in under 60 seconds, with sources in every description.
+
+New Short daily. Subscribe if you like stories that don't have an ending yet.
+
+## Kanal-søgeord
+unsolved mysteries, mysteries, creepy places, history mysteries, unexplained, forbidden places, strange history, true crime shorts, abandoned places
+
+## Udgivelsesplan
+- 1 Short/dag kl. 18:00 dansk tid (= 12:00 US East). Én time efter What If Wire, så de to kanaler ikke konkurrerer om din tid i Studio.
+- Hold 7 videoer i køen. Kun `PUBLISH` fra short-reviewer går ud.
+- Efter 30 uploads: kig i `performance_log.csv` i denne mappe, dobl op på de 3 bedste emnetyper, dræb de 3 dårligste.
+
+## Branding
+Kanalen har allerede avatar og banner. Pipelinen lægger ikke vandmærke ind i videoerne; brug Studio → Tilpasning → Branding → Vandmærke, hvis du vil have ét.
