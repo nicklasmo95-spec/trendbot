@@ -27,7 +27,7 @@ function oldStreet(ctx, t, cam, o = {}) {
 
 const SHOTS = [];
 // A - hook: up to 400 dancers, on frame 1
-SHOTS.push({ start: 0, end: 3.24, tr: 'cut', draw(ctx, lt, t) {
+SHOTS.push({ start: 0, end: 3.34, tr: 'cut', draw(ctx, lt, t) {
   const hh = handheld(t, 4);
   const cam = { x: 540 + hh[0], y: 900 + hh[1], z: 1.05 + lt * .05 };
   oldStreet(ctx, t, cam, { night: true });
@@ -43,7 +43,7 @@ SHOTS.push({ start: 0, end: 3.24, tr: 'cut', draw(ctx, lt, t) {
   darkVignette(ctx, .45);
 } });
 // B - close up: can't stop
-SHOTS.push({ start: 3.24, end: 4.48, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 3.34, end: 4.73, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 1000, z: 1.0 + lt * .1 };
   oldStreet(ctx, t, cam, { night: true });
   drawStick(ctx, C(TOWNS[0], { x: 540, y: 1240, s: 560, ...dance(t, 0, .6), face: { eyes: 'x', mouth: 'teeth' }, t }));
@@ -53,7 +53,7 @@ SHOTS.push({ start: 3.24, end: 4.48, tr: 'whip', draw(ctx, lt, t) {
   darkVignette(ctx, .5);
 } });
 // C - Strasbourg: one woman dancing alone
-SHOTS.push({ start: 4.48, end: 8.82, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 4.73, end: 8.74, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: kf(lt, [[0, 760], [1.4, 900]]), z: kf(lt, [[0, 1.0], [4.3, 1.15]]) };
   oldStreet(ctx, t, cam);
   drawStick(ctx, C(WOMAN, { x: 540, y: 1180, s: 430, ...dance(t, 0), face: { eyes: 'happy', mouth: 'smile' } }));
@@ -64,7 +64,7 @@ SHOTS.push({ start: 4.48, end: 8.82, tr: 'whip', draw(ctx, lt, t) {
   tag(ctx, 'ALONE', 540, 420, 54, '#fff', INK, clamp((lt - 3.0) / .2));
 } });
 // D - for days; within weeks dozens joined
-SHOTS.push({ start: 8.82, end: 13.3, tr: 'cut', draw(ctx, lt, t) {
+SHOTS.push({ start: 8.74, end: 13.23, tr: 'cut', draw(ctx, lt, t) {
   const night = lt > .7 && lt < 1.6;
   const cam = { x: 540, y: 900, z: kf(lt, [[0, 1.15], [2.4, 1.15], [3.2, .95]]) };
   oldStreet(ctx, t, cam, { night });
@@ -78,7 +78,7 @@ SHOTS.push({ start: 8.82, end: 13.3, tr: 'cut', draw(ctx, lt, t) {
   if (night) darkVignette(ctx, .4);
 } });
 // E - doctors blame hot blood; the city hires musicians and builds a stage
-SHOTS.push({ start: 13.3, end: 18.01, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 13.23, end: 18.0, tr: 'whip', draw(ctx, lt, t) {
   const hh = handheld(t, 3);
   const cam = { x: 540 + hh[0], y: 900 + hh[1], z: 1.02 };
   oldStreet(ctx, t, cam);
@@ -97,7 +97,7 @@ SHOTS.push({ start: 13.3, end: 18.01, tr: 'whip', draw(ctx, lt, t) {
   }
 } });
 // F - that only made it spread
-SHOTS.push({ start: 18.01, end: 19.34, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 18.0, end: 19.27, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 900, z: kf(lt, [[0, 1.2], [1.3, .85]]) };
   oldStreet(ctx, t, cam);
   for (let r = 0; r < 4; r++) for (let i = 0; i < 8; i++) drawStick(ctx, C(TOWNS[(i + r) % 5], { x: -60 + i * 170 + (r % 2) * 85, y: 1020 + r * 80, s: 150 + r * 25, ...dance(t, i + r * 2), face: { eyes: 'spiral', mouth: 'grin' }, t }));
@@ -105,7 +105,7 @@ SHOTS.push({ start: 18.01, end: 19.34, tr: 'whip', draw(ctx, lt, t) {
   tag(ctx, 'IT SPREAD', 540, 320, 70, '#ff5a4a', '#fff', clamp(lt / .15));
 } });
 // G - later chronicles claim some danced until they died
-SHOTS.push({ start: 19.34, end: 23.18, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 19.27, end: 23.07, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 980, z: kf(lt, [[0, 1.0], [3.8, 1.15]]) };
   oldStreet(ctx, t, cam, { night: true });
   const fall = clamp((lt - 2.3) / .5);
@@ -116,7 +116,7 @@ SHOTS.push({ start: 19.34, end: 23.18, tr: 'whip', draw(ctx, lt, t) {
   darkVignette(ctx, .45 + .3 * fall);
 } });
 // H - famine and fear push a whole town into a trance
-SHOTS.push({ start: 23.18, end: 28.82, tr: 'whip', draw(ctx, lt, t) {
+SHOTS.push({ start: 23.07, end: 28.66, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540, y: 920, z: kf(lt, [[0, 1.0], [5.6, 1.12]]) };
   applyCam(ctx, cam, .08); drawSky(ctx, '#c9a26a', '#ecd9b0');
   applyCam(ctx, cam, 1);
@@ -136,17 +136,17 @@ SHOTS.push({ start: 23.18, end: 28.82, tr: 'whip', draw(ctx, lt, t) {
   }
 } });
 // I - loop line: the narrator and the city's records
-SHOTS.push({ start: 28.82, end: 33.43, tr: 'cut', draw(ctx, lt, t) {
-  const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [4.6, 1.2]]) };
+SHOTS.push({ start: 28.66, end: 32.74, tr: 'cut', draw(ctx, lt, t) {
+  const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [4.1, 1.2]]) };
   applyCam(ctx, cam, .1); drawSky(ctx, '#2a2030', '#5a4050', -400, 1900);
   applyCam(ctx, cam, 1);
   drawLantern(ctx, 900, 700, 1.2, 1, t);
-  const up = lt > 2.2;
+  const up = lt > 1.2;
   drawStick(ctx, C(NARRATOR, { x: 480, y: 1200, s: 470, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [.5, .6], mouth: up ? 'o' : 'flat', browUp: up ? 1 : 0 }, arms: { L: { ik: [-.1, -.42] }, R: { ik: [.2, -.45] } } }));
   // scroll
   rrect(ctx, 440, 950, 220, 150, 10); fillStroke(ctx, '#f1e3c4', 6); text(ctx, '1518', 550, 1010, 44, '#5a3a24', null, 0, 'Lora', 700);
   for (let i = 0; i < 3; i++) line(ctx, 470, 1045 + i * 18, 630, 1045 + i * 18, 5, 'rgba(90,60,40,.5)');
   ctx.setTransform(1, 0, 0, 1, 0, 0);
-  tag(ctx, "THE CITY'S RECORDS", 540, 320, 56, '#ffd23a', INK, clamp((lt - 2.0) / .2));
+  tag(ctx, 'THE CHRONICLES', 540, 320, 56, '#ffd23a', INK, clamp((lt - 1.15) / .2));
   darkVignette(ctx, .45);
 } });

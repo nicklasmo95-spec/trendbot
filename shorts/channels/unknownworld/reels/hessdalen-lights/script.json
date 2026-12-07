@@ -1,5 +1,5 @@
 {
-  "title": "Glowing lights have haunted one Norwegian valley",
+  "title": "188 glowing lights lit up one Norwegian valley",
   "slug": "hessdalen-lights",
   "voice": "en-US-AndrewMultilingualNeural",
   "rate": "+6%",
@@ -20,10 +20,10 @@
   },
   "scenes": [
     {
-      "text": "Glowing lights have haunted one Norwegian valley",
+      "text": "188 glowing lights lit up one Norwegian valley",
       "visual": {
         "type": "stickfig",
-        "shot": "hook-lights"
+        "shot": "hook-188"
       },
       "keywords": [
         "glowing",
@@ -31,12 +31,14 @@
       ]
     },
     {
-      "text": "for over 40 years.",
+      "text": "in just five weeks.",
       "visual": {
         "type": "stickfig",
-        "shot": "hook-40"
+        "shot": "hook-5weeks"
       },
-      "keywords": []
+      "keywords": [
+        "weeks"
+      ]
     },
     {
       "text": "The valley is Hessdalen, and the lights hang in the air, then shoot away.",
@@ -50,24 +52,25 @@
       ]
     },
     {
-      "text": "In 1984, scientists logged 188 sightings in just five weeks.",
+      "text": "Scientists counted them in 1984, and some even showed up on radar.",
       "visual": {
         "type": "stickfig",
-        "shot": "logbook"
+        "shot": "logbook-radar"
       },
       "keywords": [
         "scientists",
-        "weeks"
+        "radar"
       ]
     },
     {
-      "text": "Some of them even showed up on radar.",
+      "text": "Locals have reported them for more than 40 years.",
       "visual": {
         "type": "stickfig",
-        "shot": "radar"
+        "shot": "locals-40"
       },
       "keywords": [
-        "radar"
+        "locals",
+        "years"
       ]
     },
     {

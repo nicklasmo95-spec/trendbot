@@ -95,7 +95,7 @@ def fingerprint(meta, script):
         "shingles": sorted(_shingles(words)),
         "topic": sorted({w for w in words if len(w) > 4 and w not in STOP}),
         "hook_open": " ".join(first[:3]),
-        "structure": [s.get("visual", {}).get("type", "?") + ":" + str(s.get("visual", {}).get("icon") or
+        "structure": [s.get("visual", {}).get("type", "?") + ":" + str(s.get("visual", {}).get("icon") or s.get("visual", {}).get("shot") or
                                                                        s.get("visual", {}).get("pose") or
                                                                        s.get("visual", {}).get("params", {}).get("action") or
                                                                        s.get("visual", {}).get("grammar") or "")
