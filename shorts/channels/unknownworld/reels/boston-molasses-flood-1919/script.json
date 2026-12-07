@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "In 1919, a wave of molasses killed 21 people in Boston.",
+      "text": "In 1919, a wave of molasses killed 21 people",
       "visual": {
         "type": "stickfig",
         "shot": "hook-wave"
@@ -29,6 +29,14 @@
         "molasses",
         "boston"
       ]
+    },
+    {
+      "text": "in Boston.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-boston"
+      },
+      "keywords": []
     },
     {
       "text": "A giant tank holding about 2.3 million gallons burst on a mild January day.",

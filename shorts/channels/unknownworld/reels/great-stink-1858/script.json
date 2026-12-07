@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "In 1858, London's river smelled so bad that Parliament nearly fled.",
+      "text": "In 1858, London's river smelled so bad",
       "visual": {
         "type": "stickfig",
         "shot": "hook-parliament"
@@ -29,6 +29,14 @@
         "smelled",
         "parliament"
       ]
+    },
+    {
+      "text": "that Parliament nearly fled.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-fled"
+      },
+      "keywords": []
     },
     {
       "text": "For years, the city's toilets had emptied straight into the River Thames.",

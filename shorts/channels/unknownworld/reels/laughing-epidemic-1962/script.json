@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "In 1962, a laughing fit closed 14 schools.",
+      "text": "In 1962, a laughing fit",
       "visual": {
         "type": "stickfig",
         "shot": "hook-schools"
@@ -29,6 +29,14 @@
         "laughing",
         "schools"
       ]
+    },
+    {
+      "text": "closed 14 schools.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-14"
+      },
+      "keywords": []
     },
     {
       "text": "It started with three girls at a boarding school in Kashasha, in today's Tanzania.",

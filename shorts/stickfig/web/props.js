@@ -133,3 +133,121 @@ function darkVignette(ctx, a, col = '8,6,20') {
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.restore();
 }
 function flashFrame(ctx, a, col = '255,255,255') { if (a <= 0) return; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(${col},${a})`; ctx.fillRect(0, 0, W, H); ctx.restore(); }
+
+// ---------- city, buildings, crowds (added week 2026-12-14) ----------
+// brick/stone building, feet at y. win: lit windows 0..1
+function drawBuilding(ctx, x, y, w, h, col = '#b5654a', o = {}) {
+  rrect(ctx, x - w / 2, y - h, w, h, 6); fillStroke(ctx, col, 6);
+  ctx.save(); rrect(ctx, x - w / 2, y - h, w, h, 6); ctx.clip(); ctx.fillStyle = 'rgba(30,10,30,.16)'; ctx.fillRect(x + w * .2, y - h, w, h); ctx.restore();
+  if (o.roof) { ctx.beginPath(); ctx.moveTo(x - w / 2 - 14, y - h); ctx.lineTo(x, y - h - w * .45); ctx.lineTo(x + w / 2 + 14, y - h); ctx.closePath(); fillStroke(ctx, o.roof, 6); }
+  const cols = Math.max(1, Math.floor(w / 70)), rows = Math.max(1, Math.floor((h - 40) / 90));
+  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+    const wx = x - w / 2 + (c + .5) * w / cols, wy = y - h + 40 + r * 90;
+    rrect(ctx, wx - 18, wy, 36, 50, 5); fillStroke(ctx, (o.lit || 0) > ((r * 7 + c * 3) % 10) / 10 ? '#ffd27a' : '#3a3e5c', 4);
+  }
+}
+function drawTank(ctx, x, y, r, h, burst = 0) {
+  // cylinder storage tank; burst 0..1 opens a crack
+  rrect(ctx, x - r, y - h, r * 2, h, 10); fillStroke(ctx, '#9aa3ad', 7);
+  ctx.save(); rrect(ctx, x - r, y - h, r * 2, h, 10); ctx.clip(); ctx.fillStyle = 'rgba(20,20,40,.18)'; ctx.fillRect(x + r * .3, y - h, r, h);
+  for (let i = 1; i < 6; i++) line(ctx, x - r, y - h + i * h / 6, x + r, y - h + i * h / 6, 3, 'rgba(40,40,60,.35)');
+  for (let i = 0; i < 8; i++) for (let j = 1; j < 6; j++) { circle(ctx, x - r + 12 + i * (r * 2 - 24) / 7, y - h + j * h / 6 - 8, 3.5); ctx.fillStyle = 'rgba(40,40,60,.5)'; ctx.fill(); }
+  ctx.restore();
+  ellipse(ctx, x, y - h, r, r * .18); fillStroke(ctx, '#b8c0c8', 6);
+  if (burst > 0) { ctx.beginPath(); ctx.moveTo(x - 10, y - h * .85); for (let i = 1; i <= 8; i++) ctx.lineTo(x + (i % 2 ? 22 : -18) * burst, y - h * .85 + i * h * .1 * burst); ctx.lineWidth = 9; ctx.strokeStyle = '#3a1d0e'; ctx.stroke(); }
+}
+// molasses wave (dark syrup), front edge at x, height hgt, flowing right
+function syrupWave(ctx, x, base, hgt, t, col = '#5a2a12') {
+  ctx.beginPath(); ctx.moveTo(-800, base); ctx.lineTo(-800, base - hgt * .7);
+  for (let u = -800; u <= x; u += 40) ctx.lineTo(u, base - hgt * (.7 + .1 * Math.sin(u * .02 + t * 5)));
+  ctx.quadraticCurveTo(x + hgt * .5, base - hgt * 1.05, x + hgt * .35, base - hgt * .45);
+  ctx.quadraticCurveTo(x + hgt * .2, base - hgt * .2, x + hgt * .45, base); ctx.closePath(); fillStroke(ctx, col, 7);
+  ctx.save(); ctx.clip(); ctx.fillStyle = 'rgba(255,200,120,.22)'; for (let u = -800; u < x; u += 160) { ellipse(ctx, u + (t * 120) % 160, base - hgt * .55, 50, 10, -.2); ctx.fill(); } ctx.restore();
+}
+function drawHorse(ctx, x, y, s, flip = 1, t = 0, stuck = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s * flip, s);
+  for (const lx of [-70, -45, 45, 70]) line(ctx, lx, -60, lx + Math.sin(t * 8 + lx) * 6 * (1 - stuck), 20, 14, '#4a2c1c');
+  ellipse(ctx, 0, -95, 105, 48); fillStroke(ctx, '#9a5a32', 6);
+  ctx.beginPath(); ctx.moveTo(70, -120); ctx.lineTo(120, -210); ctx.lineTo(160, -200); ctx.lineTo(115, -100); ctx.closePath(); fillStroke(ctx, '#9a5a32', 6);
+  rrect(ctx, 110, -235, 80, 46, 18); fillStroke(ctx, '#9a5a32', 6);
+  circle(ctx, 140, -220, 6); ctx.fillStyle = INK; ctx.fill(); line(ctx, 118, -238, 112, -262, 8, '#9a5a32');
+  ctx.beginPath(); ctx.moveTo(78, -128); ctx.quadraticCurveTo(95, -190, 118, -230); ctx.lineWidth = 14; ctx.strokeStyle = '#3a2216'; ctx.stroke();
+  line(ctx, -100, -100, -140, -40 + Math.sin(t * 4) * 8, 12, '#3a2216');
+  ctx.restore();
+}
+function drawEl(ctx, x0, x1, y, bend = 0) {
+  // elevated railway: deck + steel legs; bend 0..1 buckles the middle
+  const mid = (x0 + x1) / 2;
+  ctx.beginPath(); ctx.moveTo(x0, y); ctx.quadraticCurveTo(mid, y + 160 * bend, x1, y); ctx.lineTo(x1, y + 40); ctx.quadraticCurveTo(mid, y + 40 + 160 * bend, x0, y + 40); ctx.closePath(); fillStroke(ctx, '#5b6b7a', 6);
+  for (let x = x0 + 40; x < x1; x += 160) { const k = 1 - Math.pow((x - mid) / ((x1 - x0) / 2), 2); const dy = 160 * bend * k;
+    line(ctx, x, y + 40 + dy, x + 30 * bend * k, y + 420, 16, '#4a5866'); }
+}
+function newspaper(ctx, x, y, w, h, headline, rot = 0, sub = 'LONDON, 1858') {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  rrect(ctx, -w / 2, -h / 2, w, h, 8); fillStroke(ctx, '#f1ead8', 7);
+  text(ctx, 'THE DAILY NEWS', 0, -h / 2 + 50, w * .07, INK, null, 0, 'Lora', 700); line(ctx, -w / 2 + 30, -h / 2 + 85, w / 2 - 30, -h / 2 + 85, 4);
+  text(ctx, headline, 0, -h / 2 + 170, w * (headline.length > 12 ? .1 : .13), INK, null, 0, 'Poppins', 700); text(ctx, sub, 0, -h / 2 + 250, w * .05, '#555', null, 0, 'Lora', 400);
+  for (let i = 0; i < 7; i++) { line(ctx, -w / 2 + 40, -h / 2 + 310 + i * 34, -w / 2 + 40 + (w - 80) * (i % 3 ? .45 : .95), -h / 2 + 310 + i * 34, 10, 'rgba(60,60,60,.35)');
+    if (i % 3) line(ctx, w * .05, -h / 2 + 310 + i * 34, w / 2 - 40, -h / 2 + 310 + i * 34, 10, 'rgba(60,60,60,.35)'); }
+  ctx.restore();
+}
+function clockTower(ctx, x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rrect(ctx, -60, -700, 120, 700, 4); fillStroke(ctx, '#d8b97a', 6);
+  ctx.save(); rrect(ctx, -60, -700, 120, 700, 4); ctx.clip(); for (let i = 0; i < 12; i++) line(ctx, -60, -660 + i * 55, 60, -660 + i * 55, 3, 'rgba(120,90,40,.4)'); ctx.fillStyle = 'rgba(60,30,10,.15)'; ctx.fillRect(15, -700, 50, 700); ctx.restore();
+  circle(ctx, 0, -560, 46); fillStroke(ctx, '#fff7dc', 6); line(ctx, 0, -560, 0, -592, 6); line(ctx, 0, -560, 22, -560, 6);
+  ctx.beginPath(); ctx.moveTo(-70, -700); ctx.lineTo(0, -880); ctx.lineTo(70, -700); ctx.closePath(); fillStroke(ctx, '#4a5a6a', 6);
+  ctx.restore();
+}
+function drawToilet(ctx, x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rrect(ctx, -60, -260, 120, 110, 12); fillStroke(ctx, '#f4f4f2', 6);
+  ctx.beginPath(); ctx.moveTo(-90, -150); ctx.lineTo(90, -150); ctx.quadraticCurveTo(80, -40, 30, -30); ctx.lineTo(40, 0); ctx.lineTo(-40, 0); ctx.lineTo(-30, -30); ctx.quadraticCurveTo(-80, -40, -90, -150); ctx.closePath(); fillStroke(ctx, '#f4f4f2', 6);
+  ellipse(ctx, 0, -150, 90, 20); fillStroke(ctx, '#e2e2de', 6); ctx.restore();
+}
+function stinkLines(ctx, x, y, h, t, a = 1, col = '120,170,60') {
+  if (a <= 0) return; ctx.save(); ctx.globalAlpha = a;
+  for (let i = -1; i <= 1; i++) { ctx.beginPath(); for (let k = 0; k <= 20; k++) { const yy = y - k * h / 20, xx = x + i * 60 + Math.sin(k * .6 - t * 5 + i) * 18; k ? ctx.lineTo(xx, yy) : ctx.moveTo(xx, yy); }
+    ctx.lineWidth = 12; ctx.strokeStyle = `rgba(${col},.9)`; ctx.lineCap = 'round'; ctx.stroke(); }
+  ctx.restore();
+}
+function glowOrb(ctx, x, y, r, a = 1, col = '255,240,170') {
+  if (a <= 0) return; ctx.save(); ctx.globalCompositeOperation = 'lighter';
+  const g = ctx.createRadialGradient(x, y, 0, x, y, r * 4); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(.25, `rgba(${col},${.45 * a})`); g.addColorStop(1, `rgba(${col},0)`);
+  ctx.fillStyle = g; ctx.fillRect(x - r * 4, y - r * 4, r * 8, r * 8); ctx.restore();
+  circle(ctx, x, y, r); ctx.fillStyle = `rgba(255,255,240,${a})`; ctx.fill();
+}
+function snowMountains(ctx, base, t) {
+  const peaks = [[-200, 330], [150, 470], [520, 380], [880, 500], [1250, 360]];
+  ctx.beginPath(); ctx.moveTo(-500, 2600); ctx.lineTo(-500, base);
+  peaks.forEach(([px, ph]) => { ctx.lineTo(px - 180, base); ctx.lineTo(px, base - ph); ctx.lineTo(px + 180, base); });
+  ctx.lineTo(1600, base); ctx.lineTo(1600, 2600); ctx.closePath(); fillStroke(ctx, '#2a3554', 6);
+  peaks.forEach(([px, ph]) => { ctx.beginPath(); ctx.moveTo(px, base - ph); ctx.lineTo(px - 70, base - ph + 110); ctx.lineTo(px - 20, base - ph + 90); ctx.lineTo(px + 20, base - ph + 120); ctx.lineTo(px + 70, base - ph + 110); ctx.closePath(); fillStroke(ctx, '#e8eef8', 5); });
+}
+function pineTree(ctx, x, y, s, col = '#1f4a3a') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); line(ctx, 0, 0, 0, -40, 14, '#4a2c1c');
+  for (let i = 0; i < 3; i++) { ctx.beginPath(); ctx.moveTo(-70 + i * 12, -30 - i * 55); ctx.lineTo(0, -120 - i * 55); ctx.lineTo(70 - i * 12, -30 - i * 55); ctx.closePath(); fillStroke(ctx, col, 5); }
+  ctx.restore();
+}
+function radarScreen(ctx, x, y, r, t, blips = []) {
+  circle(ctx, x, y, r + 16); fillStroke(ctx, '#3b4250', 7); circle(ctx, x, y, r); fillStroke(ctx, '#0d2a1a', 4);
+  for (let k = 1; k <= 3; k++) { circle(ctx, x, y, r * k / 3); ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(80,255,140,.35)'; ctx.stroke(); }
+  const a = t * 2.4; ctx.save(); circle(ctx, x, y, r); ctx.clip(); ctx.beginPath(); ctx.moveTo(x, y); ctx.arc(x, y, r, a - .6, a); ctx.closePath(); ctx.fillStyle = 'rgba(80,255,140,.3)'; ctx.fill(); ctx.restore();
+  line(ctx, x, y, x + Math.cos(a) * r, y + Math.sin(a) * r, 4, 'rgba(120,255,170,.9)');
+  blips.forEach(([u, v, al]) => { circle(ctx, x + u * r, y + v * r, 12); ctx.fillStyle = `rgba(200,255,200,${al})`; ctx.fill(); });
+}
+function schoolHouse(ctx, x, y, s, label = 'SCHOOL') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rrect(ctx, -220, -240, 440, 240, 8); fillStroke(ctx, '#e8d3a8', 6);
+  ctx.beginPath(); ctx.moveTo(-250, -240); ctx.lineTo(0, -380); ctx.lineTo(250, -240); ctx.closePath(); fillStroke(ctx, '#b5523b', 6);
+  rrect(ctx, -40, -130, 80, 130, 6); fillStroke(ctx, '#7a4a2a', 5);
+  for (const wx of [-150, 110]) { rrect(ctx, wx, -170, 60, 60, 5); fillStroke(ctx, '#9fd3e6', 5); }
+  text(ctx, label, 0, -200, 34, INK, null, 0, 'Poppins', 700); ctx.restore();
+}
+function laughText(ctx, x, y, size, t, a = 1, seed = 1) {
+  if (a <= 0) return; const R = rng(seed); ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.rotate((R() - .5) * .5 + Math.sin(t * 6 + seed) * .08);
+  text(ctx, 'HA HA', 0, 0, size, '#ffd23a', INK, size * .14); ctx.restore();
+}
+function musicNote(ctx, x, y, s, col = '#fff') {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ellipse(ctx, 0, 0, 22, 16, -.4); fillStroke(ctx, col, 5); line(ctx, 18, -6, 18, -80, 6); line(ctx, 18, -80, 50, -60, 6); ctx.restore();
+}

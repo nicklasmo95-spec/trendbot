@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "In 1872, a ship was found sailing with 10 people missing.",
+      "text": "In 1872, a ship was found sailing",
       "visual": {
         "type": "stickfig",
         "shot": "hook-ghost-ship"
@@ -29,6 +29,14 @@
         "ship",
         "missing"
       ]
+    },
+    {
+      "text": "with 10 people missing.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-missing"
+      },
+      "keywords": []
     },
     {
       "text": "The Mary Celeste was drifting off the Azores, still in good shape.",

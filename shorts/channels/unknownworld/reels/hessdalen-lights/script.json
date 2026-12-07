@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "Glowing lights have haunted one Norwegian valley for over 40 years.",
+      "text": "Glowing lights have haunted one Norwegian valley",
       "visual": {
         "type": "stickfig",
         "shot": "hook-lights"
@@ -29,6 +29,14 @@
         "glowing",
         "norwegian"
       ]
+    },
+    {
+      "text": "for over 40 years.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-40"
+      },
+      "keywords": []
     },
     {
       "text": "The valley is Hessdalen, and the lights hang in the air, then shoot away.",

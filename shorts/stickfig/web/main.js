@@ -25,7 +25,8 @@ const CHUNKS = (() => {
   return ch;
 })();
 // caption style: all lowercase, no punctuation (hyphens become spaces; letters, digits and % stay)
-const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').replace(/[^\p{L}\p{N}% ]/gu, '').replace(/\s+/g, ' ').trim();
+// (ours) keep the point/comma inside numbers, so "2.3" and "1,746" don't become "23" and "1746"
+const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').split(' ').map(w => /^\d[\d.,]*\d/.test(w) ? w.replace(/[^\d.,%]/g, '').replace(/[.,]+$/, '') : w.replace(/[^\p{L}\p{N}%]/gu, '')).join(' ').replace(/\s+/g, ' ').trim();
 function drawCaption(ctx, t) {
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
   const k = clamp((t - c.s) / .1); const sc = .82 + .18 * backOut(k);

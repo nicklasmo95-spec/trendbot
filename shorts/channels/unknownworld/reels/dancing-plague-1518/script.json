@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "In 1518, up to 400 people danced and could not stop.",
+      "text": "In 1518, up to 400 people danced",
       "visual": {
         "type": "stickfig",
         "shot": "hook-dancers"
@@ -29,6 +29,14 @@
         "danced",
         "stop"
       ]
+    },
+    {
+      "text": "and could not stop.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-cant-stop"
+      },
+      "keywords": []
     },
     {
       "text": "It began in Strasbourg, with one woman dancing alone in the street.",
