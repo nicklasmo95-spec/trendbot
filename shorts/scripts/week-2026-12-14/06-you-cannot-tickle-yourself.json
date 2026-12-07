@@ -26,8 +26,8 @@
         "scene": "figure",
         "params": {
           "action": "laugh",
-          "word": "NOPE",
-          "bored": true
+          "bored": true,
+          "word": "~0%"
         },
         "headline": "You can't tickle yourself"
       },

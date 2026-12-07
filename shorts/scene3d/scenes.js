@@ -692,14 +692,24 @@ export const SCENES = {
       const has = [0, 1, 2].map((i) => { const s = textSprite("HA", i === 1 ? P.css.accent2 : P.css.accent, 1.1); scene.add(s); return s; });
       update = (t) => {
         if (bored) {
-          for (const e of ch.eyes) { e.scale.set(1.1, 0.45, 1); e.userData.brow.position.y = 0.36; e.userData.brow.rotation.z = Math.PI / 2; }
+          // frantic self-tickle, dead face: both hands scrabble at his ribs, nothing happens
+          const f = t * 22;
+          for (const e of ch.eyes) { e.scale.set(1.1, 0.42, 1); e.userData.brow.position.y = 0.36; e.userData.brow.rotation.z = Math.PI / 2; }
+          ch.eyes[1].userData.brow.position.y = 0.5; ch.eyes[1].userData.brow.rotation.z = Math.PI / 2 - 0.25;
           ch.mouth.scale.set(1.1, 0.08, 0.4);
-          aim(ch.arms[0], 0.6, -0.55, 0.6); ch.arms[1].rotation.set(0, 0, 0.2);
-          ch.head.rotation.z = 0.08;
-          fingers[0].visible = false;
-          fingers[1].position.set(-0.55 + Math.sin(t * 14) * 0.07, 0.55, 1.05); fingers[1].rotation.z = Math.sin(t * 14) * 0.2;
-          has.forEach((s) => (s.material.opacity = 0));
-          if (word) { word.position.set(1.9, 2.45, 0.6); word.material.opacity = 1; }
+          aim(ch.arms[0], 0.35, -0.75, 0.75); aim(ch.arms[1], -0.35, -0.75, 0.75);
+          ch.body.position.x = Math.sin(f) * 0.02; ch.head.rotation.z = 0.06;
+          fingers.forEach((h, k) => {
+            const sx = k ? 1 : -1; h.visible = true; h.scale.setScalar(1.35);
+            h.position.set(sx * (1.05 + 0.1 * Math.sin(f + k * 2)), 0.75 + 0.12 * Math.cos(f * 1.3 + k), 1.0);
+            h.rotation.z = sx * 0.4 + 0.35 * Math.sin(f + k);
+          });
+          has.forEach((s2, k) => { s2.material.opacity = 0; });
+          if (!ch.zz) {
+            ch.zz = [0, 1, 2, 3].map(() => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.28, 0.05, 0.02), glow(0xffffff, 0.9)); scene.add(m); return m; });
+          }
+          ch.zz.forEach((m, k) => { const sx = k % 2 ? 1 : -1; const ph = (t * 5 + k * 0.37) % 1; m.position.set(sx * (1.55 + 0.25 * ph), 0.55 + 0.2 * (k >> 1) + 0.1 * Math.sin(f), 1.1); m.rotation.z = sx * 0.5; m.material.opacity = 1 - ph; });
+          if (word) { const b = 1 + 0.12 * Math.abs(Math.sin(t * 4)); word.position.set(1.9, 2.45, 0.6); word.material.opacity = 1; word.scale.set(2.4 * b, 1.2 * b, 1); }
           return;
         }
         const sh = Math.sin(t * 16);
