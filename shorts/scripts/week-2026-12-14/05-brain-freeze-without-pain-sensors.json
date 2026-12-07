@@ -116,7 +116,7 @@
       ]
     },
     {
-      "text": "It works for me every time, which is strange, because",
+      "text": "I've tested it, and it works every time, which is strange, because",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -127,6 +127,7 @@
         "headline": "Still strange"
       },
       "keywords": [
+        "tested",
         "strange"
       ]
     }
