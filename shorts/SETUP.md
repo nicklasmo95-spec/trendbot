@@ -64,7 +64,15 @@ Log ind med din Claude-konto. Skill og agent loades automatisk fra `.claude/` i 
    ```
    Nu findes `shorts/token.json`. **Del den aldrig og commit den aldrig.** Den er allerede i `.gitignore`.
 
-**B3. Søg om API-audit.** Indtil Google har godkendt projektet, bliver alle API-uploads låst som *private*. Søg via Googles formular "YouTube API Services – Audit and Quota Extension". Svar ærligt: personligt værktøj til at uploade din egen kanals videoer. Det tager typisk et par uger.
+**B2b. Statistik uden at taste (kun læsning, kræver B2 og virker med manuel upload)**
+```bash
+source .venv/bin/activate
+python shorts/track_performance.py --dry-run   # første gang: browser åbner → din Gmail → vælg kanalen What If Wire → Tillad
+python shorts/track_performance.py             # skriver tallene i performance_log.csv
+```
+Den finder selv dine videoer på kanalen og matcher dem med manuskripterne via titlen (så ret ikke titlen i Studio). Den henter visninger, likes, kommentarer og gennemsnitlig visningstid for de første 48 timer, og et estimat af "Blev for at se mere" (engaged views ÷ views). Videoer tælles først med efter 72 timer, fordi YouTube Analytics er 1-2 dage forsinket. Læsning kræver ikke API-audit (B3); det gør kun upload.
+
+ Indtil Google har godkendt projektet, bliver alle API-uploads låst som *private*. Søg via Googles formular "YouTube API Services – Audit and Quota Extension". Svar ærligt: personligt værktøj til at uploade din egen kanals videoer. Det tager typisk et par uger.
 **Indtil da:** upload manuelt i YouTube Studio (se C4). Det tager 10-15 min om ugen.
 
 **B4. (Valgfrit, kræver B2) Daglig statistik på Mac'en**
