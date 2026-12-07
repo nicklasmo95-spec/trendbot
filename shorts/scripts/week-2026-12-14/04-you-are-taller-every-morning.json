@@ -1,0 +1,135 @@
+{
+  "title": "You're 1 cm taller every morning",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "you-are-taller-every-morning",
+  "youtube": {
+    "title": "You're Taller in the Morning (Here's Why) #Shorts",
+    "description": "The 23 discs in your spine lose fluid under gravity during the day and soak it back up at night. In space, astronauts grow up to 3% taller.\n\nSources: Reilly T. et al. (1984) Ergonomics, diurnal variation in stature; NASA, 'Astronauts grow taller in space' (Human Research Program); Sayson J.V. et al. (2013) Spine, spinal elongation in microgravity.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "height",
+      "spine",
+      "astronauts",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "You're about 1 centimeter taller every morning.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "grow",
+          "word": "+1 CM"
+        },
+        "headline": "Taller at breakfast"
+      },
+      "keywords": [
+        "taller",
+        "morning"
+      ]
+    },
+    {
+      "text": "Your spine has 23 discs filled with water, stacked between the bones.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "xray",
+          "word": "23"
+        },
+        "headline": "23 spinal discs"
+      },
+      "keywords": [
+        "spine",
+        "discs"
+      ]
+    },
+    {
+      "text": "All day, gravity squeezes water out of them, and you slowly shrink.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hold_breath",
+          "word": "SQUISH"
+        },
+        "headline": "Gravity squeezes"
+      },
+      "keywords": [
+        "gravity",
+        "shrink"
+      ]
+    },
+    {
+      "text": "At night, lying flat, they soak it back up.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sleep",
+          "word": "REFILL"
+        },
+        "headline": "Refilled overnight"
+      },
+      "keywords": [
+        "night",
+        "soak"
+      ]
+    },
+    {
+      "text": "Astronauts with no gravity grow up to 3% taller in space.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "3%"
+        },
+        "headline": "Astronauts grow 3%"
+      },
+      "keywords": [
+        "astronauts",
+        "space"
+      ]
+    },
+    {
+      "text": "That can be 5 centimeters, enough to make spacesuits tight.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "5 CM"
+        },
+        "headline": "Up to 5 cm"
+      },
+      "keywords": [
+        "spacesuits",
+        "tight"
+      ]
+    },
+    {
+      "text": "I always measure my height before breakfast, so in any height contest, remember that",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "WIN"
+        },
+        "headline": "Measure early"
+      },
+      "keywords": [
+        "breakfast",
+        "contest"
+      ]
+    }
+  ]
+}

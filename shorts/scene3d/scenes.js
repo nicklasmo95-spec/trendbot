@@ -209,7 +209,9 @@ export const SCENES = {
     };
   },
   // One mascot, many actions - the 3D hook for every video. params: action, word, period
-  //   heartbeat | hold_breath | peek | xray | stomach | idea   (frame 0 is always a strong pose)
+  //   heartbeat | hold_breath | peek | xray | stomach | idea | lift | diaphragm | gasp | rain(sign) | fish | shrug
+  //   point | think | shock | sleep | yawn | sneeze | shiver | grow | freeze | laugh(bored) | hands(marbles)
+  //   (frame 0 is always a strong pose)
   figure(scene, cam, P, params) {
     const ch = character(P);
     ch.root.position.y = -0.55;
@@ -231,6 +233,10 @@ export const SCENES = {
     if (word) scene.add(word);
     const period = params.period || 1.0;
     let update, camZ = null, camLook = 0.65;
+    const DOWN = new THREE.Vector3(0, -1, 0);
+    // point an arm (shoulder pivot) along a direction in body space
+    const aim = (arm, x, y, z) => { arm.rotation.set(0, 0, 0); arm.quaternion.setFromUnitVectors(DOWN, new THREE.Vector3(x, y, z).normalize()); };
+    const talk = (t) => ch.mouth.scale.set(1.0, 0.3 + 0.7 * Math.abs(Math.sin(t * 9) * Math.sin(t * 5.3)), 0.5);
 
     if (action === "heartbeat") {
       const sh = new THREE.Shape();
@@ -428,7 +434,7 @@ export const SCENES = {
     } else if (action === "rain") {
       // the lifetime pile: HIC! signs rain down and stack up
       const N = 26, signs = [];
-      for (let i = 0; i < N; i++) { const s = textSprite("HIC!", i % 3 ? P.css.accent : P.css.accent2, 0.7); scene.add(s); signs.push(s); }
+      for (let i = 0; i < N; i++) { const s = textSprite(params.sign || "HIC!", i % 3 ? P.css.accent : P.css.accent2, 0.7); scene.add(s); signs.push(s); }
       update = (t) => {
         signs.forEach((s, i) => {
           const t0 = (i * 0.11) % 2.9 - 0.4, x = Math.sin(i * 12.9898) * 2.4, rest = -0.95 + Math.floor(i / 6) * 0.38 + (i % 2) * 0.1;
@@ -486,6 +492,259 @@ export const SCENES = {
         });
         if (word) { word.position.set(1.9, 3.3, 0.5); word.material.opacity = 1; }
       };
+    } else if (action === "point") {
+      // explaining: arm points at a big pulsing word, mouth talking
+      update = (t) => {
+        const b = 0.5 + 0.5 * Math.sin(t * 4.2);
+        aim(ch.arms[1], 1, 0.75 + 0.08 * Math.sin(t * 3), 0.35);
+        aim(ch.arms[0], -0.25, -1, 0.15);
+        ch.root.rotation.y = 0.28; ch.head.rotation.y = 0.25; ch.head.rotation.z = -0.06;
+        ch.body.position.y = 0.05 * Math.abs(Math.sin(t * 2.1));
+        talk(t);
+        for (const e of ch.eyes) e.scale.setScalar(1.15);
+        if (word) { word.position.set(2.05, 2.45, 0.6); word.material.opacity = 1; word.scale.set(2.8 * (1 + 0.12 * b), 1.4 * (1 + 0.12 * b), 1); }
+      };
+    } else if (action === "think") {
+      // hand on chin, thought cloud with the word inside
+      const cloud = new THREE.Group();
+      for (const [x, y, r] of [[0, 0, 0.55], [0.55, 0.12, 0.45], [-0.55, 0.1, 0.45], [0.25, 0.42, 0.42], [-0.3, 0.4, 0.4]]) {
+        const s = inked(new THREE.SphereGeometry(r, 20, 14), 0xffffff, 0.03); s.position.set(x, y, 0); s.scale.z = 0.5; cloud.add(s);
+      }
+      cloud.scale.set(1.35, 1.0, 1); scene.add(cloud);
+      const dots = [0.12, 0.18].map((r) => { const d = inked(new THREE.SphereGeometry(r, 14, 10), 0xffffff, 0.02); scene.add(d); return d; });
+      update = (t) => {
+        const f = Math.sin(t * 1.6);
+        aim(ch.arms[0], 0.75, 0.35, 0.75);
+        aim(ch.arms[1], 0.2, -1, 0.1);
+        ch.head.rotation.z = 0.14 + 0.03 * f; ch.head.rotation.x = -0.12;
+        ch.eyes.forEach((e) => { e.children[1].position.set(-0.05, 0.07, 0.13); e.scale.setScalar(1.05); });
+        ch.eyes[0].userData.brow.position.y = 0.55;
+        ch.mouth.scale.set(0.7, 0.25, 0.4); ch.mouth.position.x = 0.15;
+        ch.body.position.y = 0.02 * f;
+        cloud.position.set(-2.2, 2.55 + 0.08 * f, 0.3);
+        dots[0].position.set(-0.95, 1.85, 0.6); dots[1].position.set(-1.3, 2.15 + 0.04 * f, 0.5);
+        if (word) { word.position.set(-2.2, 2.6 + 0.08 * f, 0.9); word.material.opacity = 1; word.scale.set(2.0, 1.0, 1); }
+      };
+    } else if (action === "shock") {
+      // jump with huge eyes and "!" marks; frame 0 is the top of the jump
+      const marks = [-1, 1].map((sx, i) => { const s = textSprite("!", i ? P.css.accent2 : P.css.accent, 1.9); scene.add(s); return s; });
+      update = (t) => {
+        const k = (t % period) / period, j = Math.cos(k * Math.PI * 2) * 0.5 + 0.5; // 1 at frame 0
+        ch.body.position.y = 0.45 * j;
+        aim(ch.arms[0], -1, 0.9, 0.2); aim(ch.arms[1], 1, 0.9, 0.2);
+        ch.arms.forEach((a) => a.scale.setScalar(1));
+        for (const e of ch.eyes) { e.scale.setScalar(1.45 + 0.2 * j); e.userData.brow.position.y = 0.62; }
+        ch.mouth.scale.set(1.25, 1.6 + 0.3 * j, 0.5);
+        ch.head.rotation.x = -0.12 * j;
+        ch.body.scale.set(1 - 0.05 * j, 1 + 0.07 * j, 1);
+        marks.forEach((m, i) => { m.position.set((i ? 1 : -1) * 1.9, 2.35 + 0.15 * j, 0.6); m.material.rotation = (i ? -1 : 1) * 0.25; m.scale.set(3.8 * (0.85 + 0.25 * j), 1.9 * (0.85 + 0.25 * j), 1); });
+        if (word) { word.position.set(-1.9, 1.0, 0.8); word.material.opacity = 1; }
+      };
+    } else if (action === "sleep") {
+      // dozing: closed eyes, slow breath, Zzz drifting up
+      const zs = [0, 1, 2].map((i) => { const s = textSprite("Z", i === 1 ? P.css.accent2 : P.css.accent, 1.2); scene.add(s); return s; });
+      const moon = inked(new THREE.SphereGeometry(0.42, 24, 18), 0xffe8a3, 0.03); moon.position.set(-2.1, 2.3, -0.5); scene.add(moon);
+      update = (t) => {
+        const br = 0.5 + 0.5 * Math.sin(t * 1.8);
+        for (const e of ch.eyes) { e.scale.set(1.05, 0.08, 1); e.userData.brow.position.y = 0.4; }
+        ch.mouth.scale.set(0.55 + 0.25 * br, 0.35 + 0.35 * br, 0.4);
+        ch.head.rotation.z = 0.3; ch.head.rotation.x = 0.12;
+        ch.body.scale.set(1 + 0.04 * br, 1 + 0.02 * br, 1 + 0.04 * br);
+        aim(ch.arms[0], -0.15, -1, 0.1); aim(ch.arms[1], 0.15, -1, 0.1);
+        moon.rotation.y = t * 0.3;
+        zs.forEach((z, i) => {
+          const kk = (t * 0.35 + i / 3) % 1;
+          z.position.set(1.2 + kk * 1.0, 2.0 + kk * 0.75, 0.6);
+          const s = 0.6 + kk * 0.9; z.scale.set(2 * s, s, 1);
+          z.material.opacity = Math.min(1, (1 - kk) * 2.5, kk * 6 + 0.3);
+          z.material.rotation = 0.2 * Math.sin(t + i);
+        });
+        if (word) { word.position.set(-1.9, 1.2, 0.8); word.material.opacity = 1; }
+      };
+    } else if (action === "yawn") {
+      // giant yawn with a full-body stretch; frame 0 is the widest point
+      const sh = new THREE.Mesh(new THREE.RingGeometry(0.75, 0.82, 48), glow(P.accent, 0)); sh.material.side = THREE.DoubleSide; scene.add(sh);
+      update = (t) => {
+        const k = (t % (period * 2.4)) / (period * 2.4), y = Math.cos(k * Math.PI * 2) * 0.5 + 0.5;
+        ch.mouth.scale.set(1.3 + 0.5 * y, 0.5 + 2.4 * y, 0.6);
+        for (const e of ch.eyes) { e.scale.set(1.1, 0.12 + 0.5 * (1 - y), 1); e.userData.brow.position.y = 0.42 + 0.1 * y; }
+        ch.head.rotation.x = -0.3 * y;
+        aim(ch.arms[0], -0.55, 0.2 + 0.85 * y, 0.05); aim(ch.arms[1], 0.55, 0.2 + 0.85 * y, 0.05);
+        ch.body.scale.set(1 - 0.04 * y, 1 + 0.09 * y, 1);
+        ch.body.position.y = 0.05 * y;
+        sh.position.set(0, 2.0 + 0.2 * y, 1.2); sh.scale.setScalar(1 + (1 - y) * 1.5); sh.material.opacity = 0.6 * y;
+        if (word) { word.position.set(1.9, 2.5, 0.6); word.material.opacity = 0.4 + 0.6 * y; }
+      };
+    } else if (action === "sneeze") {
+      // windup -> burst; frame 0 shows the burst with the spray mid-air
+      const N = 46, drops = [];
+      for (let i = 0; i < N; i++) {
+        const d = new THREE.Mesh(new THREE.SphereGeometry(0.05 + 0.05 * ((i * 7) % 5) / 5, 8, 6), glow(i % 4 ? 0xbfefff : 0xffffff, 0.9));
+        d.userData.v = new THREE.Vector3(1.0 + 0.9 * ((i * 37) % 11) / 11, (((i * 53) % 13) / 13 - 0.4) * 1.1, 0.35 + 0.5 * ((i * 17) % 7) / 7);
+        scene.add(d); drops.push(d);
+      }
+      const cone = new THREE.Mesh(new THREE.ConeGeometry(0.9, 2.6, 32, 1, true), glow(0xbfefff, 0));
+      cone.material.side = THREE.DoubleSide; cone.rotation.z = Math.PI / 2; scene.add(cone);
+      const P2 = period * 2.2;
+      update = (t) => {
+        const u = (t + 0.25) % P2, burst = u < 0.9 ? 1 - ease(u / 0.9) * 0.0 : 0;
+        const wind = u >= 0.9 ? ease((u - 0.9) / (P2 - 0.9)) : 0; // breathing in
+        const hit = u < 0.9 ? 1 - u / 0.9 : 0;
+        ch.head.rotation.x = u < 0.9 ? 0.35 * (1 - ease(u / 0.9)) : -0.35 * wind;
+        ch.head.rotation.z = -0.1 * hit;
+        ch.body.position.y = 0.06 * wind;
+        ch.body.rotation.x = u < 0.9 ? 0.18 * hit : -0.06 * wind;
+        for (const e of ch.eyes) { e.scale.set(1.1, u < 0.9 ? 0.08 : 0.9 - 0.6 * wind, 1); e.userData.brow.position.y = u < 0.9 ? 0.38 : 0.47 + 0.1 * wind; }
+        ch.mouth.scale.set(u < 0.9 ? 1.4 : 0.6 + 0.6 * wind, u < 0.9 ? 1.5 * hit + 0.3 : 0.4 + 1.0 * wind, 0.5);
+        aim(ch.arms[0], -0.7, -0.3 - 0.6 * hit, 0.3); aim(ch.arms[1], 0.6, -0.7, 0.1);
+        drops.forEach((d) => {
+          const s = u < 0.9 ? u + 0.12 : -1;
+          d.material.opacity = s < 0 ? 0 : Math.max(0, 0.95 - s * 0.9);
+          d.position.set(0.25 + d.userData.v.x * s * 3.2, 1.55 + d.userData.v.y * s * 2.4 - 0.6 * s * s, 1.1 + d.userData.v.z * s * 2.0);
+        });
+        cone.position.set(1.45, 1.55, 1.1); cone.material.opacity = u < 0.9 ? 0.28 * hit : 0;
+        cone.scale.set(1, 1 + 0.4 * (1 - hit), 1);
+        if (word) { word.position.set(-1.95, 2.45, 0.6); word.material.opacity = u < 0.9 ? 1 : 0.35; const s = 1 + 0.35 * hit; word.scale.set(2.8 * s, 1.4 * s, 1); }
+        void burst;
+      };
+    } else if (action === "shiver") {
+      // cold: blue tint, shaking, hugging himself, bumps popping up, snow
+      const skinMat = ch.skull.userData.mat, base = new THREE.Color(P.skin), cold = new THREE.Color(0x9fc7ff);
+      const bumps = [];
+      for (let i = 0; i < 26; i++) {
+        const a = i * 2.39996, r = 0.95 + 0.02 * (i % 3);
+        const b = new THREE.Mesh(new THREE.SphereGeometry(0.045, 8, 6), toon(0xf2c9a8));
+        const yy = ((i * 0.37) % 1.6) - 0.8;
+        b.position.set(Math.cos(a) * Math.sqrt(1 - yy * yy * 0.5) * r, yy * 0.6, Math.abs(Math.sin(a)) * r * 0.9 + 0.1);
+        ch.head.add(b); bumps.push(b);
+      }
+      const flakes = Array.from({ length: 18 }, (_, i) => { const f = new THREE.Mesh(new THREE.OctahedronGeometry(0.07 + (i % 3) * 0.02), glow(0xffffff, 0.9)); scene.add(f); return f; });
+      update = (t) => {
+        const c = 0.75 + 0.25 * Math.sin(t * 2.2);
+        skinMat.color.copy(base).lerp(cold, 0.55 * c);
+        ch.body.position.x = Math.sin(t * 55) * 0.045; ch.head.rotation.z = Math.sin(t * 40) * 0.04;
+        aim(ch.arms[0], 0.9, 0.05, 0.85); aim(ch.arms[1], -0.9, 0.05, 0.85);
+        for (const e of ch.eyes) { e.scale.set(1.15, 0.85, 1); e.userData.brow.position.y = 0.55; }
+        ch.eyes[0].userData.brow.rotation.z = Math.PI / 2 + 0.3; ch.eyes[1].userData.brow.rotation.z = Math.PI / 2 - 0.3;
+        ch.mouth.scale.set(1.3, 0.22 + 0.06 * Math.sin(t * 60), 0.5);
+        bumps.forEach((b, i) => b.scale.setScalar(0.6 + 0.6 * c + 0.15 * Math.sin(t * 9 + i)));
+        flakes.forEach((f, i) => { const kk = (t * 0.25 + i / 18) % 1; f.position.set(Math.sin(i * 12.9898) * 2.6 + Math.sin(t + i) * 0.15, 3.6 - kk * 4.8, 1.0 + (i % 4) * 0.2); f.rotation.set(t + i, t * 1.3, 0); });
+        if (word) { word.position.set(1.9, 2.45, 0.6); word.material.opacity = 1; word.position.x += Math.sin(t * 50) * 0.04; }
+      };
+    } else if (action === "grow") {
+      // stretching taller next to a ruler; frame 0 is the tallest pose
+      const ruler = new THREE.Group();
+      const board = inked(new THREE.BoxGeometry(0.5, 5.0, 0.12), 0xffd166, 0.04); ruler.add(board);
+      for (let i = 0; i <= 20; i++) {
+        const tk = new THREE.Mesh(new THREE.BoxGeometry(i % 5 ? 0.16 : 0.3, 0.035, 0.02), new THREE.MeshBasicMaterial({ color: 0x0a0f1e }));
+        tk.position.set(0.25 - (i % 5 ? 0.08 : 0.15), -2.5 + i * 0.25, 0.07); ruler.add(tk);
+      }
+      ruler.position.set(-1.95, 1.2, -0.2); scene.add(ruler);
+      const marker = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.07, 0.07), glow(P.accent));
+      marker.renderOrder = 3; marker.material.depthTest = false; scene.add(marker);
+      const ghost = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.05, 0.05), glow(0xffffff, 0.45)); scene.add(ghost);
+      update = (t) => {
+        const k = (t % (period * 2)) / (period * 2), g = Math.cos(k * Math.PI * 2) * 0.5 + 0.5;
+        const sy = 1 + 0.1 * g;
+        ch.body.scale.set(1, sy, 1);
+        const top = -0.55 + 3.72 * sy;
+        marker.position.set(-1.15, top, 0.5); ghost.position.set(-1.15, -0.55 + 3.72, 0.4);
+        aim(ch.arms[0], -0.35, 0.9 * g - 0.4, 0.1); aim(ch.arms[1], 0.35, 0.9 * g - 0.4, 0.1);
+        ch.head.rotation.x = -0.15 * g;
+        for (const e of ch.eyes) { e.scale.setScalar(1.1 + 0.2 * g); }
+        ch.mouth.scale.set(1.0, 0.3 + 0.6 * g, 0.5);
+        if (word) { word.position.set(1.95, 2.45, 0.6); word.material.opacity = 0.35 + 0.65 * g; }
+      };
+    } else if (action === "freeze") {
+      // ice cream -> brain freeze: hand to temple, blue flash across the head
+      const cone = inked(new THREE.ConeGeometry(0.22, 0.65, 20), 0xd9a066, 0.03); cone.rotation.z = Math.PI;
+      const scoop = inked(new THREE.SphereGeometry(0.3, 20, 14), 0xff9ec7, 0.03);
+      const scoop2 = inked(new THREE.SphereGeometry(0.26, 20, 14), 0x9ee7ff, 0.03);
+      scene.add(cone, scoop, scoop2);
+      const skinMat = ch.skull.userData.mat, base = new THREE.Color(P.skin), ice = new THREE.Color(0x7fb6ff);
+      const shards = Array.from({ length: 8 }, () => { const s = new THREE.Mesh(new THREE.ConeGeometry(0.07, 0.4, 6), glow(0xd8f3ff, 0.9)); scene.add(s); return s; });
+      const ringF = ring();
+      update = (t) => {
+        const k = (t % (period * 2)) / (period * 2), pain = k < 0.55 ? 1 - ease((k - 0.35) / 0.2) * (k > 0.35 ? 1 : 0) : ease((k - 0.85) / 0.15) * (k > 0.85 ? 1 : 0);
+        skinMat.color.copy(base).lerp(ice, 0.6 * pain);
+        aim(ch.arms[1], 0.25, 0.1 + 0.4 * (1 - pain), 0.95);
+        const hp = new THREE.Vector3(0.98, 1.45, 0).add(new THREE.Vector3(0.25, 0.1 + 0.4 * (1 - pain), 0.95).normalize().multiplyScalar(1.0));
+        hp.y += ch.root.position.y + ch.body.position.y;
+        cone.position.set(hp.x, hp.y + 0.15, hp.z); scoop.position.set(hp.x, hp.y + 0.55, hp.z); scoop2.position.set(hp.x, hp.y + 0.85, hp.z);
+        aim(ch.arms[0], -0.45 + 0.25 * pain, -1 + 1.95 * pain, 0.25 + 0.2 * pain);
+        for (const e of ch.eyes) { e.scale.set(1.1, 1 - 0.9 * pain, 1); e.userData.brow.position.y = 0.47 - 0.07 * pain; }
+        ch.eyes[0].userData.brow.rotation.z = Math.PI / 2 - 0.5 * pain; ch.eyes[1].userData.brow.rotation.z = Math.PI / 2 + 0.5 * pain;
+        ch.mouth.scale.set(1.2 + 0.3 * pain, 0.25 + 0.5 * pain, 0.5);
+        ch.head.rotation.z = 0.15 * pain + Math.sin(t * 35) * 0.03 * pain;
+        shards.forEach((s, i) => { const a = (i / 8) * Math.PI * 2; const r = 1.25 + 0.25 * pain; s.position.set(Math.cos(a) * r, 2.0 + 0.15 + Math.sin(a) * r, 0.4); s.rotation.z = a - Math.PI / 2; s.material.opacity = pain; s.scale.setScalar(0.6 + 0.6 * pain); });
+        ringF.position.set(0, 2.15, 1.1); ringF.scale.setScalar(1.2 + (1 - pain) * 2.2); ringF.material.opacity = 0.7 * pain;
+        if (word) { word.position.set(-1.95, 2.45, 0.6); word.material.opacity = 0.3 + 0.7 * pain; }
+      };
+    } else if (action === "laugh") {
+      // tickled: belly laugh with "HA" pops; params.bored = flat face, his own fingers do nothing
+      const bored = !!params.bored;
+      const fingers = [-1, 1].map((sx) => {
+        const h = new THREE.Group();
+        const palm = inked(new THREE.SphereGeometry(0.26, 18, 12), P.skin, 0.03); palm.scale.set(1, 0.8, 0.6); h.add(palm);
+        for (let i = 0; i < 4; i++) { const f = inked(new THREE.CapsuleGeometry(0.06, 0.28, 4, 8), P.skin, 0.02); f.position.set(-sx * 0.3, 0.15 - i * 0.1, 0); f.rotation.z = Math.PI / 2; h.add(f); }
+        scene.add(h); return h;
+      });
+      const has = [0, 1, 2].map((i) => { const s = textSprite("HA", i === 1 ? P.css.accent2 : P.css.accent, 1.1); scene.add(s); return s; });
+      update = (t) => {
+        if (bored) {
+          for (const e of ch.eyes) { e.scale.set(1.1, 0.45, 1); e.userData.brow.position.y = 0.36; e.userData.brow.rotation.z = Math.PI / 2; }
+          ch.mouth.scale.set(1.1, 0.08, 0.4);
+          aim(ch.arms[0], 0.6, -0.55, 0.6); ch.arms[1].rotation.set(0, 0, 0.2);
+          ch.head.rotation.z = 0.08;
+          fingers[0].visible = false;
+          fingers[1].position.set(-0.55 + Math.sin(t * 14) * 0.07, 0.55, 1.05); fingers[1].rotation.z = Math.sin(t * 14) * 0.2;
+          has.forEach((s) => (s.material.opacity = 0));
+          if (word) { word.position.set(1.9, 2.45, 0.6); word.material.opacity = 1; }
+          return;
+        }
+        const sh = Math.sin(t * 16);
+        ch.body.position.y = 0.06 * Math.abs(sh); ch.body.rotation.z = 0.04 * sh;
+        ch.head.rotation.x = -0.3; ch.head.rotation.z = 0.05 * sh;
+        for (const e of ch.eyes) { e.scale.set(1.15, 0.1, 1); e.userData.brow.position.y = 0.55; }
+        ch.mouth.scale.set(1.5, 1.4 + 0.4 * Math.abs(sh), 0.5);
+        aim(ch.arms[0], 0.55, -0.6, 0.75); aim(ch.arms[1], -0.55, -0.6, 0.75);
+        fingers.forEach((h, i) => { const sx = i ? 1 : -1; h.position.set(sx * (1.45 + 0.08 * Math.sin(t * 18 + i)), 0.35 + 0.08 * Math.cos(t * 18 + i), 0.6); h.rotation.z = 0.3 * Math.sin(t * 18 + i); });
+        has.forEach((s, i) => { const kk = (t * 0.9 + i / 3) % 1; s.position.set([-2.25, 2.25, -2.1][i], [1.7, 1.9, 0.55][i] + kk * 0.6, 0.7); const z = 0.7 + 0.5 * ease(kk * 3); s.scale.set(2 * z, z, 1); s.material.opacity = Math.min(1, (1 - kk) * 2.5); s.material.rotation = (i - 1) * 0.3; });
+        if (word) { word.position.set(2.1, 0.55, 0.8); word.material.opacity = 1; }
+      };
+    } else if (action === "hands") {
+      // big hands up front: pruney wrinkle ridges + drips; params.marbles shows wet marbles being gripped
+      const H = [-1, 1].map((sx) => {
+        const h = new THREE.Group();
+        const palm = inked(new THREE.SphereGeometry(0.55, 24, 18), P.skin, 0.04); palm.scale.set(1, 1.05, 0.45); h.add(palm);
+        const fx = [-0.36, -0.12, 0.12, 0.36];
+        fx.forEach((x, i) => {
+          const len = [0.5, 0.62, 0.58, 0.45][i];
+          const f = inked(new THREE.CapsuleGeometry(0.11, len, 6, 12), P.skin, 0.025); f.position.set(x, 0.55 + len / 2, 0); h.add(f);
+          for (let r = 0; r < 4; r++) {
+            const w = new THREE.Mesh(new THREE.TorusGeometry(0.1, 0.014, 6, 16, Math.PI), new THREE.MeshBasicMaterial({ color: 0xa8736a, transparent: true, opacity: 1 }));
+            w.position.set(x, 0.45 + 0.17 * r + len * 0.15, 0.08); w.rotation.z = r % 2 ? 0 : Math.PI; w.scale.set(1, 0.5, 1); h.add(w); h.userData.w = (h.userData.w || []).concat(w);
+          }
+        });
+        const th = inked(new THREE.CapsuleGeometry(0.12, 0.38, 6, 12), P.skin, 0.025); th.position.set(-sx * 0.58, 0.1, 0.05); th.rotation.z = -sx * 0.9; h.add(th);
+        h.scale.setScalar(0.95); scene.add(h); return h;
+      });
+      const drips = Array.from({ length: 10 }, (_, i) => { const d = new THREE.Mesh(new THREE.SphereGeometry(0.07, 10, 8), glow(0x7fd8ff, 0.9)); d.scale.y = 1.4; scene.add(d); return d; });
+      const marbles = params.marbles ? [0xff5a5f, 0x3ddc97, 0xffd166, 0x5aa9ff, 0xc77dff].map((c) => { const m = inked(new THREE.SphereGeometry(0.2, 18, 12), c, 0.02); scene.add(m); return m; }) : [];
+      update = (t) => {
+        const w = 0.5 + 0.5 * Math.sin(t * 2.4);
+        H.forEach((h, i) => {
+          const sx = i ? 1 : -1;
+          h.position.set(sx * 1.05, 1.45 + 0.06 * Math.sin(t * 2 + i), 1.6); h.rotation.set(-0.15, sx * -0.2, sx * -0.12 + (params.marbles ? sx * 0.15 * w : 0));
+          h.userData.w.forEach((m) => { m.scale.set(1, 0.4 + 0.5 * w, 1); });
+        });
+        drips.forEach((d, i) => { const kk = (t * 0.6 + i / 10) % 1; const sx = i % 2 ? 1 : -1; d.position.set(sx * (0.75 + 0.12 * (i % 4)), 0.95 - kk * 2.1, 1.75); d.material.opacity = 1 - kk; });
+        marbles.forEach((m, i) => { const a = t * 1.5 + i * 1.26; m.position.set(Math.cos(a) * 0.35, 1.15 + 0.12 * Math.sin(a * 2), 1.85 + Math.sin(a) * 0.1); });
+        aim(ch.arms[0], -0.2, -0.3, 1); aim(ch.arms[1], 0.2, -0.3, 1);
+        ch.head.rotation.x = 0.2; ch.eyes.forEach((e) => { e.children[1].position.set(0, -0.06, 0.13); e.scale.setScalar(1.2); });
+        ch.mouth.scale.set(0.9, 0.6 + 0.3 * w, 0.5);
+        if (word) { word.position.set(1.9, 2.5, 0.6); word.material.opacity = 1; }
+      };
     } else if (action === "idea") {
       ch.hair.visible = false;
       const brain = new THREE.Mesh(new THREE.IcosahedronGeometry(0.85, 3), toon(0xff8fb8));
@@ -532,7 +791,9 @@ export const SCENES = {
       shadow.scale.setScalar(1 - ch.body.position.y * 0.5);
       cam.position.x = Math.sin(t * 0.5) * 0.3;
       // sound words sit beside the head, never up in the 2D headline zone
-      if (word && camZ === null) { word.position.y = Math.min(word.position.y, 2.55); if (Math.abs(word.position.x) < 1.75) word.position.x = Math.sign(word.position.x || -1) * 1.75; }
+      if (word && camZ === null) { word.position.y = Math.min(word.position.y, 2.55); if (Math.abs(word.position.x) < 1.75) word.position.x = Math.sign(word.position.x || -1) * 1.75;
+        // keep the word off the face and inside the frame (inner edge >= 1.15, outer edge <= 3.4)
+        if (!params.free) { const w = Math.min(word.scale.x, 2.25), sg = Math.sign(word.position.x); word.scale.set(w, w / 2, 1); word.position.x = sg * Math.max(Math.abs(word.position.x), 1.15 + w / 2); word.position.x = sg * Math.min(Math.abs(word.position.x), 3.4 - w / 2); } }
       if (camZ !== null) cam.position.z = camZ;
       cam.lookAt(0, camLook, 0);
     };

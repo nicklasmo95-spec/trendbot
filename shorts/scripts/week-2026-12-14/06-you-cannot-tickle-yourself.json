@@ -1,0 +1,135 @@
+{
+  "title": "You can't tickle yourself",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "you-cannot-tickle-yourself",
+  "youtube": {
+    "title": "Why You Can't Tickle Yourself #Shorts",
+    "description": "Your cerebellum predicts the touch of your own movements and turns the feeling down. A robot that added a small delay made self-tickles feel ticklish again.\n\nSources: Blakemore S.-J., Wolpert D.M. & Frith C.D. (1998) Nature Neuroscience, 'Central cancellation of self-produced tickle sensation'; Blakemore S.-J., Frith C.D. & Wolpert D.M. (1999) J. Cognitive Neuroscience, 'Spatio-temporal prediction modulates the perception of self-produced stimuli'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "tickle",
+      "brain",
+      "cerebellum",
+      "neuroscience",
+      "human body",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Your brain cancels your own tickles before they land.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "NOPE",
+          "bored": true
+        },
+        "headline": "You can't tickle yourself"
+      },
+      "keywords": [
+        "cancels",
+        "tickles"
+      ]
+    },
+    {
+      "text": "Your cerebellum predicts exactly how your own fingers will feel.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "think",
+          "word": "GUESS"
+        },
+        "headline": "Your brain predicts"
+      },
+      "keywords": [
+        "cerebellum",
+        "predicts"
+      ]
+    },
+    {
+      "text": "So it turns that feeling way down, almost to zero.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "MUTED"
+        },
+        "headline": "Turned way down"
+      },
+      "keywords": [
+        "zero"
+      ]
+    },
+    {
+      "text": "Someone else's fingers are a surprise, so you get the full tickle.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "HA!"
+        },
+        "headline": "Surprise = tickle"
+      },
+      "keywords": [
+        "surprise",
+        "full"
+      ]
+    },
+    {
+      "text": "In 1999, scientists built a robot that tickled people with a tiny delay.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "1999"
+        },
+        "headline": "The tickle robot"
+      },
+      "keywords": [
+        "robot",
+        "delay"
+      ]
+    },
+    {
+      "text": "With just 0.2 seconds of lag, their own touch suddenly felt ticklish.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "0.2 S"
+        },
+        "headline": "0.2 seconds of lag"
+      },
+      "keywords": [
+        "lag",
+        "ticklish"
+      ]
+    },
+    {
+      "text": "I tried it myself with my eyes closed. Still nothing, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug",
+          "word": "STILL"
+        },
+        "headline": "Still nothing"
+      },
+      "keywords": [
+        "closed",
+        "nothing"
+      ]
+    }
+  ]
+}

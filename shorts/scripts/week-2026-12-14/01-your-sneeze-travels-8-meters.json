@@ -1,0 +1,135 @@
+{
+  "title": "Your sneeze can travel 8 meters",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "your-sneeze-travels-8-meters",
+  "youtube": {
+    "title": "Your Sneeze Cloud Travels 8 Meters #Shorts",
+    "description": "High-speed cameras at MIT showed a sneeze is a turbulent gas cloud that carries droplets up to 7-8 meters. The 160 km/h sneeze is a myth.\n\nSources: Bourouiba L. et al. (2014) J. Fluid Mech., 'Violent expiratory events'; Bourouiba L. (2020) JAMA; Tang J.W. et al. (2013) PLOS ONE, sneeze airflow ~4.5 m/s; Breitenbach R.A. et al. (1993), photic sneeze reflex prevalence.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "sneeze",
+      "human body",
+      "photic sneeze",
+      "science facts",
+      "biology",
+      "reflexes"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Your sneeze cloud can travel up to 8 meters.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sneeze",
+          "word": "ACHOO!"
+        },
+        "headline": "8 meters of sneeze"
+      },
+      "keywords": [
+        "sneeze",
+        "cloud"
+      ]
+    },
+    {
+      "text": "MIT researchers filmed it with high-speed cameras, and the droplets ride a gas cloud.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "MIT"
+        },
+        "headline": "Filmed at MIT"
+      },
+      "keywords": [
+        "mit",
+        "high-speed",
+        "gas"
+      ]
+    },
+    {
+      "text": "It starts with one tiny tickle in your nose, then your brainstem takes over.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "think",
+          "word": "TICKLE"
+        },
+        "headline": "Your brainstem takes over"
+      },
+      "keywords": [
+        "tickle",
+        "brainstem"
+      ]
+    },
+    {
+      "text": "Your eyes slam shut, and almost nobody can keep them open.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "SHUT!"
+        },
+        "headline": "Eyes close on reflex"
+      },
+      "keywords": [
+        "eyes",
+        "shut"
+      ]
+    },
+    {
+      "text": "The air leaves at about 16 kilometers per hour, not 160 like the myth says.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "grow",
+          "word": "16"
+        },
+        "headline": "16 km/h, not 160"
+      },
+      "keywords": [
+        "myth"
+      ]
+    },
+    {
+      "text": "And up to 1 in 3 people sneeze just from looking at bright sunlight.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "SUN!"
+        },
+        "headline": "The sun sneeze"
+      },
+      "keywords": [
+        "sunlight",
+        "bright"
+      ]
+    },
+    {
+      "text": "I'm one of them, so every sunny morning I brace myself, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hold_breath",
+          "word": "BRACE"
+        },
+        "headline": "Bracing for it"
+      },
+      "keywords": [
+        "sunny",
+        "brace"
+      ]
+    }
+  ]
+}

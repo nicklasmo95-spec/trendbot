@@ -1,0 +1,135 @@
+{
+  "title": "Half of you will yawn before this ends",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "half-of-you-will-yawn",
+  "youtube": {
+    "title": "You Will Yawn Before This Video Ends #Shorts",
+    "description": "Yawning is contagious: in Provine's experiments about 55% of people yawned within 5 minutes of watching someone yawn. Even reading about it works.\n\nSources: Provine R.R. (1986) Ethology, 'Yawning as a stereotyped action pattern'; Gallup A.C. & Gallup G.G. (2007) Evolutionary Psychology, brain-cooling hypothesis; de Vries J.I.P. et al. (1982), fetal yawning on ultrasound; Joly-Mascheroni R.M. et al. (2008) Biology Letters; Romero T. et al. (2013) PLOS ONE, dogs yawn more to familiar people.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "yawning",
+      "contagious yawn",
+      "brain",
+      "human body",
+      "dogs",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Half of you will yawn before this video ends.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "yawn",
+          "word": "YAWN"
+        },
+        "headline": "Watch closely"
+      },
+      "keywords": [
+        "yawn",
+        "half"
+      ]
+    },
+    {
+      "text": "In one study, 55% of people yawned within 5 minutes of watching someone yawn.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "55%"
+        },
+        "headline": "55% caught it"
+      },
+      "keywords": [
+        "yawned",
+        "watching"
+      ]
+    },
+    {
+      "text": "Even reading the word yawn can set it off.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "think",
+          "word": "YAWN?"
+        },
+        "headline": "Reading counts too"
+      },
+      "keywords": [
+        "reading",
+        "word"
+      ]
+    },
+    {
+      "text": "Babies already yawn in the womb, at around 11 weeks.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sleep",
+          "word": "WOMB"
+        },
+        "headline": "Yawning before birth"
+      },
+      "keywords": [
+        "babies",
+        "womb"
+      ]
+    },
+    {
+      "text": "One leading theory says a yawn pulls in cool air to chill a warm brain.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "COOL"
+        },
+        "headline": "A brain cooler"
+      },
+      "keywords": [
+        "cool",
+        "brain"
+      ]
+    },
+    {
+      "text": "Dogs even catch yawns from their owners, more often from people they know.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "DOGS!"
+        },
+        "headline": "Dogs catch it too"
+      },
+      "keywords": [
+        "dogs",
+        "owners"
+      ]
+    },
+    {
+      "text": "I've yawned three times writing this, so if you haven't yet, I promise",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hold_breath",
+          "word": "HOLD"
+        },
+        "headline": "Holding it in"
+      },
+      "keywords": [
+        "three",
+        "promise"
+      ]
+    }
+  ]
+}

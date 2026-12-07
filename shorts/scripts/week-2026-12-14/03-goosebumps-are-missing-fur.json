@@ -1,0 +1,136 @@
+{
+  "title": "Goosebumps are fur you lost",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "goosebumps-are-missing-fur",
+  "youtube": {
+    "title": "Goosebumps Are Your Body Puffing Up Fur You Lost #Shorts",
+    "description": "Every hair has a tiny muscle, the arrector pili. In furry animals it fluffs the coat. In 2020 Harvard researchers showed the same nerve-and-muscle unit also activates hair follicle stem cells.\n\nSources: Shwartz Y. et al. (2020) Cell, 'Cell types promoting goosebumps form a niche to regulate hair follicle stem cells'; Harvard Gazette (2020); de Fleurian R. & Pearce M.T. (2021) Psychological Bulletin, music chills.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "goosebumps",
+      "chills",
+      "evolution",
+      "human body",
+      "hair",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Goosebumps are your body trying to puff up fur you lost.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shiver",
+          "word": "BRRR"
+        },
+        "headline": "Fur you don't have"
+      },
+      "keywords": [
+        "goosebumps",
+        "fur"
+      ]
+    },
+    {
+      "text": "Every hair on your skin has a tiny muscle attached at its root.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "MUSCLE"
+        },
+        "headline": "A muscle per hair"
+      },
+      "keywords": [
+        "hair",
+        "muscle"
+      ]
+    },
+    {
+      "text": "When you're cold or scared, those muscles contract and the hairs stand up.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "ZAP!"
+        },
+        "headline": "Hairs stand up"
+      },
+      "keywords": [
+        "cold",
+        "scared",
+        "stand"
+      ]
+    },
+    {
+      "text": "For a furry animal, that traps warm air and makes it look bigger.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "grow",
+          "word": "BIGGER"
+        },
+        "headline": "Warmer and bigger"
+      },
+      "keywords": [
+        "furry",
+        "warm",
+        "bigger"
+      ]
+    },
+    {
+      "text": "On you, with so little hair, it just makes bumps.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug",
+          "word": "BUMPS"
+        },
+        "headline": "Just bumps"
+      },
+      "keywords": [
+        "bumps"
+      ]
+    },
+    {
+      "text": "But in 2020, Harvard researchers found the same system also wakes up hair stem cells.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "2020"
+        },
+        "headline": "It can regrow hair"
+      },
+      "keywords": [
+        "harvard",
+        "stem"
+      ]
+    },
+    {
+      "text": "Music can trigger it too. I get them every time a chorus hits, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "CHILLS"
+        },
+        "headline": "Music chills"
+      },
+      "keywords": [
+        "music",
+        "chorus"
+      ]
+    }
+  ]
+}

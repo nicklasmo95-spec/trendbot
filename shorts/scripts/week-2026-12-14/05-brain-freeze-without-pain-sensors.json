@@ -1,0 +1,134 @@
+{
+  "title": "Your brain can't feel pain",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "brain-freeze-without-pain-sensors",
+  "youtube": {
+    "title": "Your Brain Can't Feel Pain. So Why Does Brain Freeze Hurt? #Shorts",
+    "description": "Brain tissue has no pain receptors. Brain freeze comes from blood vessels in the roof of your mouth and head clamping, then flooding open.\n\nSources: Serrador J.M. et al. (2012) FASEB Journal, 'Cerebral vasodilation as a mechanism of ice-cream headache' (13 adults, transcranial Doppler); Hulihan J. (1997) BMJ, 'Ice cream headache'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "brain freeze",
+      "ice cream",
+      "headache",
+      "brain",
+      "human body",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Your brain can't feel pain, but brain freeze still hurts.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "freeze",
+          "word": "OUCH!"
+        },
+        "headline": "Brain freeze"
+      },
+      "keywords": [
+        "pain",
+        "freeze"
+      ]
+    },
+    {
+      "text": "The brain itself has no pain sensors at all.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "ZERO"
+        },
+        "headline": "No pain sensors"
+      },
+      "keywords": [
+        "sensors"
+      ]
+    },
+    {
+      "text": "When something ice cold hits the roof of your mouth, blood vessels there clamp shut.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shiver",
+          "word": "COLD"
+        },
+        "headline": "Vessels clamp shut"
+      },
+      "keywords": [
+        "ice",
+        "vessels",
+        "clamp"
+      ]
+    },
+    {
+      "text": "Then they rush wide open, and nerves read that flood as pain in your forehead.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "FLOOD"
+        },
+        "headline": "Then they flood"
+      },
+      "keywords": [
+        "flood",
+        "forehead"
+      ]
+    },
+    {
+      "text": "Researchers triggered it in 13 volunteers and watched the blood flow change.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "13"
+        },
+        "headline": "Measured in 2012"
+      },
+      "keywords": [
+        "researchers",
+        "blood"
+      ]
+    },
+    {
+      "text": "The fix: press your tongue to the roof of your mouth to warm it.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "think",
+          "word": "TONGUE"
+        },
+        "headline": "Warm it up"
+      },
+      "keywords": [
+        "tongue",
+        "warm"
+      ]
+    },
+    {
+      "text": "It works for me every time, which is strange, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug",
+          "word": "HUH?"
+        },
+        "headline": "Still strange"
+      },
+      "keywords": [
+        "strange"
+      ]
+    }
+  ]
+}

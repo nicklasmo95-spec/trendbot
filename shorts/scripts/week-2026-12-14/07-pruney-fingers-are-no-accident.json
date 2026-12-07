@@ -1,0 +1,136 @@
+{
+  "title": "Pruney fingers are no accident",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "pruney-fingers-are-no-accident",
+  "youtube": {
+    "title": "Wrinkly Fingers in Water Are Not an Accident #Shorts",
+    "description": "Fingers wrinkle in water because nerves shrink the blood vessels under the skin. Fingers with cut nerves don't wrinkle, and wrinkly fingers handle wet objects faster.\n\nSources: Lewis T. & Pickering G.W. (1935) Clinical Science, wrinkling absent after nerve injury; Wilder-Smith E. & Chow A. (2003) Muscle & Nerve, vasoconstriction in water-immersion wrinkling; Kareklas K., Nettle D. & Smulders T.V. (2013) Biology Letters, 'Water-induced finger wrinkles improve handling of wet objects'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "pruney fingers",
+      "wrinkly fingers",
+      "nerves",
+      "evolution",
+      "human body",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Wrinkly fingers after about 5 minutes in water are no accident.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hands",
+          "word": "PRUNE"
+        },
+        "headline": "Pruney fingers"
+      },
+      "keywords": [
+        "wrinkly",
+        "water"
+      ]
+    },
+    {
+      "text": "It's not your skin soaking up water, like most people think.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "MYTH"
+        },
+        "headline": "Not soaking"
+      },
+      "keywords": [
+        "soaking",
+        "myth"
+      ]
+    },
+    {
+      "text": "Your nerves tell the blood vessels under your skin to shrink.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "NERVES"
+        },
+        "headline": "Nerves do it"
+      },
+      "keywords": [
+        "nerves",
+        "shrink"
+      ]
+    },
+    {
+      "text": "Doctors noticed back in 1935 that fingers with cut nerves don't wrinkle at all.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "think",
+          "word": "1935"
+        },
+        "headline": "Cut nerves, no wrinkles"
+      },
+      "keywords": [
+        "doctors",
+        "cut"
+      ]
+    },
+    {
+      "text": "The wrinkles work like tire treads, channeling water away.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "TREADS"
+        },
+        "headline": "Built-in tire treads"
+      },
+      "keywords": [
+        "treads",
+        "channeling"
+      ]
+    },
+    {
+      "text": "In 2013, people with wrinkly fingers moved wet marbles noticeably faster.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hands",
+          "word": "FASTER",
+          "marbles": true
+        },
+        "headline": "Faster with wet marbles"
+      },
+      "keywords": [
+        "marbles",
+        "faster"
+      ]
+    },
+    {
+      "text": "I find that clever: your body switches to wet mode on its own, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "SMART"
+        },
+        "headline": "Automatic wet mode"
+      },
+      "keywords": [
+        "clever",
+        "wet"
+      ]
+    }
+  ]
+}
