@@ -300,6 +300,11 @@ def main():
             s["visual"]["_frames"] = scene3d.prerender(
                 s["visual"], s["dur"], V.W, V.H - int(s["visual"].get("y_offset", 120)),
                 S, os.path.join(args.out, ".scene3d"))
+        elif s["visual"].get("type") == "clip":
+            import motionclips
+            s["visual"] = dict(s["visual"])
+            s["visual"]["_t0"] = 0.8 if i == 0 else 0.0
+            s["visual"]["_frames"] = motionclips.prerender(s["visual"], s["dur"], S, os.path.join(args.out, ".clips"))
     print(f"Duration {total:.1f}s  (TTS: {', '.join(engines)}, voice: {voice})")
     if total > 60:
         print("WARNING: over 60s - cut the script or YouTube may not treat it as a Short.")

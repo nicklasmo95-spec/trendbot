@@ -562,7 +562,19 @@ def draw_two_dot(d, layer, v, t, dur, S):
         label(d, v["label"], y + 200, S, 64, a)
 
 
-VISUALS = {"two_dot": draw_two_dot, "scene3d": draw_scene3d, "title": draw_title, "counter": draw_counter, "icon": draw_icon_scene, "bars": draw_bars,
+def draw_clip(d, layer, v, t, dur, S):
+    """Full-frame explainer clip from the huashu-art-motion engine (see motionclips.py)."""
+    import glob
+    folder = v.get("_frames")
+    if not folder:
+        return draw_title(d, layer, {"headline": " ".join(str(q.get("text", "")) for q in v.get("cues", [])[:1])}, t, dur, S)
+    files = v.setdefault("_files", sorted(glob.glob(os.path.join(folder, "[0-9]*.png"))))
+    if files:
+        fr = Image.open(files[min(max(int((t - v.get("_t0", 0)) * 30), 0), len(files) - 1)]).convert("RGBA")
+        layer.paste(fr, (0, 0))
+
+
+VISUALS = {"clip": draw_clip, "two_dot": draw_two_dot, "scene3d": draw_scene3d, "title": draw_title, "counter": draw_counter, "icon": draw_icon_scene, "bars": draw_bars,
            "list": draw_list, "stick": draw_stick, "map": draw_map, "xray": draw_xray}
 
 

@@ -49,3 +49,7 @@ Mac: `upload_youtube.py --queue shorts/output --publish-at 17:00 --batch 6` plan
 Visual-typen `scene3d` renderer en Three.js-scene (`scene3d/scenes.js`) frame for frame i headless Chromium og lægger den ind som et lag med en skarp 2D-overskrift ovenpå. Rammerne caches i `output/.scene3d/`. Eksempel: `scripts/tests/hiccups_3d_hook.json` (scene 1 i 3D, resten 2D).
 Kræver `pip install playwright` og `python -m playwright install chromium`. Hvis Playwright vil have en anden Chromium, så sæt `SCENE3D_CHROMIUM=/sti/til/chrome`.
 Tid: ca. 0,2-0,3 sek pr. frame, så en hook-scene på 3 sek tager ca. 20-30 sek.
+
+## Explainer-klip (huashu-art-motion)
+Visual-typen `clip` bruger klip-motoren fra [huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion) (MIT, kopieret til `clipengine/`, upstream-commit i `clipengine/UPSTREAM_COMMIT`). `motionclips.py` laver en 1080x1920-spec i kanalens farver, renderer den i headless Chromium og lægger rammerne ind som en fuldskærmsscene. Captions tegnes ovenpå. Tid: ca. 10-20 sek pr. klip.
+Kræver det samme som 3D-scenerne (`playwright` + Chromium; `SCENE3D_CHROMIUM` bruges også her).

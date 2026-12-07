@@ -1,0 +1,192 @@
+{
+  "title": "A man hiccuped for 68 years (motion test)",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "scenes": [
+    {
+      "text": "One man hiccuped nonstop for 68 years.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "hiccup",
+        "params": {
+          "every": 0.9
+        },
+        "headline": "68 years of hiccups"
+      },
+      "keywords": [
+        "hiccuped",
+        "nonstop"
+      ]
+    },
+    {
+      "text": "Charles Osborne started in 1922, while hoisting a 350-pound hog.",
+      "visual": {
+        "type": "clip",
+        "grammar": "y5_kinetic_type",
+        "cues": [
+          {
+            "at_frac": 0.05,
+            "kind": "point",
+            "text": "1922",
+            "sub": "a 350-pound hog",
+            "data": {
+              "label": "Charles Osborne",
+              "key": "hog"
+            }
+          },
+          {
+            "at_frac": 0.6,
+            "kind": "highlight",
+            "data": {
+              "word": "1922"
+            }
+          }
+        ]
+      },
+      "keywords": [
+        "osborne",
+        "hog"
+      ]
+    },
+    {
+      "text": "Every hiccup is your diaphragm suddenly cramping.",
+      "visual": {
+        "type": "xray",
+        "organ": "lungs",
+        "label": "Diaphragm cramp"
+      },
+      "keywords": [
+        "diaphragm",
+        "cramping"
+      ]
+    },
+    {
+      "text": "You gasp, and a flap in your throat slams shut. That snap is the hic.",
+      "visual": {
+        "type": "stick",
+        "pose": "scared",
+        "bubble": "HIC!",
+        "label": "The flap slams shut"
+      },
+      "keywords": [
+        "flap",
+        "snap",
+        "hic"
+      ]
+    },
+    {
+      "text": "At his worst: 40 hiccups a minute.",
+      "visual": {
+        "type": "clip",
+        "grammar": "t3_finance_chart",
+        "data": {
+          "title": "Hiccups per minute",
+          "unit": "at the worst point",
+          "source": "Source: Guinness World Records",
+          "chart": "bar",
+          "decimals": 0,
+          "series": [
+            {
+              "label": "Bad bout",
+              "value": 10
+            },
+            {
+              "label": "Osborne",
+              "value": 40
+            }
+          ],
+          "highlight": {
+            "index": 1,
+            "text": "4x",
+            "sub": "40 per minute"
+          }
+        },
+        "cues": [
+          {
+            "at_frac": 0.05,
+            "kind": "bar",
+            "data": {
+              "index": 0
+            }
+          },
+          {
+            "at_frac": 0.3,
+            "kind": "bar",
+            "data": {
+              "index": 1
+            }
+          },
+          {
+            "at_frac": 0.6,
+            "kind": "highlight"
+          }
+        ]
+      },
+      "keywords": [
+        "worst"
+      ]
+    },
+    {
+      "text": "His lifetime total? Roughly 430 million.",
+      "visual": {
+        "type": "clip",
+        "grammar": "y5_kinetic_type",
+        "cues": [
+          {
+            "at_frac": 0.35,
+            "kind": "number",
+            "text": "hiccups, total",
+            "data": {
+              "value": 430,
+              "suffix": " million"
+            }
+          }
+        ]
+      },
+      "keywords": [
+        "lifetime",
+        "total"
+      ]
+    },
+    {
+      "text": "My favourite theory: it's a leftover reflex from ancient ancestors that breathed with gills.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "Fish reflex?",
+        "label": "Leftover from gills?"
+      },
+      "keywords": [
+        "gills",
+        "reflex"
+      ]
+    },
+    {
+      "text": "In 1990 they suddenly stopped, and doctors still can't explain how",
+      "visual": {
+        "type": "icon",
+        "icon": "question",
+        "label": "Still unexplained"
+      },
+      "keywords": [
+        "stopped"
+      ]
+    }
+  ],
+  "youtube": {
+    "title": "This Man Hiccuped for 68 Years Straight #Shorts",
+    "description": "Charles Osborne hiccuped from 1922 to 1990. Here's what a hiccup actually is, and why scientists think we still have them.\n\nSources: Guinness World Records, longest attack of hiccups (Charles Osborne); Straus C. et al. (2003) BioEssays, 'A phylogenetic hypothesis for the origin of hiccough'. Guinness World Records: Osborne's hiccups began in 1922 while weighing a hog, at up to 40 per minute.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "hiccups",
+      "human body",
+      "diaphragm",
+      "weird records",
+      "science facts",
+      "biology"
+    ]
+  },
+  "slug": "hiccups-motion-test"
+}
