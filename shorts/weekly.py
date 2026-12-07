@@ -77,7 +77,7 @@ def cmd_plan(a):
         return
     lines = ["# Upload plan - YouTube Studio\n",
              "For each video: Studio → Create → Upload → drag the file → paste title + description → "
-             "Visibility: **Schedule** at the date below. Then run `python shorts/weekly.py uploaded <slug>`.\n"]
+             "Visibility: **Schedule** at the date below. When all are scheduled, tell Claude \"uploadet\" in the session - Claude registers them (no terminal needed).\n"]
     for i, (slug, m, r) in enumerate(approved):
         day = start + dt.timedelta(days=i)
         lines += [f"\n## {i + 1}. {day:%a %d %b} kl. {a.time} - `{slug}`\n",
