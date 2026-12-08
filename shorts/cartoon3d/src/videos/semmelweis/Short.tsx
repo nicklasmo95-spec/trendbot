@@ -45,7 +45,8 @@ const camAt = (s: number, t: number): Cam => {
   const lt = t - SH[s], k = (a: number, b: number) => ease((lt - a) / (b - a));
   const L = (a: THREE.Vector3, b: THREE.Vector3, u: number) => a.clone().lerp(b, u);
   switch (s) {
-    case 0: return { pos: L(V(1.6, 2.6, 0.6), V(1.3, 2.2, -1.2), k(0, 5.7)), look: V(-0.4, 0.2, -6.5), fov: 46, focus: V(BASIN[0], 1, BASIN[1]), sat: 0.45, dark: 0 };
+    case 0: if (lt < 2.61) return { pos: L(V(-0.5, 1.85, -2.3), V(-0.45, 1.8, -2.7), k(0, 2.61)), look: V(-0.15, 1.15, -6.5), fov: 40, focus: V(BASIN[0] - 0.6, 1.2, BASIN[1] + 0.3), sat: 0.45, dark: 0 };
+      return { pos: L(V(1.6, 2.6, 0.6), V(1.3, 2.2, -1.2), k(0, 5.7)), look: V(-0.4, 0.2, -6.5), fov: 46, focus: V(BASIN[0], 1, BASIN[1]), sat: 0.45, dark: 0 };
     case 1: return { pos: L(V(0.6, 2.5, -1.2), V(0.9, 2.4, -1.8), k(0, 1.8)), look: V(3.0, 0.7, -8.0), fov: 46, focus: V(2.9, 1, -6.3), sat: 0.45, dark: 0 };
     case 2: return { pos: L(V(-3.4, 4.1, 3.0), V(-3.4, 3.7, 2.2), k(0, 4.3)), look: V(-3.4, -0.8, -2.4), fov: 50, focus: V(-3.4, 0.6, -1.2), sat: 0.3, dark: 0.15 };
     case 3: return { pos: L(V(5.3, 3.8, 2.7), V(5.5, 3.5, 1.9), k(0, 4.6)), look: V(5.3, -0.7, -2.4), fov: 46, focus: V(5.2, 0.6, -1.0), sat: 0.5, dark: 0 };
@@ -233,7 +234,7 @@ const TAGS: { s: number; e: number; text: string; big?: boolean; col?: string }[
 const font = `@font-face{font-family:Pop;src:url(${staticFile("fonts/Poppins-Bold.ttf")})}`;
 const Overlay: React.FC = () => {
   const frame = useCurrentFrame(), { fps } = useVideoConfig(), t = frame / fps;
-  const g = groups.find((x, i) => t >= x.s && t < (groups[i + 1]?.s ?? x.e + 0.4));
+  const g = groups.find((x, i) => t >= (i === 0 ? 0 : x.s) && t < (groups[i + 1]?.s ?? x.e + 0.4));
   const stroke = (n: number) => `${n}px ${n}px 0 #111, -${n}px ${n}px 0 #111, ${n}px -${n}px 0 #111, -${n}px -${n}px 0 #111, 0 ${n + 4}px 0 #111`;
   return (
     <AbsoluteFill style={{ fontFamily: "Pop" }}>

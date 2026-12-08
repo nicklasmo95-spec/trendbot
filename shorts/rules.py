@@ -76,8 +76,8 @@ def vkey(v):
         return f"scene3d:{v.get('scene')}:{v.get('params', {}).get('action', '')}"
     if v.get("type") == "clip":
         return f"clip:{v.get('grammar')}"
-    if v.get("type") == "stickfig":  # stick-figure reels: every shot is its own drawing
-        return f"stickfig:{v.get('shot')}"
+    if v.get("type") in ("stickfig", "cartoon3d"):  # stick-figure reels: every shot is its own drawing
+        return f"{v.get('type')}:{v.get('shot')}"
     return v.get("type")
 
 
@@ -146,7 +146,7 @@ def check(spec):
     stock = [i for i in icons if i in STOCK_ICONS]
     if len(stock) > 2:
         warn.append(f"Rule 4: {len(stock)} stock icons ({', '.join(stock)}) - prefer counters, bars, maps, 3D")
-    if scenes[0].get("visual", {}).get("type") not in ("scene3d", "stickfig"):
+    if scenes[0].get("visual", {}).get("type") not in ("scene3d", "stickfig", "cartoon3d"):
         warn.append("3D hook: scene 1 should be a `scene3d` hook with the mascot (see scene3d/scenes.js)")
     # 5. keywords present
     kw = sum(1 for s in scenes for w in words(s["text"]) if is_keyword(w, scene_keywords(s)))
