@@ -70,6 +70,9 @@ def scene_keywords(scene):
     return {w for w in content(txt) if len(w) >= 4}
 
 
+STATIC_HOOKS = {"idea", "think", "point", "shrug", "sleep", "peek"}
+
+
 def vkey(v):
     """Visual identity for variety checks: 3D scenes differ by scene/action, clips by grammar."""
     if v.get("type") == "scene3d":
@@ -146,6 +149,12 @@ def check(spec):
         warn.append(f"Rule 4: {len(stock)} stock icons ({', '.join(stock)}) - prefer counters, bars, maps, 3D")
     if scenes[0].get("visual", {}).get("type") != "scene3d":
         warn.append("3D hook: scene 1 should be a `scene3d` hook with the mascot (see scene3d/scenes.js)")
+    # data (performance_log, Dec 2026): static "thinking" hooks lose the swipe - brain-20% `idea` hook kept 15%,
+    # physical body-in-trouble hooks (hold_breath, hiccup) kept ~50%. Frame 0 must show something happening TO the body.
+    a0 = scenes[0].get("visual", {}).get("params", {}).get("action", "")
+    if scenes[0].get("visual", {}).get("scene") == "figure" and a0 in STATIC_HOOKS:
+        err.append(f"Hook visual: '{a0}' is a static pose - scene 1 needs a physical action on the body "
+                   f"(e.g. hold_breath, sneeze, freeze, shiver, grow, shock, laugh)")
     # 5. keywords present
     kw = sum(1 for s in scenes for w in words(s["text"]) if is_keyword(w, scene_keywords(s)))
     if kw < 4:
