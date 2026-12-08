@@ -139,7 +139,7 @@
       ]
     },
     {
-      "text": "We can't train our way out of it either, because",
+      "text": "Now try it with your other hand, and",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -152,7 +152,8 @@
         "headline": "Nobody escapes it"
       },
       "keywords": [
-        "train"
+        "other",
+        "hand"
       ]
     }
   ]

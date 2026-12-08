@@ -32,7 +32,7 @@ import similarity as SIM
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LOG = os.path.join(HERE, "performance_log.csv")
-CTA = re.compile(r"\b(follow|subscribe|comment|part 2|like|save this|følg|abonnér|kommentér)\b", re.I)
+CTA = re.compile(r"\b(follow|subscribe|comment|part 2|like this|like and|hit like|save this|følg|abonnér|kommentér)\b", re.I)
 HOOK_TRIGGERS = re.compile(r"\?|\b\d|\byou\b|\byour\b|\bwhat if\b|\bnever\b|\bwhy\b|\bdu\b|\bdin\b|\bhvad\b", re.I)
 
 

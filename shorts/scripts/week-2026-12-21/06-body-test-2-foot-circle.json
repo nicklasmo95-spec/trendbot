@@ -73,7 +73,7 @@
       ]
     },
     {
-      "text": "Your foot just switched direction, and you couldn't stop it.",
+      "text": "Your foot probably just switched direction, and you couldn't stop it.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "text": "We all fail it the first time. Rest for a second, then",
+      "text": "Most of us fail it the first time. Rest for a second, then",
       "visual": {
         "type": "scene3d",
         "scene": "figure",

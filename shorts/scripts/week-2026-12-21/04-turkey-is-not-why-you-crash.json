@@ -7,7 +7,7 @@
   "slug": "turkey-is-not-why-you-crash",
   "youtube": {
     "title": "Turkey Isn't Why You Get Sleepy After Christmas Dinner #Shorts",
-    "description": "Turkey contains tryptophan, but no more than chicken, and less per gram than many cheeses or soybeans. The after-dinner crash comes mostly from the size of the meal, plus sugar, alcohol and a warm room.\n\nSources: USDA FoodData Central (tryptophan content: turkey, chicken, cheddar, soybeans); Fernstrom J.D. (2013) Amino Acids, effects of food on brain tryptophan; Harvard Health Publishing, 'Does eating turkey make you sleepy?'.\n\n#Shorts #science #humanbody #biology",
+    "description": "Turkey contains tryptophan, but no more than chicken, and roughly half as much per gram as soybeans. The after-dinner crash comes mostly from the size of the meal, plus sugar, alcohol and a warm room.\n\nSources: USDA FoodData Central (tryptophan content, roasted turkey and chicken, mature soybeans; approximate); Fernstrom J.D. (2013) Amino Acids, effects of food on brain tryptophan; University of Alabama at Birmingham, 'Holiday eating by the numbers' (~3,000 kcal holiday meal); Harvard Health Publishing, 'Does eating turkey make you sleepy?'.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "christmas dinner",
@@ -38,33 +38,33 @@
       ]
     },
     {
-      "text": "Turkey has about as much tryptophan as chicken, and some cheeses have more.",
+      "text": "Turkey has about as much tryptophan as chicken, and soybeans have nearly double.",
       "visual": {
         "type": "bars",
         "title": "Tryptophan per 100 g",
         "items": [
           {
             "label": "Turkey",
-            "value": 0.24,
-            "display": "0.24 g",
+            "value": 0.3,
+            "display": "~0.3 g",
             "highlight": true
           },
           {
             "label": "Chicken",
-            "value": 0.24,
-            "display": "0.24 g"
+            "value": 0.3,
+            "display": "~0.3 g"
           },
           {
-            "label": "Cheddar",
-            "value": 0.32,
-            "display": "0.32 g"
+            "label": "Soybeans",
+            "value": 0.6,
+            "display": "~0.6 g"
           }
         ]
       },
       "keywords": [
         "tryptophan",
         "chicken",
-        "cheeses"
+        "soybeans"
       ]
     },
     {
@@ -73,7 +73,7 @@
         "type": "scene3d",
         "scene": "figure",
         "params": {
-          "action": "shock",
+          "action": "shrug",
           "word": "MYTH",
           "cuts": true,
           "cut0": 2

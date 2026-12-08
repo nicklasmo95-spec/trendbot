@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "You spend about 10% of your waking day with your eyes shut.",
+      "text": "Up to 10% of your waking day, your eyes are shut.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -81,7 +81,7 @@
         "type": "scene3d",
         "scene": "figure",
         "params": {
-          "action": "point",
+          "action": "think",
           "word": "BLACK?",
           "cuts": true,
           "cut0": 3
@@ -105,12 +105,12 @@
       ]
     },
     {
-      "text": "Staring at a screen can cut your blink rate by more than half, which dries your eyes.",
+      "text": "Screens can cut your blink rate by more than half, which dries out your eyes.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
         "params": {
-          "action": "shock",
+          "action": "peek",
           "word": "SCREEN",
           "cuts": true,
           "cut0": 5
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "text": "And you've blinked about ten times watching this, so",
+      "text": "You never notice it, but",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -136,7 +136,7 @@
         "headline": "You just did it"
       },
       "keywords": [
-        "blinked"
+        "notice"
       ]
     }
   ]

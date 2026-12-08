@@ -6,8 +6,8 @@
   "rate": "+8%",
   "slug": "you-swallow-a-liter-of-snot",
   "youtube": {
-    "title": "You Swallow About a Liter of Snot Every Day #Shorts",
-    "description": "Your nose and sinuses produce mucus all day. Cilia sweep it back to your throat, you swallow it, and stomach acid deals with what it caught.\n\nSources: Bustamante-Marin X.M. & Ostrowski L.E. (2017) Cold Spring Harbor Perspectives in Biology, 'Cilia and mucociliary clearance'; Beule A.G. (2010) GMS Current Topics in Otorhinolaryngology, 'Physiology and pathophysiology of respiratory mucosa of the nose and the paranasal sinuses'.\n\n#Shorts #science #humanbody #biology",
+    "title": "You Swallow Up to a Liter of Snot Every Day #Shorts",
+    "description": "Your nose and sinuses produce mucus all day. Cilia sweep it back to your throat, you swallow it, and stomach acid deals with what it caught.\n\nSources: ICRP Publication 23 (1975), Report of the Task Group on Reference Man (nasal secretion ~500-1000 mL/day); Bustamante-Marin X.M. & Ostrowski L.E. (2017) Cold Spring Harbor Perspectives in Biology, 'Cilia and mucociliary clearance'; Beule A.G. (2010) GMS Current Topics in Otorhinolaryngology, 'Physiology and pathophysiology of respiratory mucosa of the nose and the paranasal sinuses'.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "mucus",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "You swallow about 1 liter of snot every single day.",
+      "text": "You swallow up to 1 liter of snot every single day.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -30,7 +30,7 @@
           "cuts": true,
           "cut0": 0
         },
-        "headline": "1 liter a day"
+        "headline": "Up to 1 liter a day"
       },
       "keywords": [
         "swallow",
@@ -90,11 +90,11 @@
       ]
     },
     {
-      "text": "Each one beats up to 20 times a second.",
+      "text": "Each one beats about 10 times a second.",
       "visual": {
         "type": "counter",
         "from": 0,
-        "to": 20,
+        "to": 10,
         "suffix": " / sec",
         "label": "Cilia beats"
       },

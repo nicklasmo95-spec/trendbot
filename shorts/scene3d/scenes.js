@@ -758,8 +758,8 @@ export const SCENES = {
       };
     } else if (action === "ring_finger") {
       // Body Test: hand flat on a table, middle finger folded under; other fingers lift, the ring finger only trembles
-      const table = inked(new THREE.BoxGeometry(5.0, 0.25, 2.6), 0x8a5a3c, 0.04); table.position.set(0, -0.35, 2.4); scene.add(table);
-      const hand = new THREE.Group(); hand.position.set(0.1, -0.05, 2.7); hand.scale.setScalar(1.55); scene.add(hand);
+      const table = inked(new THREE.BoxGeometry(5.0, 0.25, 3.4), 0x8a5a3c, 0.04); table.position.set(0, -0.35, 2.6); scene.add(table);
+      const hand = new THREE.Group(); hand.position.set(0.1, 0.0, 2.0); hand.scale.setScalar(1.5); scene.add(hand);
       const palm = inked(new THREE.SphereGeometry(0.62, 24, 16), P.skin, 0.04); palm.scale.set(1.25, 0.32, 0.95); hand.add(palm);
       const F = [];
       [[-0.62, 0.5], [-0.22, 0.62], [0.2, 0.58], [0.58, 0.45]].forEach(([x, len], i) => {
@@ -768,16 +768,18 @@ export const SCENES = {
         f.rotation.x = Math.PI / 2; f.position.z = -(len / 2 + 0.12); piv.add(f);
         F.push(piv);
       });
-      F[1].rotation.x = 1.25; // middle finger folded under
+      F[1].rotation.x = 1.6; F[1].visible = false; // middle finger folded under the palm (hidden)
+      F[2].children[0].userData.mat.color.setHex(0xff8a7a); // the ring finger is the one we watch
       const thumb = inked(new THREE.CapsuleGeometry(0.14, 0.4, 6, 12), P.skin, 0.025); thumb.position.set(-0.95, 0.02, 0.05); thumb.rotation.set(Math.PI / 2, 0, 0.9); hand.add(thumb);
+      const LIFT = params.lift_sign || 1;
       const strain = Array.from({ length: 3 }, () => { const m = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.05, 0.02), glow(0xff3355, 0.9)); hand.add(m); return m; });
       const skinMat = ch.skull.userData.mat, base = new THREE.Color(P.skin), red = new THREE.Color(0xff6b6b);
-      hand.rotation.set(0.75, -0.55, 0);
+      hand.rotation.set(0.32, Math.PI + 0.6, 0);
       update = (t) => {
         const k = (t % 2.4) / 2.4, effort = 0.5 + 0.5 * Math.sin(t * 3.2);
-        F[0].rotation.x = -0.9 * pulse(((k + 0.0) % 1) / 0.35);   // index lifts
-        F[3].rotation.x = -0.8 * pulse(((k + 0.55) % 1) / 0.35);  // pinky lifts
-        F[2].rotation.x = -0.05 - 0.04 * Math.abs(Math.sin(t * 40)) * effort; // ring finger: stuck, trembling
+        F[0].rotation.x = LIFT * 0.8 * pulse(((k + 0.0) % 1) / 0.35);   // index lifts
+        F[3].rotation.x = LIFT * 0.7 * pulse(((k + 0.55) % 1) / 0.35);  // pinky lifts
+        F[2].rotation.x = LIFT * (0.03 + 0.04 * Math.abs(Math.sin(t * 40)) * effort); // ring finger: stuck, trembling
         strain.forEach((m, i) => { m.position.set(0.2 + (i - 1) * 0.22, 0.45 + 0.05 * effort, -1.15 - 0.15 * Math.abs(i - 1)); m.rotation.z = (i - 1) * 0.6; m.material.opacity = 0.4 + 0.6 * effort; });
         skinMat.color.copy(base).lerp(red, 0.35 * effort);
         for (const e of ch.eyes) { e.scale.set(1.1, 0.55, 1); e.userData.brow.position.y = 0.4; e.children[1].position.set(0, -0.06, 0.13); }
@@ -836,8 +838,8 @@ export const SCENES = {
       };
       update = (t) => {
         const k = (t % 3.0) / 3.0, flip = k > 0.5 ? -1 : 1, a = t * 5 * flip;
-        hip.rotation.x = -0.75 + 0.22 * Math.sin(a); hip.rotation.z = 0.22 * Math.cos(a);
-        arrow.position.set(1.7, -0.75, 1.4); arrow.scale.setScalar(0.85); arrow.rotation.set(-0.3, 0, a * 0.4); arrow.scale.set(0.85 * flip, 0.85, 0.85);
+        hip.rotation.x = -0.55 + 0.25 * Math.sin(a); hip.rotation.z = 0.55 + 0.22 * Math.cos(a);
+        arrow.position.set(2.15, 0.45, 1.2); arrow.scale.setScalar(0.8); arrow.rotation.set(-0.3, 0, a * 0.4); arrow.scale.set(0.8 * flip, 0.8, 0.8);
         tip.rotation.z = 0;
         const draw = Math.min(1, ((k + 0.45) % 0.5) / 0.4); // frame 0 shows the finished 6
         trail.forEach((m, i) => { const u = i / (trail.length - 1); const [x, y] = six(u); m.position.set(-2.0 + 1.5 * x, 1.0 + 1.5 * y, 1.6); m.material.opacity = u <= draw ? 0.95 : 0; });
@@ -859,7 +861,7 @@ export const SCENES = {
         for (const e of ch.eyes) { e.scale.set(1.25, shut ? 0.06 : 1.25, 1); e.userData.brow.position.y = shut ? 0.38 : 0.55; }
         ch.mouth.scale.set(0.9, 0.35, 0.5);
         aim(ch.arms[0], -0.3, -1, 0.1); aim(ch.arms[1], 0.3, -1, 0.1);
-        lids.position.set(0, 1, 4); lids.material.opacity = shut ? 0.35 : 0;
+        lids.position.set(0, 1, 4); lids.material.opacity = shut ? 0.5 : 0;
         marks.forEach((m, i) => { const ang = (i / 6) * Math.PI - Math.PI / 2; const sx = i < 3 ? -1 : 1; m.position.set(sx * (1.35 + 0.15 * Math.cos(ang)), 2.1 + 0.3 * Math.sin(ang), 1.0); m.rotation.z = sx * ang; m.material.opacity = shut ? 1 : 0; });
         if (word) { word.position.set(1.95, 2.45, 0.6); word.material.opacity = shut ? 1 : 0.55; }
       };

@@ -6,8 +6,8 @@
   "rate": "+8%",
   "slug": "stomach-growl-means-cleaning",
   "youtube": {
-    "title": "Your Stomach Growls Because It's Cleaning, Not Starving #Shorts",
-    "description": "Between meals, the migrating motor complex sweeps the stomach and small intestine roughly every 90-120 minutes, clearing leftovers and bacteria. With little food to muffle it, gas and fluid make the growl. Eating interrupts the cycle.\n\nSources: Deloose E. et al. (2012) Nature Reviews Gastroenterology & Hepatology, 'The migrating motor complex: control mechanisms and its role in health and disease'; Takahashi T. (2013) J. Smooth Muscle Research, interdigestive migrating motor complex.\n\n#Shorts #science #humanbody #biology",
+    "title": "Your Stomach Growl Isn't Just Hunger. It's Cleaning #Shorts",
+    "description": "Between meals, the migrating motor complex sweeps the stomach and small intestine roughly every 90-120 minutes, clearing leftovers and bacteria. With little food to muffle it, gas and fluid make the growl. The same cleaning phase is linked to hunger signals (motilin), and eating interrupts the cycle.\n\nSources: Deloose E. et al. (2012) Nature Reviews Gastroenterology & Hepatology, 'The migrating motor complex: control mechanisms and its role in health and disease'; Takahashi T. (2013) J. Smooth Muscle Research, interdigestive migrating motor complex.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "stomach growl",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "That loud stomach growl means it's cleaning, not starving.",
+      "text": "That stomach growl isn't just hunger. It's your gut cleaning house.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -30,7 +30,7 @@
           "cuts": true,
           "cut0": 0
         },
-        "headline": "Not hunger"
+        "headline": "Not just hunger"
       },
       "keywords": [
         "growl",
@@ -56,7 +56,7 @@
       "visual": {
         "type": "xray",
         "organ": "stomach",
-        "label": "The gut's housekeeper"
+        "label": "Gut housekeeper"
       },
       "keywords": [
         "migrating",
@@ -84,12 +84,12 @@
       ]
     },
     {
-      "text": "We all assume it means hunger, but it's really doing chores.",
+      "text": "We all assume it's pure hunger, but it's also doing chores.",
       "visual": {
         "type": "stick",
         "pose": "think",
         "bubble": "GRRR",
-        "label": "Housekeeping, not hunger"
+        "label": "Housekeeping + hunger"
       },
       "keywords": [
         "hunger",
@@ -102,7 +102,7 @@
         "type": "scene3d",
         "scene": "figure",
         "params": {
-          "action": "shock",
+          "action": "gulp",
           "word": "SNACK",
           "cuts": true,
           "cut0": 5
@@ -115,7 +115,7 @@
       ]
     },
     {
-      "text": "Leave a few hours between meals so it can finish the job, and remember",
+      "text": "Space your meals out so it can finish, and remember",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -128,7 +128,7 @@
         "headline": "Let it finish"
       },
       "keywords": [
-        "hours",
+        "meals",
         "finish"
       ]
     }

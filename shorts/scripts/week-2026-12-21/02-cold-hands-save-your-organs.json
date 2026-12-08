@@ -6,8 +6,8 @@
   "rate": "+8%",
   "slug": "cold-hands-save-your-organs",
   "youtube": {
-    "title": "Why Your Hands Freeze First (Your Body Does It On Purpose) #Shorts",
-    "description": "In the cold, blood vessels in the skin of your hands constrict to keep warm blood around your core organs. Fingertips can cool far below core temperature, and every few minutes the vessels briefly reopen - the 'hunting reaction' (cold-induced vasodilation).\n\nSources: Lewis T. (1930) Heart, 'Observations upon the reactions of the vessels of the human skin to cold'; Daanen H.A.M. (2003) Eur. J. Applied Physiology, 'Finger cold-induced vasodilation: a review'; Castellani J.W. & Young A.J. (2016) Autonomic Neuroscience, human physiological responses to cold.\n\n#Shorts #science #humanbody #biology",
+    "title": "Why Your Hands Freeze First (On Purpose) #Shorts",
+    "description": "In the cold, blood vessels in the skin of your hands constrict to keep warm blood around your core organs. Fingertips can cool far below core temperature, and after 5-10 minutes the vessels briefly reopen - the 'hunting reaction' (cold-induced vasodilation).\n\nSources: Lewis T. (1930) Heart, 'Observations upon the reactions of the vessels of the human skin to cold'; Daanen H.A.M. (2003) Eur. J. Applied Physiology, 'Finger cold-induced vasodilation: a review'; Castellani J.W. & Young A.J. (2016) Autonomic Neuroscience, human physiological responses to cold.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "cold hands",
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "text": "Then, every 5 to 10 minutes, your body briefly reopens the vessels.",
+      "text": "Then, after 5 to 10 minutes, your body briefly reopens the vessels.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -113,7 +113,7 @@
         "type": "scene3d",
         "scene": "figure",
         "params": {
-          "action": "shock",
+          "action": "laugh",
           "word": "WARM!",
           "cuts": true,
           "cut0": 5
@@ -131,7 +131,7 @@
         "type": "scene3d",
         "scene": "figure",
         "params": {
-          "action": "point",
+          "action": "idea",
           "word": "SMART",
           "cuts": true,
           "cut0": 6
