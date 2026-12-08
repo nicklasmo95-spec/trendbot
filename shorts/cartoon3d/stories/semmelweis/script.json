@@ -1,0 +1,24 @@
+{
+  "title": "The Doctor Who Was Laughed At for Washing His Hands",
+  "slug": "semmelweis-1847",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+4%",
+  "lang": "en",
+  "style": "cartoon_diorama",
+  "youtube": {
+    "title": "The Doctor Who Got Fired for Washing His Hands (1847) #Shorts",
+    "description": "In 1847 Ignaz Semmelweis made the students and doctors of the First Obstetric Clinic at the Vienna General Hospital wash their hands in a chlorinated lime solution. Around 1 in 10 mothers there had been dying of childbed fever, against about 1 in 25 in the midwives' clinic next door, because the doctors came straight from autopsies. After the hand washing, deaths fell to about 1 in 100 (1.27% in 1848). His colleagues rejected the idea, he lost his post in Vienna in 1849, and he died in an asylum in 1865 of an infected wound.\n\nSources: Semmelweis I. (1861) Die Aetiologie, der Begriff und die Prophylaxis des Kindbettfiebers; Best M. & Neuhauser D. (2004) BMJ Quality & Safety 13(3):233-234, 'Ignaz Semmelweis and the birth of infection control'; Wikipedia, Ignaz Semmelweis.\n\n#Shorts #history #medicine #semmelweis #strangehistory",
+    "tags": ["Shorts", "Semmelweis", "history", "medicine", "hand washing", "Vienna", "strange history"]
+  },
+  "scenes": [
+    {"text": "In 1847, a Vienna doctor made students scrub their hands in chlorine."},
+    {"text": "The other doctors laughed at him."},
+    {"text": "But on his ward, about one in ten new mothers was dying of fever."},
+    {"text": "Next door, where midwives delivered the babies, it was about one in twenty-five."},
+    {"text": "His doctors came there straight from cutting open dead bodies."},
+    {"text": "With the chlorine, deaths dropped to about one in a hundred."},
+    {"text": "The hospital still pushed him out."},
+    {"text": "He died in an asylum, from an infected wound."},
+    {"text": "Today every doctor scrubs in, because"}
+  ]
+}
