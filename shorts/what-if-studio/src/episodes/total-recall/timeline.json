@@ -1,0 +1,286 @@
+{
+ "slug": "total-recall",
+ "title": "WHAT IF YOU NEVER FORGOT?",
+ "fps": 30,
+ "total": 664,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 38,
+   "t0": 0,
+   "t1": 38,
+   "line": "You read a book once."
+  },
+  {
+   "shot": "S2",
+   "a": 38,
+   "b": 63,
+   "t0": 0,
+   "t1": 25,
+   "line": "Remember."
+  },
+  {
+   "shot": "S3",
+   "a": 63,
+   "b": 95,
+   "t0": 0,
+   "t1": 32,
+   "line": "Every page."
+  },
+  {
+   "shot": "S4",
+   "a": 95,
+   "b": 119,
+   "t0": 0,
+   "t1": 24,
+   "line": "Test day?"
+  },
+  {
+   "shot": "S5",
+   "a": 119,
+   "b": 147,
+   "t0": 0,
+   "t1": 28,
+   "line": "Remember."
+  },
+  {
+   "shot": "S6",
+   "a": 147,
+   "b": 174,
+   "t0": 0,
+   "t1": 27,
+   "line": "Full marks."
+  },
+  {
+   "shot": "S7",
+   "a": 174,
+   "b": 240,
+   "t0": 0,
+   "t1": 66,
+   "line": "Every mean thing anyone ever said to you?"
+  },
+  {
+   "shot": "S8",
+   "a": 240,
+   "b": 266,
+   "t0": 0,
+   "t1": 26,
+   "line": "Remember."
+  },
+  {
+   "shot": "S9",
+   "a": 266,
+   "b": 320,
+   "t0": 0,
+   "t1": 54,
+   "line": "What if you could never forget anything?"
+  },
+  {
+   "shot": "S10",
+   "a": 320,
+   "b": 361,
+   "t0": 0,
+   "t1": 41,
+   "line": "Sounds like genius."
+  },
+  {
+   "shot": "S14",
+   "a": 361,
+   "b": 388,
+   "t0": 0,
+   "t1": 27,
+   "line": "That's real."
+  },
+  {
+   "shot": "S11",
+   "a": 388,
+   "b": 546,
+   "t0": 0,
+   "t1": 158,
+   "line": "A woman named Jill Price remembers almost every day of her life since age fourteen."
+  },
+  {
+   "shot": "S12",
+   "a": 546,
+   "b": 580,
+   "t0": 0,
+   "t1": 34,
+   "line": "She calls it a burden,"
+  },
+  {
+   "shot": "S13",
+   "a": 580,
+   "b": 664,
+   "t0": 0,
+   "t1": 84,
+   "line": "because she can't forget a single"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 20,
+   "len": 38,
+   "first": 0,
+   "line": "You read a book once.",
+   "note": "reads a book once"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 12,
+   "len": 25,
+   "first": 38,
+   "line": "Remember.",
+   "note": "remember: cyan eyes"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 15,
+   "len": 32,
+   "first": 63,
+   "line": "Every page.",
+   "note": "every page lights up"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "key": 12,
+   "len": 24,
+   "first": 95,
+   "line": "Test day?",
+   "note": "test day"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 14,
+   "len": 28,
+   "first": 119,
+   "line": "Remember.",
+   "note": "remember"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 27,
+   "first": 147,
+   "line": "Full marks.",
+   "note": "A+"
+  },
+  {
+   "id": "S7",
+   "size": "over the shoulder",
+   "key": 40,
+   "len": 66,
+   "first": 174,
+   "line": "Every mean thing anyone ever said to you?",
+   "note": "the class laughs at him"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 12,
+   "len": 26,
+   "first": 240,
+   "line": "Remember.",
+   "note": "remember, worried"
+  },
+  {
+   "id": "S9",
+   "size": "title, wide",
+   "key": 30,
+   "len": 54,
+   "first": 266,
+   "line": "What if you could never forget anything?",
+   "note": "title"
+  },
+  {
+   "id": "S10",
+   "size": "low angle",
+   "key": 15,
+   "len": 41,
+   "first": 320,
+   "line": "Sounds like genius.",
+   "note": "sounds like genius"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 14,
+   "len": 27,
+   "first": 361,
+   "line": "That's real.",
+   "note": "that's real: smile drops"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 120,
+   "len": 158,
+   "first": 388,
+   "line": "A woman named Jill Price remembers almost every day of her life since age fourteen.",
+   "note": "Jill Price: calendar fills"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 15,
+   "len": 34,
+   "first": 546,
+   "line": "She calls it a burden,",
+   "note": "I call it a burden"
+  },
+  {
+   "id": "S13",
+   "size": "low angle push in",
+   "key": 30,
+   "len": 84,
+   "first": 580,
+   "line": "because she can't forget a single",
+   "note": "can't forget"
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#BFFBFF",
+   "o": 0.35,
+   "f": 38
+  },
+  {
+   "kind": "flash",
+   "color": "#BFFBFF",
+   "o": 0.35,
+   "f": 119
+  },
+  {
+   "kind": "flash",
+   "color": "#BFFBFF",
+   "o": 0.35,
+   "f": 240
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "f": 266
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "f": 580
+  }
+ ],
+ "audio": {
+  "voice": "total-recall/voice.wav",
+  "sfx": "total-recall/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.5863,
+  "music": "total-recall/music.wav",
+  "musicVol": 0.1542
+ }
+}

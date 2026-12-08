@@ -179,3 +179,30 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# ---------------------------------------------------------------- What If format (Remotion, .claude/skills/what-if-animation)
+WI_MIN_WORDS, WI_MAX_WORDS = 45, 70
+
+
+def check_whatif(ep):
+    """Rules for a What If episode (episode.json): the genre's own shape, not the 3D format's 75-90 words.
+    Returns (errors, warnings, info)."""
+    err, warn = [], []
+    beats = ep.get("script", [])
+    if not beats:
+        return ["no script"], [], {}
+    full = " ".join(b["text"] for b in beats)
+    n = len(words(full))
+    if not WI_MIN_WORDS <= n <= WI_MAX_WORDS:
+        err.append(f"What If rule 1: {n} words - must be {WI_MIN_WORDS}-{WI_MAX_WORDS}")
+    hw = len(words(first_sentence(beats[0]["text"])))
+    if hw > HOOK_MAX_WORDS:
+        err.append(f"What If rule 2: hook is {hw} words - max {HOOK_MAX_WORDS}")
+    if not any(re.search(r"^what if you", b["text"].strip(), re.I) or re.search(r"\bwhat if you\b", b["text"], re.I) for b in beats):
+        err.append("What If rule 3: the premise line 'What if you ...?' is missing")
+    if re.search(r"[.!?]$", beats[-1]["text"].strip()):
+        err.append("What If rule 4: the last line must be a half sentence (loop ending)")
+    if not ep.get("science"):
+        err.append("What If rule 5: the turn's fact needs a 'science' entry with its source")
+    return err, warn, {"words": n, "hook_words": hw}

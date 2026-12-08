@@ -214,7 +214,8 @@ def review(meta_path):
     add("Pacing", "Seamless loop ending", 5 if loop_ok else 0, 5, f"last line: '{last[-60:]}' (half sentence, no CTA)")
     # fixed script rules (shorts/rules.py): any break is a hard fail
     if script:
-        r_err, r_warn, _ = R.check(script)
+        # a What If episode (episode.json) has its own rules; everything else uses the 3D format's
+        r_err, r_warn, _ = R.check_whatif(script) if meta.get("style") == "whatif_2d" else R.check(script)
         hard += r_err
 
     # ---------- technical (20) ----------

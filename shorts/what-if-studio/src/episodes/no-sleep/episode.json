@@ -1,0 +1,389 @@
+{
+ "id": "NoSleep",
+ "slug": "no-sleep",
+ "topic": "What if you never had to sleep?",
+ "title": [
+  "WHAT IF YOU",
+  "NEVER SLEPT?"
+ ],
+ "format": "vertical",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.7,
+  "question": 0.7
+ },
+ "script": [
+  {
+   "beat": "1 cold open: three demos, the power's word is 'Awake.'",
+   "text": "Midnight. Awake. You read every book you own. Three a.m. Awake. Homework done. Sunrise. Still not tired."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "What if you never had to sleep again?"
+  },
+  {
+   "beat": "3 the fun part",
+   "text": "Eight extra hours, every single day."
+  },
+  {
+   "beat": "4 the turn: one real fact with a number, loop ending",
+   "text": "That's real science, and it's bad news. In sleeping mice, the gaps in the brain widen by sixty percent to flush out waste. Skip sleep, and the junk just keeps"
+  }
+ ],
+ "science": [
+  {
+   "claim": "During sleep the brain's interstitial space widens by about 60% (in mice), speeding the clearance of waste such as beta-amyloid.",
+   "working": "Xie et al. measured the extracellular (interstitial) volume fraction in mice: it rose by about 60% during natural sleep and anaesthesia versus waking, and beta-amyloid was cleared twice as fast during sleep. The claim is stated for mice in the script.",
+   "source": "Xie L et al. (2013) Sleep drives metabolite clearance from the adult brain. Science 342(6156):373-377. doi:10.1126/science.1241224"
+  }
+ ],
+ "youtube": {
+  "title": "What If You Never Had to Sleep? #Shorts",
+  "description": "Eight extra hours a day sounds like a cheat code. But sleep is when your brain takes out the trash: in sleeping mice, the gaps between brain cells widen by about 60% to flush out waste. #whatif #sleep #brain #science #animation",
+  "tags": [
+   "Shorts",
+   "what if",
+   "sleep",
+   "brain",
+   "glymphatic system",
+   "science",
+   "animation"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "bedroom night",
+   "key": 12,
+   "note": "midnight, sits up wide awake"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 10,
+   "note": "awake: eyes lit"
+  },
+  {
+   "id": "S3",
+   "size": "medium wide",
+   "set": "study night",
+   "key": 40,
+   "note": "reads every book, shelves empty"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "bedroom soft",
+   "key": 8,
+   "note": "the clock: 03:00"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 10,
+   "note": "awake, cool"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "study night",
+   "key": 16,
+   "note": "homework done, stack"
+  },
+  {
+   "id": "S7",
+   "size": "wide",
+   "set": "rooftop sunrise",
+   "key": 30,
+   "note": "sunrise, arms up"
+  },
+  {
+   "id": "S8",
+   "size": "title, wide",
+   "set": "rooftop",
+   "key": 30,
+   "note": "title"
+  },
+  {
+   "id": "S9",
+   "size": "low angle",
+   "set": "rooftop",
+   "key": 30,
+   "note": "+8 hours, the sun-clock races"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "rooftop reddening",
+   "key": 40,
+   "note": "bad news"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 60,
+   "note": "cells shrink, gaps widen +60%"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 40,
+   "note": "waste flows out"
+  },
+  {
+   "id": "S13",
+   "size": "medium push in",
+   "set": "study night red",
+   "key": 40,
+   "note": "wrecked, junk piles round his head"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "Awake"
+  },
+  {
+   "shot": "S3",
+   "at": "You"
+  },
+  {
+   "shot": "S4",
+   "at": "Three"
+  },
+  {
+   "shot": "S5",
+   "at": "Awake"
+  },
+  {
+   "shot": "S6",
+   "at": "Homework"
+  },
+  {
+   "shot": "S7",
+   "at": "Sunrise"
+  },
+  {
+   "shot": "S8",
+   "at": "What"
+  },
+  {
+   "shot": "S9",
+   "at": "Eight"
+  },
+  {
+   "shot": "S10",
+   "at": "That's"
+  },
+  {
+   "shot": "S11",
+   "at": "In"
+  },
+  {
+   "shot": "S12",
+   "at": "to"
+  },
+  {
+   "shot": "S13",
+   "at": "Skip"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S4",
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.4
+  },
+  {
+   "at": "S8",
+   "kind": "flash",
+   "color": "#FFF3DC"
+  },
+  {
+   "at": "S13",
+   "kind": "flash",
+   "color": "#FF3344"
+  }
+ ],
+ "tail": 1.0,
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "clock_back": [
+    "a clock ticking very fast then spinning backwards, mechanical ratchet whirr",
+    1.6
+   ],
+   "power_down": [
+    "a whole city losing power, a deep electrical power-down whine dropping in pitch into silence",
+    2.5
+   ],
+   "switch_off": [
+    "a heavy electrical breaker switching off with a dull clunk",
+    0.5
+   ],
+   "dizzy": [
+    "cartoon dizzy birds tweeting in a circle after a bonk",
+    1.4
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.1,
+    "onset",
+    "S7"
+   ],
+   [
+    "S2+1",
+    "ding",
+    0.25
+   ],
+   [
+    "S4+1",
+    "ding",
+    0.3
+   ],
+   [
+    "S5+1",
+    "ding",
+    0.25
+   ],
+   [
+    "S6+6",
+    "paper_land",
+    0.45
+   ],
+   [
+    "S6+10",
+    "sparkle",
+    0.3
+   ],
+   [
+    "S8",
+    "title_boom",
+    0.6,
+    "peak"
+   ],
+   [
+    "S7",
+    "roof_wind",
+    0.12,
+    "onset",
+    "S10"
+   ],
+   [
+    "S9+2",
+    "clock_back",
+    0.25
+   ],
+   [
+    "S11+28",
+    "counter_tick",
+    0.25
+   ],
+   [
+    "S12",
+    "glitch",
+    0.08,
+    "onset",
+    "S13"
+   ],
+   [
+    "S13",
+    "drone_hit",
+    0.06
+   ],
+   [
+    "S13+10",
+    "power_down",
+    0.07
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S3+4",
+    "clip": "pop",
+    "n": 10,
+    "every": 5,
+    "gain": [
+     0.06,
+     0.12
+    ],
+    "pitch": [
+     0.9,
+     1.3
+    ]
+   }
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S10"
+  },
+  "levels": {
+   "sfx_lu": -2.5,
+   "music_lu": -10
+  }
+ }
+}

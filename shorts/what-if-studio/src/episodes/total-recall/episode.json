@@ -1,0 +1,437 @@
+{
+ "id": "TotalRecall",
+ "slug": "total-recall",
+ "topic": "What if you could never forget anything?",
+ "title": [
+  "WHAT IF YOU",
+  "NEVER FORGOT?"
+ ],
+ "format": "vertical",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.7,
+  "question": 0.7
+ },
+ "script": [
+  {
+   "beat": "1 cold open: three demos, the power's word is 'Remember.'",
+   "text": "You read a book once. Remember. Every page. Test day? Remember. Full marks. Every mean thing anyone ever said to you? Remember."
+  },
+  {
+   "beat": "2 the premise (title card)",
+   "text": "What if you could never forget anything?"
+  },
+  {
+   "beat": "3 the fun part",
+   "text": "Sounds like genius."
+  },
+  {
+   "beat": "4 the turn: one real fact, loop ending",
+   "text": "That's real. A woman named Jill Price remembers almost every day of her life since age fourteen. She calls it a burden, because she can't forget a single"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Jill Price (the case 'AJ') remembers nearly every day of her life since about age 14 and calls it a burden.",
+   "working": "Parker, Cahill and McGaugh described AJ, who recalls the date, day of the week and personal events of almost every day since 1980 (age 14). In her own words, quoted in the paper: 'Most have called it a gift but I call it a burden.' She later went public as Jill Price (The Woman Who Can't Forget, 2008). The condition was named highly superior autobiographical memory (HSAM).",
+   "source": "Parker ES, Cahill L, McGaugh JL (2006) A case of unusual autobiographical remembering. Neurocase 12(1):35-49. doi:10.1080/13554790500473680"
+  }
+ ],
+ "youtube": {
+  "title": "What If You Could Never Forget Anything? #Shorts",
+  "description": "Perfect memory sounds like a superpower. Jill Price really has it: she remembers almost every day of her life since age 14, and she calls it a burden. #whatif #memory #brain #science #animation",
+  "tags": [
+   "Shorts",
+   "what if",
+   "memory",
+   "HSAM",
+   "Jill Price",
+   "brain",
+   "science",
+   "animation"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "study",
+   "key": 20,
+   "note": "reads a book once"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 12,
+   "note": "remember: cyan eyes"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "study soft",
+   "key": 15,
+   "note": "every page lights up"
+  },
+  {
+   "id": "S4",
+   "size": "medium",
+   "set": "classroom",
+   "key": 12,
+   "note": "test day"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "classroom soft",
+   "key": 14,
+   "note": "remember"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "classroom soft",
+   "key": 14,
+   "note": "A+"
+  },
+  {
+   "id": "S7",
+   "size": "over the shoulder",
+   "set": "classroom",
+   "key": 40,
+   "note": "the class laughs at him"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "classroom soft",
+   "key": 12,
+   "note": "remember, worried"
+  },
+  {
+   "id": "S9",
+   "size": "title, wide",
+   "set": "rooftop",
+   "key": 30,
+   "note": "title"
+  },
+  {
+   "id": "S10",
+   "size": "low angle",
+   "set": "rooftop",
+   "key": 15,
+   "note": "sounds like genius"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 120,
+   "note": "Jill Price: calendar fills"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 15,
+   "note": "I call it a burden"
+  },
+  {
+   "id": "S13",
+   "size": "low angle push in",
+   "set": "rooftop red",
+   "key": 30,
+   "note": "can't forget"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "set": "rooftop soft",
+   "key": 14,
+   "note": "that's real: smile drops"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "Remember"
+  },
+  {
+   "shot": "S3",
+   "at": "Every"
+  },
+  {
+   "shot": "S4",
+   "at": "Test"
+  },
+  {
+   "shot": "S5",
+   "at": "Remember"
+  },
+  {
+   "shot": "S6",
+   "at": "Full"
+  },
+  {
+   "shot": "S7",
+   "at": "Every"
+  },
+  {
+   "shot": "S8",
+   "at": "Remember"
+  },
+  {
+   "shot": "S9",
+   "at": "What"
+  },
+  {
+   "shot": "S10",
+   "at": "Sounds"
+  },
+  {
+   "shot": "S14",
+   "at": "That's"
+  },
+  {
+   "shot": "S11",
+   "at": "A"
+  },
+  {
+   "shot": "S12",
+   "at": "She"
+  },
+  {
+   "shot": "S13",
+   "at": "because"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S2",
+   "kind": "flash",
+   "color": "#BFFBFF",
+   "o": 0.35
+  },
+  {
+   "at": "S5",
+   "kind": "flash",
+   "color": "#BFFBFF",
+   "o": 0.35
+  },
+  {
+   "at": "S8",
+   "kind": "flash",
+   "color": "#BFFBFF",
+   "o": 0.35
+  },
+  {
+   "at": "S9",
+   "kind": "flash",
+   "color": "#FFF3DC"
+  },
+  {
+   "at": "S13",
+   "kind": "flash",
+   "color": "#FF3344"
+  }
+ ],
+ "tail": 1.0,
+ "sound": {
+  "clips": {
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ],
+   "glitch": [
+    "a short digital glitch, an electric buzz and crackle flickering like an unstable hologram",
+    1.5
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "bulb_pop": [
+    "a small light bulb popping out, a tiny glass tink and fizz",
+    0.5
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "laugh": [
+    "a small classroom of kids bursting out laughing",
+    1.6
+   ],
+   "class_murmur": [
+    "a quiet classroom murmur, kids whispering, chairs shuffling",
+    2.0
+   ],
+   "shades": [
+    "cool sunglasses sliding on with a swoosh and a bright metallic glint",
+    0.9
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "paper_land": [
+    "a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle",
+    0.7
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "room_tone",
+    0.1,
+    "onset",
+    "S4"
+   ],
+   [
+    "S2+1",
+    "select_draw",
+    0.35
+   ],
+   [
+    "S5+1",
+    "select_draw",
+    0.35
+   ],
+   [
+    "S8+1",
+    "select_draw",
+    0.3
+   ],
+   [
+    "S4",
+    "class_murmur",
+    0.15,
+    "onset",
+    "S7"
+   ],
+   [
+    "S6+2",
+    "paper_land",
+    0.4
+   ],
+   [
+    "S6+6",
+    "ding",
+    0.35
+   ],
+   [
+    "S7+2",
+    "laugh",
+    0.45
+   ],
+   [
+    "S9",
+    "title_boom",
+    0.6,
+    "peak"
+   ],
+   [
+    "S9",
+    "roof_wind",
+    0.12,
+    "onset",
+    "S11"
+   ],
+   [
+    "S10+2",
+    "sparkle",
+    0.35
+   ],
+   [
+    "S11+14",
+    "counter_tick",
+    0.2
+   ],
+   [
+    "S12",
+    "drone_hit",
+    0.08
+   ],
+   [
+    "S13",
+    "drone_hit",
+    0.07
+   ],
+   [
+    "S13+4",
+    "glitch",
+    0.04
+   ]
+  ],
+  "repeats": [
+   {
+    "at": "S3+2",
+    "clip": "pop",
+    "n": 8,
+    "every": 4,
+    "gain": [
+     0.05,
+     0.1
+    ],
+    "pitch": [
+     1.0,
+     1.4
+    ]
+   },
+   {
+    "at": "S13+8",
+    "clip": "bulb_pop",
+    "n": 12,
+    "every": 2,
+    "gain": [
+     0.05,
+     0.1
+    ],
+    "pitch": [
+     0.85,
+     1.18
+    ]
+   }
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S11"
+  },
+  "levels": {
+   "sfx_lu": -2.5,
+   "music_lu": -10
+  }
+ }
+}
