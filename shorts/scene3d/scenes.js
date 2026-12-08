@@ -825,9 +825,11 @@ export const SCENES = {
       };
     } else if (action === "foot_circle") {
       // Body Test: right foot circles clockwise while the hand draws a 6; the foot flips direction (arrow flips)
-      const legs = ch.root.children.filter((o) => o !== ch.body && o.position.x > 0.2 && o.position.y < 0);
-      const hip = new THREE.Group(); hip.position.set(0.42, 0.15, 0); ch.root.add(hip);
-      legs.forEach((o) => { o.position.y -= 0.15; o.position.x -= 0.42; hip.add(o); });
+      // the figure faces us, so its RIGHT leg is on screen-left (x < 0), the same side as the hand drawing the 6
+      const legs = ch.root.children.filter((o) => o !== ch.body && o.position.x < -0.2 && o.position.y < 0);
+      const hip = new THREE.Group(); hip.position.set(-0.42, 0.15, 0); ch.root.add(hip);
+      legs.forEach((o) => { o.position.y -= 0.15; o.position.x += 0.42; hip.add(o);
+        o.traverse((m) => { if (m.material) { m.material = m.material.clone(); m.material.color = new THREE.Color(P.accent); } }); });
       const arc = new THREE.Mesh(new THREE.TorusGeometry(0.55, 0.06, 8, 40, Math.PI * 1.5), glow(P.accent, 0.95));
       const tip = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.32, 12), glow(P.accent, 0.95));
       const arrow = new THREE.Group(); arrow.add(arc, tip); tip.position.set(0.55, 0, 0); scene.add(arrow);
@@ -838,8 +840,8 @@ export const SCENES = {
       };
       update = (t) => {
         const k = (t % 3.0) / 3.0, flip = k > 0.5 ? -1 : 1, a = t * 5 * flip;
-        hip.rotation.x = -0.55 + 0.25 * Math.sin(a); hip.rotation.z = 0.55 + 0.22 * Math.cos(a);
-        arrow.position.set(2.15, 0.45, 1.2); arrow.scale.setScalar(0.8); arrow.rotation.set(-0.3, 0, a * 0.4); arrow.scale.set(0.8 * flip, 0.8, 0.8);
+        hip.rotation.x = -0.55 + 0.25 * Math.sin(a); hip.rotation.z = -0.55 - 0.22 * Math.cos(a);
+        arrow.position.set(-1.45, 0.05, 1.4); arrow.scale.setScalar(0.8); arrow.rotation.set(-0.3, 0, a * 0.4); arrow.scale.set(0.8 * flip, 0.8, 0.8);
         tip.rotation.z = 0;
         const draw = Math.min(1, ((k + 0.45) % 0.5) / 0.4); // frame 0 shows the finished 6
         trail.forEach((m, i) => { const u = i / (trail.length - 1); const [x, y] = six(u); m.position.set(-2.0 + 1.5 * x, 1.0 + 1.5 * y, 1.6); m.material.opacity = u <= draw ? 0.95 : 0; });
