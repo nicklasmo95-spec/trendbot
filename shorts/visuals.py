@@ -330,7 +330,7 @@ def draw_list(d, layer, v, t, dur, S):
     y0 = CY - (n - 1) * 85
     if v.get("title"):
         label(d, v["title"], y0 - 170, S, 64)
-    size = min([fit_text(it, 720, 1, 76, "bold")[1] for it in items] or [76])  # same size for every item
+    size = min([fit_text(it, 820, 1, 84, "bold")[1] for it in items] or [84])  # same size for every item
     for i, it in enumerate(items):
         k = ease_back((t - i * step) / 0.35)
         if k <= 0:

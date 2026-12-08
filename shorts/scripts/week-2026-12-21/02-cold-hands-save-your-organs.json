@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "In the cold, your body sacrifices your fingers to keep you alive.",
+      "text": "In the cold, your body sacrifices your fingers.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
