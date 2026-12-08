@@ -55,5 +55,11 @@ Stick-figure-uge 14.-20. dec 2026 (planlagt): Lake Nyos 1986, Boston-sirupfloden
 ## Næste batch: skift skabelon
 Reviewer-note 7. dec: 5 af 7 hooks starter med "In <årstal>," og alle slutter med fortælleren i hat. Det giver risiko for "inauthentic content". Brug mindst 3 nye formater i næste uge: myte mod kilde, top 3, to sager sammenlignet, eller "jeg tjekkede kilden". Højst 2 hooks må starte med et årstal.
 
+## Format 2: cartoon-3d-short (installeret 8. dec 2026)
+Skill: `.claude/skills/cartoon-3d-short` (fra fahniazz/claude-shorts-skills, MIT). Kanalen UntoldAnimation laver præcis vores niche med den: underlig historie fortalt som en kort tegnefilmshistorie, fx "The Plumber Who Held the Door for the Mona Lisa Thief" og "The Ships That Climbed a Hill".
+- Brug: 1 flagskibsvideo om ugen med Formula B ("et mærkeligt valg der viste sig rigtigt", 60-66 s) eller C ("how you invented X"). De 6 andre forbliver stick-figure.
+- Kræver et Remotion-projekt (three.js). Skillens `npm run director` og flere scripts ligger ikke i repoet, så første video bliver en opsætningsopgave.
+- Undertekster leveres som separat green screen-klip (skill `captions`), som man selv lægger på i CapCut eller After Effects.
+
 ## Branding
 Kanalen har allerede avatar og banner. Pipelinen lægger ikke vandmærke ind i videoerne; brug Studio → Tilpasning → Branding → Vandmærke, hvis du vil have ét.
