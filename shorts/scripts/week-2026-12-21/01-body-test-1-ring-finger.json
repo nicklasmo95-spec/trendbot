@@ -1,0 +1,159 @@
+{
+  "title": "Body Test 1: your ring finger gets stuck",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "body-test-1-ring-finger",
+  "youtube": {
+    "title": "Body Test #1: Your Ring Finger Can't Do This #Shorts",
+    "description": "Body Test #1. Hand flat, middle finger folded under: thumb, index and pinky lift, the ring finger doesn't. The middle and ring fingers are driven by the same forearm muscle, and their tendons are linked by small bands (juncturae tendinum). Index and pinky each have an extra extensor of their own.\n\nSources: Standring S. (ed.), Gray's Anatomy, 42nd ed. (extensor digitorum, extensor indicis, extensor digiti minimi, juncturae tendinum); von Schroeder H.P. & Botte M.J. (1993) J. Hand Surgery, anatomy of the juncturae tendinum.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "body test",
+      "ring finger",
+      "hand anatomy",
+      "tendons",
+      "try this",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Your ring finger is about to get stuck. You can't stop it.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "ring_finger",
+          "word": "STUCK",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Body Test #1"
+      },
+      "keywords": [
+        "ring",
+        "stuck"
+      ]
+    },
+    {
+      "text": "Put your hand flat on a table and fold your middle finger under.",
+      "visual": {
+        "type": "list",
+        "title": "Try it now",
+        "items": [
+          "Hand flat on a table",
+          "Fold your middle finger under",
+          "Lift each finger, one by one"
+        ]
+      },
+      "keywords": [
+        "flat",
+        "fold",
+        "middle"
+      ]
+    },
+    {
+      "text": "Thumb, index, pinky: all fine. But your ring finger won't budge.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "STUCK!",
+          "cuts": true,
+          "cut0": 2
+        },
+        "headline": "Ring finger: stuck"
+      },
+      "keywords": [
+        "ring",
+        "budge"
+      ]
+    },
+    {
+      "text": "Your middle and ring fingers are moved by the same muscle in your forearm.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "WHY?",
+        "label": "One shared muscle"
+      },
+      "keywords": [
+        "muscle",
+        "forearm"
+      ]
+    },
+    {
+      "text": "Small bands tie their tendons together, so the bent finger holds it down.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "TIED",
+          "cuts": true,
+          "cut0": 4
+        },
+        "headline": "Tendons tied together"
+      },
+      "keywords": [
+        "tendons",
+        "tied"
+      ]
+    },
+    {
+      "text": "Your index finger and pinky each get a bonus muscle of their own, so they escape.",
+      "visual": {
+        "type": "bars",
+        "title": "Muscles that lift each finger",
+        "items": [
+          {
+            "label": "Index",
+            "value": 2,
+            "display": "2"
+          },
+          {
+            "label": "Middle",
+            "value": 1,
+            "display": "1"
+          },
+          {
+            "label": "Ring",
+            "value": 1,
+            "display": "1",
+            "highlight": true
+          },
+          {
+            "label": "Pinky",
+            "value": 2,
+            "display": "2"
+          }
+        ]
+      },
+      "keywords": [
+        "index",
+        "pinky",
+        "bonus"
+      ]
+    },
+    {
+      "text": "We can't train our way out of it either, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "TRY IT",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Nobody escapes it"
+      },
+      "keywords": [
+        "train"
+      ]
+    }
+  ]
+}

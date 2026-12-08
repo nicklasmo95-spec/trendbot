@@ -1,0 +1,136 @@
+{
+  "title": "Your stomach growl means it's cleaning",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "stomach-growl-means-cleaning",
+  "youtube": {
+    "title": "Your Stomach Growls Because It's Cleaning, Not Starving #Shorts",
+    "description": "Between meals, the migrating motor complex sweeps the stomach and small intestine roughly every 90-120 minutes, clearing leftovers and bacteria. With little food to muffle it, gas and fluid make the growl. Eating interrupts the cycle.\n\nSources: Deloose E. et al. (2012) Nature Reviews Gastroenterology & Hepatology, 'The migrating motor complex: control mechanisms and its role in health and disease'; Takahashi T. (2013) J. Smooth Muscle Research, interdigestive migrating motor complex.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "stomach growl",
+      "digestion",
+      "gut",
+      "migrating motor complex",
+      "human body",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "That loud stomach growl means it's cleaning, not starving.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "stomach",
+          "word": "GRRR",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Not hunger"
+      },
+      "keywords": [
+        "growl",
+        "cleaning"
+      ]
+    },
+    {
+      "text": "When your gut is empty, a cleaning wave sweeps through about every 90 minutes.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 90,
+        "suffix": " min",
+        "label": "One cleaning wave"
+      },
+      "keywords": [
+        "empty",
+        "wave"
+      ]
+    },
+    {
+      "text": "Doctors call it the migrating motor complex, and it pushes out leftover food and bacteria.",
+      "visual": {
+        "type": "xray",
+        "organ": "stomach",
+        "label": "The gut's housekeeper"
+      },
+      "keywords": [
+        "migrating",
+        "leftover",
+        "bacteria"
+      ]
+    },
+    {
+      "text": "With no food to muffle it, the gas and fluid echo like a drum.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "ECHO",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "Gas + fluid = drum"
+      },
+      "keywords": [
+        "muffle",
+        "gas",
+        "drum"
+      ]
+    },
+    {
+      "text": "We all assume it means hunger, but it's really doing chores.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "GRRR",
+        "label": "Housekeeping, not hunger"
+      },
+      "keywords": [
+        "hunger",
+        "chores"
+      ]
+    },
+    {
+      "text": "Eating interrupts the wave, which is why a snack can shut it up.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "SNACK",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Food stops the wave"
+      },
+      "keywords": [
+        "eating",
+        "snack"
+      ]
+    },
+    {
+      "text": "Leave a few hours between meals so it can finish the job, and remember",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "CLEAN",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Let it finish"
+      },
+      "keywords": [
+        "hours",
+        "finish"
+      ]
+    }
+  ]
+}

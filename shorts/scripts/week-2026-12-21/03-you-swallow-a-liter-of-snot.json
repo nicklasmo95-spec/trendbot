@@ -1,0 +1,136 @@
+{
+  "title": "You swallow a liter of snot a day",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "you-swallow-a-liter-of-snot",
+  "youtube": {
+    "title": "You Swallow About a Liter of Snot Every Day #Shorts",
+    "description": "Your nose and sinuses produce mucus all day. Cilia sweep it back to your throat, you swallow it, and stomach acid deals with what it caught.\n\nSources: Bustamante-Marin X.M. & Ostrowski L.E. (2017) Cold Spring Harbor Perspectives in Biology, 'Cilia and mucociliary clearance'; Beule A.G. (2010) GMS Current Topics in Otorhinolaryngology, 'Physiology and pathophysiology of respiratory mucosa of the nose and the paranasal sinuses'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "mucus",
+      "snot",
+      "immune system",
+      "nose",
+      "cilia",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "You swallow about 1 liter of snot every single day.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "gulp",
+          "word": "GULP",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "1 liter a day"
+      },
+      "keywords": [
+        "swallow",
+        "snot"
+      ]
+    },
+    {
+      "text": "Your nose and sinuses make it nonstop, mostly without you noticing.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 1,
+        "suffix": " liter",
+        "label": "Mucus, every day"
+      },
+      "keywords": [
+        "nose",
+        "sinuses",
+        "nonstop"
+      ]
+    },
+    {
+      "text": "It's a sticky trap for the dust, pollen, bacteria, and viruses in every breath.",
+      "visual": {
+        "type": "list",
+        "title": "What it traps",
+        "items": [
+          "Dust",
+          "Pollen",
+          "Bacteria",
+          "Viruses"
+        ]
+      },
+      "keywords": [
+        "trap",
+        "bacteria",
+        "viruses"
+      ]
+    },
+    {
+      "text": "Millions of tiny hairs called cilia sweep it backward, toward your throat.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "SWEEP",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "Tiny hairs sweep it"
+      },
+      "keywords": [
+        "cilia",
+        "sweep",
+        "throat"
+      ]
+    },
+    {
+      "text": "Each one beats up to 20 times a second.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 20,
+        "suffix": " / sec",
+        "label": "Cilia beats"
+      },
+      "keywords": [
+        "beats"
+      ]
+    },
+    {
+      "text": "You swallow it, and your stomach acid destroys most of what got caught.",
+      "visual": {
+        "type": "xray",
+        "organ": "stomach",
+        "label": "Acid finishes the job"
+      },
+      "keywords": [
+        "acid",
+        "destroys"
+      ]
+    },
+    {
+      "text": "Gross, sure, but it's how we stay healthy, and it means",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug",
+          "word": "EW",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Gross but genius"
+      },
+      "keywords": [
+        "gross",
+        "healthy"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "title": "The turkey isn't why you crash",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "turkey-is-not-why-you-crash",
+  "youtube": {
+    "title": "Turkey Isn't Why You Get Sleepy After Christmas Dinner #Shorts",
+    "description": "Turkey contains tryptophan, but no more than chicken, and less per gram than many cheeses or soybeans. The after-dinner crash comes mostly from the size of the meal, plus sugar, alcohol and a warm room.\n\nSources: USDA FoodData Central (tryptophan content: turkey, chicken, cheddar, soybeans); Fernstrom J.D. (2013) Amino Acids, effects of food on brain tryptophan; Harvard Health Publishing, 'Does eating turkey make you sleepy?'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "christmas dinner",
+      "turkey",
+      "tryptophan",
+      "food coma",
+      "myth",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The turkey isn't why you crash after Christmas dinner.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "food_coma",
+          "word": "ZONK",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "The Christmas crash"
+      },
+      "keywords": [
+        "turkey",
+        "crash"
+      ]
+    },
+    {
+      "text": "Turkey has about as much tryptophan as chicken, and some cheeses have more.",
+      "visual": {
+        "type": "bars",
+        "title": "Tryptophan per 100 g",
+        "items": [
+          {
+            "label": "Turkey",
+            "value": 0.24,
+            "display": "0.24 g",
+            "highlight": true
+          },
+          {
+            "label": "Chicken",
+            "value": 0.24,
+            "display": "0.24 g"
+          },
+          {
+            "label": "Cheddar",
+            "value": 0.32,
+            "display": "0.32 g"
+          }
+        ]
+      },
+      "keywords": [
+        "tryptophan",
+        "chicken",
+        "cheeses"
+      ]
+    },
+    {
+      "text": "So if turkey made you sleepy, every chicken sandwich would knock you out.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "MYTH",
+          "cuts": true,
+          "cut0": 2
+        },
+        "headline": "The turkey myth"
+      },
+      "keywords": [
+        "sandwich",
+        "myth"
+      ]
+    },
+    {
+      "text": "The real cause is the size: a holiday meal can pass 3,000 calories.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 3000,
+        "suffix": " kcal",
+        "label": "One holiday dinner"
+      },
+      "keywords": [
+        "size",
+        "calories"
+      ]
+    },
+    {
+      "text": "Big meals, plus sugar and alcohol, push your body into rest and digest mode.",
+      "visual": {
+        "type": "xray",
+        "organ": "stomach",
+        "label": "Rest and digest"
+      },
+      "keywords": [
+        "sugar",
+        "alcohol",
+        "digest"
+      ]
+    },
+    {
+      "text": "Add a warm room and a long day, and your eyelids give up.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sleep",
+          "word": "ZZZ",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Eyelids give up"
+      },
+      "keywords": [
+        "warm",
+        "eyelids"
+      ]
+    },
+    {
+      "text": "We'll all still blame the turkey this year, but now you know",
+      "visual": {
+        "type": "stick",
+        "pose": "fall",
+        "bubble": "ZZZ",
+        "label": "Blame the plate size"
+      },
+      "keywords": [
+        "blame"
+      ]
+    }
+  ]
+}

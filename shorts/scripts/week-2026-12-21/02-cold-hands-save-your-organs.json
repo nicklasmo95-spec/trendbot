@@ -1,0 +1,146 @@
+{
+  "title": "Your body sacrifices your fingers in the cold",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "cold-hands-save-your-organs",
+  "youtube": {
+    "title": "Why Your Hands Freeze First (Your Body Does It On Purpose) #Shorts",
+    "description": "In the cold, blood vessels in the skin of your hands constrict to keep warm blood around your core organs. Fingertips can cool far below core temperature, and every few minutes the vessels briefly reopen - the 'hunting reaction' (cold-induced vasodilation).\n\nSources: Lewis T. (1930) Heart, 'Observations upon the reactions of the vessels of the human skin to cold'; Daanen H.A.M. (2003) Eur. J. Applied Physiology, 'Finger cold-induced vasodilation: a review'; Castellani J.W. & Young A.J. (2016) Autonomic Neuroscience, human physiological responses to cold.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "cold hands",
+      "winter",
+      "circulation",
+      "human body",
+      "hunting reaction",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In the cold, your body sacrifices your fingers to keep you alive.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shiver",
+          "word": "BRRR",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Fingers come last"
+      },
+      "keywords": [
+        "cold",
+        "sacrifices",
+        "fingers"
+      ]
+    },
+    {
+      "text": "Your core stays near 37 degrees, while your fingertips can drop below 15.",
+      "visual": {
+        "type": "bars",
+        "title": "Temperature in the cold",
+        "items": [
+          {
+            "label": "Core",
+            "value": 37,
+            "display": "37°C"
+          },
+          {
+            "label": "Fingertips",
+            "value": 15,
+            "display": "<15°C",
+            "highlight": true
+          }
+        ]
+      },
+      "keywords": [
+        "core",
+        "fingertips"
+      ]
+    },
+    {
+      "text": "Blood vessels in your skin clamp down and keep warm blood around your organs.",
+      "visual": {
+        "type": "xray",
+        "organ": "heart",
+        "label": "Warm blood stays inside"
+      },
+      "keywords": [
+        "vessels",
+        "clamp",
+        "organs"
+      ]
+    },
+    {
+      "text": "Your fingers go pale, numb, and clumsy, but your heart and brain stay warm.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "hands",
+          "word": "NUMB",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "Pale, numb, clumsy"
+      },
+      "keywords": [
+        "pale",
+        "numb",
+        "clumsy"
+      ]
+    },
+    {
+      "text": "Then, every 5 to 10 minutes, your body briefly reopens the vessels.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 10,
+        "suffix": " min",
+        "label": "Then a warm flush"
+      },
+      "keywords": [
+        "reopens"
+      ]
+    },
+    {
+      "text": "Scientists call it the hunting reaction: a quick warm flush so your fingers don't freeze.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "WARM!",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "The hunting reaction"
+      },
+      "keywords": [
+        "hunting",
+        "flush"
+      ]
+    },
+    {
+      "text": "So when our hands feel like ice, it's because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "SMART",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Built to survive"
+      },
+      "keywords": [
+        "ice"
+      ]
+    }
+  ]
+}

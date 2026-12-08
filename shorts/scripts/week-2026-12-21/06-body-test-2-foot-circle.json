@@ -1,0 +1,139 @@
+{
+  "title": "Body Test 2: your foot flips",
+  "style": "deep_dive",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "body-test-2-foot-circle",
+  "youtube": {
+    "title": "Body Test #2: Your Foot Can't Do This #Shorts",
+    "description": "Body Test #2. Circle your right foot clockwise, then draw a 6 in the air with your right hand: for most people the foot switches direction. Movements of limbs on the same side of the body tend to couple, and a 6 is usually drawn counterclockwise.\n\nSources: Baldissera F. et al. (1982) Experimental Brain Research, 'Kinematic coupling of hand and foot movements' (ipsilateral hand-foot coupling); Swinnen S.P. (2002) Nature Reviews Neuroscience, 'Intermanual coordination: from behavioural principles to neural-network interactions'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "body test",
+      "foot test",
+      "brain",
+      "coordination",
+      "try this",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Circle your right foot, then draw a 6. Your foot flips.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "foot_circle",
+          "word": "FLIP!",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Body Test #2"
+      },
+      "keywords": [
+        "circle",
+        "foot",
+        "flips"
+      ]
+    },
+    {
+      "text": "Sit down and make clockwise circles with your right foot.",
+      "visual": {
+        "type": "list",
+        "title": "Try it now",
+        "items": [
+          "Sit down",
+          "Circle right foot clockwise",
+          "Draw a 6 with your right hand"
+        ]
+      },
+      "keywords": [
+        "clockwise",
+        "circles"
+      ]
+    },
+    {
+      "text": "Keep going, and with your right hand, draw the number 6 in the air.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "NOW",
+          "cuts": true,
+          "cut0": 2
+        },
+        "headline": "Draw a 6"
+      },
+      "keywords": [
+        "hand",
+        "draw"
+      ]
+    },
+    {
+      "text": "Your foot just switched direction, and you couldn't stop it.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "WHAT?!",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "It flipped"
+      },
+      "keywords": [
+        "switched",
+        "direction"
+      ]
+    },
+    {
+      "text": "Your brain likes limbs on the same side to move in the same direction.",
+      "visual": {
+        "type": "stick",
+        "pose": "think",
+        "bubble": "SAME SIDE",
+        "label": "Same side, same direction"
+      },
+      "keywords": [
+        "brain",
+        "limbs",
+        "same"
+      ]
+    },
+    {
+      "text": "A 6 is drawn counterclockwise, so the two motions fight, and your hand wins.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 6,
+        "label": "Drawn counterclockwise"
+      },
+      "keywords": [
+        "counterclockwise",
+        "fight",
+        "wins"
+      ]
+    },
+    {
+      "text": "We all fail it the first time. Rest for a second, then",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "AGAIN",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Try again"
+      },
+      "keywords": [
+        "fail"
+      ]
+    }
+  ]
+}

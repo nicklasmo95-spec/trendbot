@@ -1,0 +1,143 @@
+{
+  "title": "10% of your day with your eyes shut",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "you-spend-10-percent-with-eyes-shut",
+  "youtube": {
+    "title": "You Spend 10% of Your Day With Your Eyes Closed #Shorts",
+    "description": "You blink around 15-20 times a minute and each blink lasts a fraction of a second - together roughly 10% of your waking time. Your brain suppresses vision during blinks so the world doesn't go dark. Screens can cut blink rate sharply.\n\nSources: Volkmann F.C. et al. (1980) Science, 'Eye blinks and visual suppression'; Nakano T. et al. (2013) PNAS, blinks and attention; Patel S. et al. (1991) Optometry & Vision Science, reduced blink rate during VDU work.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "blinking",
+      "eyes",
+      "brain",
+      "screen time",
+      "human body",
+      "science facts"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "You spend about 10% of your waking day with your eyes shut.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "blink",
+          "word": "10%",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Eyes shut, 10% of the day"
+      },
+      "keywords": [
+        "eyes",
+        "shut"
+      ]
+    },
+    {
+      "text": "You blink around 15 to 20 times every minute.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 20,
+        "suffix": " / min",
+        "label": "Blinks"
+      },
+      "keywords": [
+        "blink",
+        "minute"
+      ]
+    },
+    {
+      "text": "Over a day, that adds up to more than an hour of darkness.",
+      "visual": {
+        "type": "bars",
+        "title": "A 16-hour day",
+        "items": [
+          {
+            "label": "Eyes open",
+            "value": 14.4,
+            "display": "~14.5 h"
+          },
+          {
+            "label": "Eyes shut",
+            "value": 1.6,
+            "display": "~1.5 h",
+            "highlight": true
+          }
+        ]
+      },
+      "keywords": [
+        "hour",
+        "darkness"
+      ]
+    },
+    {
+      "text": "So why don't we ever see the world go black?",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "point",
+          "word": "BLACK?",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "Why no blackout?"
+      },
+      "keywords": [
+        "black"
+      ]
+    },
+    {
+      "text": "Your brain turns vision down during each blink and quietly fills the gap.",
+      "visual": {
+        "type": "xray",
+        "organ": "brain",
+        "label": "Your brain edits it out"
+      },
+      "keywords": [
+        "brain",
+        "fills"
+      ]
+    },
+    {
+      "text": "Staring at a screen can cut your blink rate by more than half, which dries your eyes.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "SCREEN",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Screens stop blinking"
+      },
+      "keywords": [
+        "screen",
+        "dries"
+      ]
+    },
+    {
+      "text": "And you've blinked about ten times watching this, so",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "laugh",
+          "word": "BLINK",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "You just did it"
+      },
+      "keywords": [
+        "blinked"
+      ]
+    }
+  ]
+}
