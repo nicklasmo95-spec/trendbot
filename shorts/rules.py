@@ -166,7 +166,7 @@ def main():
     bad = 0
     for p in sys.argv[1:]:
         spec = json.load(open(p, encoding="utf-8"))
-        e, w, info = check(spec)
+        e, w, info = check_whatif(spec) if "science" in spec and "beat" in (spec.get("script") or [{}])[0] else check(spec)
         print(f"{'FAIL' if e else 'OK  '} {p}  ({info.get('words')} words, hook {info.get('hook_words')}, "
               f"{info.get('highlighted')} highlights)\n     loop: {info.get('loop')}")
         for x in e:
@@ -175,10 +175,6 @@ def main():
             print("  warn ", x)
         bad += bool(e)
     sys.exit(1 if bad else 0)
-
-
-if __name__ == "__main__":
-    main()
 
 
 # ---------------------------------------------------------------- What If format (Remotion, .claude/skills/what-if-animation)
@@ -206,3 +202,7 @@ def check_whatif(ep):
     if not ep.get("science"):
         err.append("What If rule 5: the turn's fact needs a 'science' entry with its source")
     return err, warn, {"words": n, "hook_words": hw}
+
+
+if __name__ == "__main__":
+    main()

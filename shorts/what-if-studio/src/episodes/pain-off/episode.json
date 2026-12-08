@@ -25,12 +25,12 @@
   },
   {
    "beat": "4 the turn: one real fact with a number, loop ending",
-   "text": "That's real. One broken gene. In one study, all six kids who had it had bitten their own tongues and lips, and never felt"
+   "text": "That's real. One broken gene. In one study, all six kids who had it had bitten their own tongues or lips. Not one of them noticed. Not even when"
   }
  ],
  "science": [
   {
-   "claim": "A broken gene can switch off pain completely; in one study all six affected children had bitten their own lips and/or tongue.",
+   "claim": "A broken gene can switch off pain completely; in the first study all six affected children had injured their own lips and/or tongue by biting, without feeling it.",
    "working": "Cox et al. mapped congenital inability to experience pain in three consanguineous families from northern Pakistan to loss-of-function mutations in SCN9A (the Nav1.7 sodium channel). All six affected individuals had never felt pain; all had injuries to their lips and/or tongue from biting themselves in the first four years of life (loss of the distal third of the tongue in two cases).",
    "source": "Cox JJ et al. (2006) An SCN9A channelopathy causes congenital inability to experience pain. Nature 444:894-898. doi:10.1038/nature05413"
   }
@@ -174,7 +174,7 @@
   },
   {
    "shot": "S12",
-   "at": "never"
+   "at": "Not"
   }
  ],
  "fx": [

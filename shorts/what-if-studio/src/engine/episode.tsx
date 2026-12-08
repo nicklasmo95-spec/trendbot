@@ -123,7 +123,8 @@ export type EpisodeProps = {
 /** WhatIfWire: big word-synced captions in the lower third, three words at a time, the spoken word pops. */
 export const Captions: React.FC<{ f: number; fps: number; words: Word[]; keys?: string[]; y?: number }> = ({ f, fps, words, keys = [], y = 1450 }) => {
   const t = f / fps;
-  let i = words.findIndex((w, k) => t >= w.s - 0.05 && t < (words[k + 1]?.s ?? w.e + 0.6) - 0.05);
+  // the first phrase is up from frame 0 (the hook must read before the voice starts)
+  let i = t < (words[0]?.s ?? 0) ? 0 : words.findIndex((w, k) => t >= w.s - 0.05 && t < (words[k + 1]?.s ?? w.e + 0.6) - 0.05);
   if (i < 0) return null;
   // phrases: up to 3 words, and a new phrase after any punctuation, so a caption never straddles two sentences
   let g0 = 0;
@@ -135,15 +136,18 @@ export const Captions: React.FC<{ f: number; fps: number; words: Word[]; keys?: 
   while (g1 < words.length && g1 - g0 < 3 && (g1 === g0 || !/[.,!?;:]/.test(words[g1 - 1].p ?? ''))) g1++;
   const group = words.slice(g0, g1);
   const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+  // shrink a long phrase to fit 980 px (about 0.66 em per capital in this face at weight 800)
+  const est = group.reduce((n, w) => n + w.w.length + 1, -1) * 0.66 * 100;
+  const k = Math.min(1, 980 / est);
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
       <text x={540} y={y} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={88} stroke="#120C1E" strokeWidth={16} paintOrder="stroke" strokeLinejoin="round">
-        {group.map((w, k) => {
-          const on = g0 + k === i;
+        {group.map((w, j) => {
+          const on = g0 + j === i;
           const key = keys.includes(norm(w.w));
           return (
-            <tspan key={k} fill={key ? '#FF8A3D' : on ? '#FFFFFF' : '#F6EFE3'} fontSize={on ? 100 : 84} opacity={g0 + k <= i ? 1 : 0.45}>
-              {(k ? ' ' : '') + w.w.toUpperCase()}
+            <tspan key={j} fill={key ? '#FF8A3D' : on ? '#FFFFFF' : '#F6EFE3'} fontSize={(on ? 100 : 84) * k} opacity={g0 + j <= i ? 1 : 0.45}>
+              {(j ? ' ' : '') + w.w.toUpperCase()}
             </tspan>
           );
         })}

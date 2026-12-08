@@ -2,103 +2,103 @@
  "slug": "pain-off",
  "title": "WHAT IF YOU COULD SWITCH OFF PAIN?",
  "fps": 30,
- "total": 564,
+ "total": 606,
  "segments": [
   {
    "shot": "S1",
    "a": 0,
-   "b": 30,
+   "b": 31,
    "t0": 0,
-   "t1": 30,
+   "t1": 31,
    "line": "You stub your toe."
   },
   {
    "shot": "S2",
-   "a": 30,
-   "b": 50,
+   "a": 31,
+   "b": 53,
    "t0": 0,
-   "t1": 20,
+   "t1": 22,
    "line": "Nothing."
   },
   {
    "shot": "S3",
-   "a": 50,
-   "b": 106,
+   "a": 53,
+   "b": 109,
    "t0": 0,
    "t1": 56,
    "line": "You grab a burning hot pan."
   },
   {
    "shot": "S4",
-   "a": 106,
-   "b": 127,
+   "a": 109,
+   "b": 130,
    "t0": 0,
    "t1": 21,
    "line": "Nothing."
   },
   {
    "shot": "S5",
-   "a": 127,
-   "b": 188,
+   "a": 130,
+   "b": 189,
    "t0": 0,
-   "t1": 61,
+   "t1": 59,
    "line": "You fall down the whole staircase."
   },
   {
    "shot": "S6",
-   "a": 188,
-   "b": 221,
+   "a": 189,
+   "b": 222,
    "t0": 0,
    "t1": 33,
    "line": "You get up laughing."
   },
   {
    "shot": "S7",
-   "a": 221,
+   "a": 222,
    "b": 281,
    "t0": 0,
-   "t1": 60,
+   "t1": 59,
    "line": "What if you could switch off pain, forever?"
   },
   {
    "shot": "S8",
    "a": 281,
-   "b": 312,
+   "b": 313,
    "t0": 0,
-   "t1": 31,
+   "t1": 32,
    "line": "Sounds amazing."
   },
   {
    "shot": "S9",
-   "a": 312,
-   "b": 374,
+   "a": 313,
+   "b": 376,
    "t0": 0,
-   "t1": 62,
+   "t1": 63,
    "line": "That's real. One broken gene."
   },
   {
    "shot": "S10",
-   "a": 374,
-   "b": 472,
+   "a": 376,
+   "b": 466,
    "t0": 0,
-   "t1": 98,
+   "t1": 90,
    "line": "In one study, all six kids who had it had bitten their own"
   },
   {
    "shot": "S11",
-   "a": 472,
-   "b": 514,
+   "a": 466,
+   "b": 517,
    "t0": 0,
-   "t1": 42,
-   "line": "tongues and lips,"
+   "t1": 51,
+   "line": "tongues or lips."
   },
   {
    "shot": "S12",
-   "a": 514,
-   "b": 564,
+   "a": 517,
+   "b": 606,
    "t0": 0,
-   "t1": 50,
-   "line": "and never felt"
+   "t1": 89,
+   "line": "Not one of them noticed. Not even when"
   }
  ],
  "shots": [
@@ -106,7 +106,7 @@
    "id": "S1",
    "size": "medium wide",
    "key": 16,
-   "len": 30,
+   "len": 31,
    "first": 0,
    "line": "You stub your toe.",
    "note": "walks into a stack of books, stubs his toe"
@@ -115,8 +115,8 @@
    "id": "S2",
    "size": "close-up",
    "key": 10,
-   "len": 20,
-   "first": 30,
+   "len": 22,
+   "first": 31,
    "line": "Nothing.",
    "note": "Nothing: not a flinch"
   },
@@ -125,7 +125,7 @@
    "size": "medium",
    "key": 40,
    "len": 56,
-   "first": 50,
+   "first": 53,
    "line": "You grab a burning hot pan.",
    "note": "lifts a red-hot pan bare-handed"
   },
@@ -134,7 +134,7 @@
    "size": "close-up",
    "key": 10,
    "len": 21,
-   "first": 106,
+   "first": 109,
    "line": "Nothing.",
    "note": "Nothing: the pan glows in his fist, cool face"
   },
@@ -142,8 +142,8 @@
    "id": "S5",
    "size": "wide, follow",
    "key": 30,
-   "len": 61,
-   "first": 127,
+   "len": 59,
+   "first": 130,
    "line": "You fall down the whole staircase.",
    "note": "trips at the top, tumbles all the way down"
   },
@@ -152,7 +152,7 @@
    "size": "medium",
    "key": 18,
    "len": 33,
-   "first": 188,
+   "first": 189,
    "line": "You get up laughing.",
    "note": "springs up laughing"
   },
@@ -160,8 +160,8 @@
    "id": "S7",
    "size": "title, wide",
    "key": 30,
-   "len": 60,
-   "first": 221,
+   "len": 59,
+   "first": 222,
    "line": "What if you could switch off pain, forever?",
    "note": "title card in screen space"
   },
@@ -169,7 +169,7 @@
    "id": "S8",
    "size": "low angle",
    "key": 15,
-   "len": 31,
+   "len": 32,
    "first": 281,
    "line": "Sounds amazing.",
    "note": "sounds amazing"
@@ -178,8 +178,8 @@
    "id": "S9",
    "size": "insert",
    "key": 45,
-   "len": 62,
-   "first": 312,
+   "len": 63,
+   "first": 313,
    "line": "That's real. One broken gene.",
    "note": "DNA draws on, one rung snaps: SCN9A"
   },
@@ -187,8 +187,8 @@
    "id": "S10",
    "size": "insert",
    "key": 60,
-   "len": 98,
-   "first": 374,
+   "len": 90,
+   "first": 376,
    "line": "In one study, all six kids who had it had bitten their own",
    "note": "six kids, six marks: 6/6"
   },
@@ -196,18 +196,18 @@
    "id": "S11",
    "size": "close-up",
    "key": 15,
-   "len": 42,
-   "first": 472,
-   "line": "tongues and lips,",
+   "len": 51,
+   "first": 466,
+   "line": "tongues or lips.",
    "note": "it sinks in"
   },
   {
    "id": "S12",
    "size": "low angle, push in",
    "key": 30,
-   "len": 50,
-   "first": 514,
-   "line": "and never felt",
+   "len": 89,
+   "first": 517,
+   "line": "Not one of them noticed. Not even when",
    "note": "lights go out"
   }
  ],
@@ -221,26 +221,26 @@
   {
    "kind": "flash",
    "color": "#FFFFFF",
-   "f": 188
+   "f": 189
   },
   {
    "kind": "flash",
    "color": "#FF3344",
    "o": 0.5,
-   "f": 342
+   "f": 343
   },
   {
    "kind": "flash",
    "color": "#FF3344",
-   "f": 514
+   "f": 517
   }
  ],
  "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.6888,
+  "musicVol": 0.1596,
   "voice": "pain-off/voice.wav",
   "sfx": "pain-off/sfx.wav",
-  "voiceVol": 0.8,
-  "sfxVol": 0.6282,
-  "music": "pain-off/music.wav",
-  "musicVol": 0.1524
+  "music": "pain-off/music.wav"
  }
 }

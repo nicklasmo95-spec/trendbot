@@ -204,7 +204,7 @@ const HELIX = (() => {
   const a: string[] = [];
   const b: string[] = [];
   for (let i = 0; i <= 40; i++) {
-    const y = 160 + i * 18;
+    const y = 230 + i * 14;
     a.push(`${i ? 'L' : 'M'} ${960 + 150 * Math.sin(i * 0.38)} ${y}`);
     b.push(`${i ? 'L' : 'M'} ${960 - 150 * Math.sin(i * 0.38)} ${y}`);
   }
@@ -220,7 +220,7 @@ export const S9: React.FC<ShotProps> = ({ t }) => {
       <DrawOn d={HELIX[1]} t={t - 3} dur={16} width={7} color={SCH.dim} />
       {Array.from({ length: 20 }).map((_, k) => {
         const i = k * 2 + 1;
-        const y = 160 + i * 18;
+        const y = 230 + i * 14;
         const dx = 150 * Math.sin(i * 0.38);
         const on = clamp((t - 6 - k * 0.6) / 4);
         const red = i === broken + 1;
@@ -236,8 +236,8 @@ export const S9: React.FC<ShotProps> = ({ t }) => {
         }
         return <path key={k} d={`M ${960 - dx} ${y} L ${960 + dx} ${y}`} stroke={red ? SCH.glow : SCH.line} strokeWidth={6} opacity={on} strokeLinecap="round" />;
       })}
-      <SchLabel x={960} y={1000} t={t - 26} text="SCN9A" size={64} color={SCH.live} anchor="middle" />
-      <SchLabel x={960} y={110} t={t - 4} text="THE PAIN GENE" size={40} anchor="middle" />
+      <SchLabel x={960} y={175} t={t - 26} text="SCN9A" size={64} color={SCH.live} anchor="middle" />
+      <SchLabel x={960} y={95} t={t - 4} text="THE PAIN GENE" size={40} anchor="middle" />
     </g>
   );
 };
@@ -246,14 +246,14 @@ export const S9: React.FC<ShotProps> = ({ t }) => {
 export const S10: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 540, 1.0)}>
     <Schematic t={t + 61} />
-    <SchLabel x={960} y={190} t={t} text="1 STUDY · 3 FAMILIES" size={36} anchor="middle" />
+    <SchLabel x={960} y={130} t={t} text="1 STUDY · 3 FAMILIES" size={34} anchor="middle" />
     {Array.from({ length: 6 }).map((_, i) => {
-      const cx = 960 + ((i % 2) * 2 - 1) * 130;
-      const cy = 360 + Math.floor(i / 2) * 190;
+      const cx = 960 + ((i % 2) * 2 - 1) * 110;
+      const cy = 410 + Math.floor(i / 2) * 150;
       const s = backOut(clamp((t - 8 - i * 4) / 8));
       const mark = clamp((t - 40 - i * 3) / 5);
       return (
-        <g key={i} transform={`translate(${cx} ${cy}) scale(${s})`}>
+        <g key={i} transform={`translate(${cx} ${cy}) scale(${s * 0.8})`}>
           <circle r={70} fill="none" stroke={SCH.line} strokeWidth={6} />
           <circle cx={-22} cy={-10} r={7} fill={SCH.line} />
           <circle cx={22} cy={-10} r={7} fill={SCH.line} />
@@ -262,7 +262,7 @@ export const S10: React.FC<ShotProps> = ({ t }) => (
         </g>
       );
     })}
-    <CountUp x={960} y={1000} t={t - 40} to={6} dur={14} size={96} color={SCH.live} format={(v) => `${Math.round(v)} / 6`} />
+    <CountUp x={960} y={270} t={t - 40} to={6} dur={14} size={96} color={SCH.live} format={(v) => `${Math.round(v)} / 6`} />
   </g>
 );
 

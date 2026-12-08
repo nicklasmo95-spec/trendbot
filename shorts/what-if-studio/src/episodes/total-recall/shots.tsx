@@ -134,18 +134,18 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
 // ---------- S11: Jill Price: every day since age 14, a calendar that fills and never empties ----------
 export const S11: React.FC<ShotProps> = ({ t, len }) => {
   const cols = 14;
-  const rows = 22;
+  const rows = 13;
   const fill = clamp((t - 14) / (len - 30));
   return (
     <g transform={camT(960, 560, kf(t, [[0, 1.0], [len, 1.08]]))}>
       <Schematic t={t} />
-      <SchLabel x={960} y={140} t={t} text="JILL PRICE" size={56} anchor="middle" color={SCH.live} />
-      <SchLabel x={960} y={200} t={t - 6} text="REAL CASE · HSAM" size={30} anchor="middle" />
+      <SchLabel x={960} y={130} t={t} text="JILL PRICE" size={56} anchor="middle" color={SCH.live} />
+      <SchLabel x={960} y={185} t={t - 6} text="REAL CASE · HSAM" size={28} anchor="middle" />
       {Array.from({ length: cols * rows }).map((_, i) => {
         const on = i / (cols * rows) < fill;
-        return <rect key={i} x={700 + (i % cols) * 37} y={260 + Math.floor(i / cols) * 34} width={28} height={26} rx={4} fill={on ? CYAN : 'none'} stroke={SCH.dim} strokeWidth={2} opacity={on ? 0.85 : 0.5} />;
+        return <rect key={i} x={700 + (i % cols) * 37} y={300 + Math.floor(i / cols) * 34} width={28} height={26} rx={4} fill={on ? CYAN : 'none'} stroke={SCH.dim} strokeWidth={2} opacity={on ? 0.85 : 0.5} />;
       })}
-      <SchLabel x={960} y={1040} t={t - 40} text="EVERY DAY SINCE AGE 14" size={36} anchor="middle" />
+      <SchLabel x={960} y={255} t={t - 30} text="EVERY DAY SINCE AGE 14" size={30} anchor="middle" color={SCH.live} />
     </g>
   );
 };
@@ -155,9 +155,9 @@ export const S12: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 560, 1.0)}>
     <Schematic t={t + 200} />
     <g opacity={0.25}>
-      {Array.from({ length: 14 * 22 }).map((_, i) => <rect key={i} x={700 + (i % 14) * 37} y={260 + Math.floor(i / 14) * 34} width={28} height={26} rx={4} fill={CYAN} />)}
+      {Array.from({ length: 14 * 13 }).map((_, i) => <rect key={i} x={700 + (i % 14) * 37} y={300 + Math.floor(i / 14) * 34} width={28} height={26} rx={4} fill={CYAN} />)}
     </g>
-    <g transform={`translate(960 520) scale(${backOut(clamp(t / 8))})`}>
+    <g transform={`translate(960 470) scale(${backOut(clamp(t / 8))})`}>
       <text textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={92} fill="#F6EFE3" stroke="#101A2A" strokeWidth={14} paintOrder="stroke">
         <tspan x={0} dy={0}>“I CALL IT</tspan>
         <tspan x={0} dy={110} fill="#FF8A3D">A BURDEN”</tspan>
