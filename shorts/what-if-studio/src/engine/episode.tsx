@@ -82,8 +82,8 @@ const fxAt = (tl: Timeline, f: number) => {
 };
 
 /** Vignette and a fine grain that changes on twos, to take the vector edge off (the genre's finish). */
-const Grade: React.FC<{ f: number; grain: boolean; vignette: boolean }> = ({ f, grain, vignette }) => (
-  <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+const Grade: React.FC<{ f: number; grain: boolean; vignette: boolean; W?: number; H?: number }> = ({ f, grain, vignette, W = 1920, H = 1080 }) => (
+  <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
     <defs>
       <radialGradient id="epVig" cx="50%" cy="50%" r="75%">
         <stop offset="55%" stopColor="#000" stopOpacity={0} />
@@ -94,23 +94,67 @@ const Grade: React.FC<{ f: number; grain: boolean; vignette: boolean }> = ({ f, 
         <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.06 0" />
       </filter>
     </defs>
-    {vignette ? <rect width="1920" height="1080" fill="url(#epVig)" /> : null}
-    {grain ? <rect width="1920" height="1080" filter="url(#epGrain)" /> : null}
+    {vignette ? <rect width={W} height={H} fill="url(#epVig)" /> : null}
+    {grain ? <rect width={W} height={H} filter="url(#epGrain)" /> : null}
   </svg>
 );
 
 /** One shot drawn in the shared defs (filters, gradients), in a 1920 x 1080 world. */
-export const ShotFrame: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <svg width={1920} height={1080} viewBox="0 0 1920 1080">
+// WhatIfWire vertical mode: the frame is 1080 x 1920 and shows a 9:16 window (607.5 x 1080 world units) round the
+// world point the shot's camera centres (camT puts it at 960, 540), so every shot stays sharp vector art at full height.
+export const VW = (1080 * 1080) / 1920;
+export const ShotFrame: React.FC<{ children: React.ReactNode; vertical?: boolean }> = ({ children, vertical }) => (
+  <svg width={vertical ? 1080 : 1920} height={vertical ? 1920 : 1080} viewBox={vertical ? `${960 - VW / 2} 0 ${VW} 1080` : '0 0 1920 1080'}>
     <KitDefs />
     <SetDefs />
     {children}
   </svg>
 );
 
-export type EpisodeProps = { timeline: Timeline; shots: ShotMap; looks?: Record<string, LookDef>; grain?: boolean; vignette?: boolean; bg?: string };
+export type Word = { w: string; s: number; e: number; p?: string };
+export type EpisodeProps = {
+  timeline: Timeline; shots: ShotMap; looks?: Record<string, LookDef>; grain?: boolean; vignette?: boolean; bg?: string;
+  vertical?: boolean; // WhatIfWire: 1080 x 1920 Short
+  words?: Word[]; // WhatIfWire: word-synced captions (words.json); keywords listed in `keys` light up orange
+  keys?: string[];
+  Screen?: React.FC<{ f: number; fps: number }>; // WhatIfWire: drawn in screen space (1080 x 1920) over the picture: titles, chips
+};
 
-export const Episode: React.FC<EpisodeProps> = ({ timeline: tl, shots, looks = {}, grain = true, vignette = true, bg = '#0E0C1E' }) => {
+/** WhatIfWire: big word-synced captions in the lower third, three words at a time, the spoken word pops. */
+export const Captions: React.FC<{ f: number; fps: number; words: Word[]; keys?: string[]; y?: number }> = ({ f, fps, words, keys = [], y = 1450 }) => {
+  const t = f / fps;
+  let i = words.findIndex((w, k) => t >= w.s - 0.05 && t < (words[k + 1]?.s ?? w.e + 0.6) - 0.05);
+  if (i < 0) return null;
+  // phrases: up to 3 words, and a new phrase after any punctuation, so a caption never straddles two sentences
+  let g0 = 0;
+  for (let k = 0, n = 0; k <= i; k++) {
+    if (k > 0 && (n >= 3 || /[.,!?;:]/.test(words[k - 1].p ?? ''))) { g0 = k; n = 0; }
+    n++;
+  }
+  let g1 = g0;
+  while (g1 < words.length && g1 - g0 < 3 && (g1 === g0 || !/[.,!?;:]/.test(words[g1 - 1].p ?? ''))) g1++;
+  const group = words.slice(g0, g1);
+  const norm = (w: string) => w.toLowerCase().replace(/[^a-z0-9']/g, '');
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}>
+      <text x={540} y={y} textAnchor="middle" fontFamily="Bricolage Grotesque" fontWeight={800} fontSize={88} stroke="#120C1E" strokeWidth={16} paintOrder="stroke" strokeLinejoin="round">
+        {group.map((w, k) => {
+          const on = g0 + k === i;
+          const key = keys.includes(norm(w.w));
+          return (
+            <tspan key={k} fill={key ? '#FF8A3D' : on ? '#FFFFFF' : '#F6EFE3'} fontSize={on ? 100 : 84} opacity={g0 + k <= i ? 1 : 0.45}>
+              {(k ? ' ' : '') + w.w.toUpperCase()}
+            </tspan>
+          );
+        })}
+      </text>
+    </svg>
+  );
+};
+
+export const Episode: React.FC<EpisodeProps> = ({ timeline: tl, shots, looks = {}, grain = true, vignette = true, bg = '#0E0C1E', vertical, words, keys, Screen }) => {
+  const W = vertical ? 1080 : 1920;
+  const H = vertical ? 1920 : 1080;
   const f = useCurrentFrame();
   const seg = segAt(tl, f);
   const Shot = shots[seg.shot];
@@ -124,14 +168,16 @@ export const Episode: React.FC<EpisodeProps> = ({ timeline: tl, shots, looks = {
   return (
     <AbsoluteFill style={{ backgroundColor: bg }}>
       <AbsoluteFill style={{ transform: `translate(${x + jitter}px, ${y}px) scale(${x || y ? 1.02 : 1})`, filter: def?.grade && lv > 0 ? def.grade(lv) : undefined }}>
-        <ShotFrame>{Shot ? <Shot t={clockAt(seg, f)} len={info?.len ?? seg.b - seg.a} f={f} /> : null}</ShotFrame>
+        <ShotFrame vertical={vertical}>{Shot ? <Shot t={clockAt(seg, f)} len={info?.len ?? seg.b - seg.a} f={f} /> : null}</ShotFrame>
       </AbsoluteFill>
-      <Grade f={f} grain={grain} vignette={vignette} />
+      <Grade f={f} grain={grain} vignette={vignette} W={W} H={H} />
       {def?.Overlay && run ? (
-        <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{ position: 'absolute', inset: 0, opacity: lv }}>
+        <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`} style={{ position: 'absolute', inset: 0, opacity: lv }}>
           <def.Overlay f={f} lv={lv} p={clamp((f - run.a) / (run.b - run.a))} n={run.n} />
         </svg>
       ) : null}
+      {Screen ? <AbsoluteFill><Screen f={f} fps={tl.fps} /></AbsoluteFill> : null}
+      {vertical && words ? <Captions f={f} fps={tl.fps} words={words} keys={keys} /> : null}
       {flash ? <AbsoluteFill style={{ backgroundColor: flash.color, opacity: flash.o }} /> : null}
       {A.voice ? <Audio src={staticFile(A.voice)} volume={A.voiceVol ?? 1} /> : null}
       {A.sfx ? <Audio src={staticFile(A.sfx)} volume={A.sfxVol ?? 1} /> : null}
@@ -141,14 +187,14 @@ export const Episode: React.FC<EpisodeProps> = ({ timeline: tl, shots, looks = {
 };
 
 /** The storyboard: frame i is shot i at its key frame, no audio, no look. Render it with scripts/stills.mjs. */
-export const Board: React.FC<{ timeline: Timeline; shots: ShotMap; grain?: boolean; vignette?: boolean; bg?: string }> = ({ timeline: tl, shots, grain = true, vignette = true, bg = '#0E0C1E' }) => {
+export const Board: React.FC<{ timeline: Timeline; shots: ShotMap; grain?: boolean; vignette?: boolean; bg?: string; vertical?: boolean }> = ({ timeline: tl, shots, grain = true, vignette = true, bg = '#0E0C1E', vertical }) => {
   const f = useCurrentFrame();
   const info = tl.shots[Math.min(f, tl.shots.length - 1)];
   const Shot = shots[info.id];
   return (
     <AbsoluteFill style={{ backgroundColor: bg }}>
-      <ShotFrame>{Shot ? <Shot t={info.key} len={info.len} f={info.first + info.key} /> : null}</ShotFrame>
-      <Grade f={info.key} grain={grain} vignette={vignette} />
+      <ShotFrame vertical={vertical}>{Shot ? <Shot t={info.key} len={info.len} f={info.first + info.key} /> : null}</ShotFrame>
+      <Grade f={info.key} grain={grain} vignette={vignette} W={vertical ? 1080 : 1920} H={vertical ? 1920 : 1080} />
     </AbsoluteFill>
   );
 };
@@ -158,7 +204,8 @@ export const defineEpisode = (id: string, p: EpisodeProps) => ({
   id,
   total: p.timeline.total,
   shotCount: p.timeline.shots.length,
+  vertical: !!p.vertical,
   Main: () => <Episode {...p} />,
-  Board: () => <Board timeline={p.timeline} shots={p.shots} grain={p.grain} vignette={p.vignette} bg={p.bg} />,
+  Board: () => <Board timeline={p.timeline} shots={p.shots} grain={p.grain} vignette={p.vignette} bg={p.bg} vertical={p.vertical} />,
 });
 export type EpisodeDef = ReturnType<typeof defineEpisode>;
