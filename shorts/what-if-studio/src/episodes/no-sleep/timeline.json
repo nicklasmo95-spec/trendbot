@@ -2,110 +2,110 @@
  "slug": "no-sleep",
  "title": "WHAT IF YOU NEVER SLEPT?",
  "fps": 30,
- "total": 679,
+ "total": 686,
  "segments": [
   {
    "shot": "S1",
    "a": 0,
-   "b": 24,
+   "b": 34,
    "t0": 0,
-   "t1": 24,
-   "line": "Midnight."
+   "t1": 34,
+   "line": "It's midnight, and you're wide"
   },
   {
    "shot": "S2",
-   "a": 24,
-   "b": 46,
+   "a": 34,
+   "b": 57,
    "t0": 0,
-   "t1": 22,
-   "line": "Awake."
+   "t1": 23,
+   "line": "awake."
   },
   {
    "shot": "S3",
-   "a": 46,
-   "b": 102,
+   "a": 57,
+   "b": 112,
    "t0": 0,
-   "t1": 56,
+   "t1": 55,
    "line": "You read every book you own."
   },
   {
    "shot": "S4",
-   "a": 102,
-   "b": 114,
+   "a": 112,
+   "b": 123,
    "t0": 0,
-   "t1": 12,
+   "t1": 11,
    "line": "Three am."
   },
   {
    "shot": "S5",
-   "a": 114,
-   "b": 138,
+   "a": 123,
+   "b": 146,
    "t0": 0,
-   "t1": 24,
+   "t1": 23,
    "line": "Awake."
   },
   {
    "shot": "S6",
-   "a": 138,
-   "b": 166,
+   "a": 146,
+   "b": 174,
    "t0": 0,
    "t1": 28,
    "line": "Homework done."
   },
   {
    "shot": "S7",
-   "a": 166,
-   "b": 229,
+   "a": 174,
+   "b": 237,
    "t0": 0,
    "t1": 63,
    "line": "Sunrise. Still not tired."
   },
   {
    "shot": "S8",
-   "a": 229,
-   "b": 286,
+   "a": 237,
+   "b": 292,
    "t0": 0,
-   "t1": 57,
+   "t1": 55,
    "line": "What if you never had to sleep again?"
   },
   {
    "shot": "S9",
-   "a": 286,
-   "b": 359,
+   "a": 292,
+   "b": 365,
    "t0": 0,
    "t1": 73,
    "line": "Eight extra hours, every single day."
   },
   {
    "shot": "S10",
-   "a": 359,
-   "b": 428,
+   "a": 365,
+   "b": 437,
    "t0": 0,
-   "t1": 69,
+   "t1": 72,
    "line": "That's real science, and it's bad news."
   },
   {
    "shot": "S11",
-   "a": 428,
-   "b": 540,
+   "a": 437,
+   "b": 551,
    "t0": 0,
-   "t1": 112,
+   "t1": 114,
    "line": "In sleeping mice, the gaps in the brain widen by sixty percent"
   },
   {
    "shot": "S12",
-   "a": 540,
-   "b": 585,
+   "a": 551,
+   "b": 595,
    "t0": 0,
-   "t1": 45,
+   "t1": 44,
    "line": "to flush out waste."
   },
   {
    "shot": "S13",
-   "a": 585,
-   "b": 679,
+   "a": 595,
+   "b": 686,
    "t0": 0,
-   "t1": 94,
+   "t1": 91,
    "line": "Skip sleep, and the junk just keeps"
   }
  ],
@@ -114,26 +114,26 @@
    "id": "S1",
    "size": "medium",
    "key": 12,
-   "len": 24,
+   "len": 34,
    "first": 0,
-   "line": "Midnight.",
+   "line": "It's midnight, and you're wide",
    "note": "midnight, sits up wide awake"
   },
   {
    "id": "S2",
    "size": "close-up",
    "key": 10,
-   "len": 22,
-   "first": 24,
-   "line": "Awake.",
+   "len": 23,
+   "first": 34,
+   "line": "awake.",
    "note": "awake: eyes lit"
   },
   {
    "id": "S3",
    "size": "medium wide",
    "key": 40,
-   "len": 56,
-   "first": 46,
+   "len": 55,
+   "first": 57,
    "line": "You read every book you own.",
    "note": "reads every book, shelves empty"
   },
@@ -141,8 +141,8 @@
    "id": "S4",
    "size": "insert",
    "key": 8,
-   "len": 12,
-   "first": 102,
+   "len": 11,
+   "first": 112,
    "line": "Three am.",
    "note": "the clock: 03:00"
   },
@@ -150,8 +150,8 @@
    "id": "S5",
    "size": "close-up",
    "key": 10,
-   "len": 24,
-   "first": 114,
+   "len": 23,
+   "first": 123,
    "line": "Awake.",
    "note": "awake, cool"
   },
@@ -160,7 +160,7 @@
    "size": "medium",
    "key": 16,
    "len": 28,
-   "first": 138,
+   "first": 146,
    "line": "Homework done.",
    "note": "homework done, stack"
   },
@@ -169,7 +169,7 @@
    "size": "wide",
    "key": 30,
    "len": 63,
-   "first": 166,
+   "first": 174,
    "line": "Sunrise. Still not tired.",
    "note": "sunrise, arms up"
   },
@@ -177,8 +177,8 @@
    "id": "S8",
    "size": "title, wide",
    "key": 30,
-   "len": 57,
-   "first": 229,
+   "len": 55,
+   "first": 237,
    "line": "What if you never had to sleep again?",
    "note": "title"
   },
@@ -187,7 +187,7 @@
    "size": "low angle",
    "key": 30,
    "len": 73,
-   "first": 286,
+   "first": 292,
    "line": "Eight extra hours, every single day.",
    "note": "+8 hours, the sun-clock races"
   },
@@ -195,8 +195,8 @@
    "id": "S10",
    "size": "close-up",
    "key": 40,
-   "len": 69,
-   "first": 359,
+   "len": 72,
+   "first": 365,
    "line": "That's real science, and it's bad news.",
    "note": "bad news"
   },
@@ -204,8 +204,8 @@
    "id": "S11",
    "size": "insert",
    "key": 60,
-   "len": 112,
-   "first": 428,
+   "len": 114,
+   "first": 437,
    "line": "In sleeping mice, the gaps in the brain widen by sixty percent",
    "note": "cells shrink, gaps widen +60%"
   },
@@ -213,8 +213,8 @@
    "id": "S12",
    "size": "insert",
    "key": 40,
-   "len": 45,
-   "first": 540,
+   "len": 44,
+   "first": 551,
    "line": "to flush out waste.",
    "note": "waste flows out"
   },
@@ -222,8 +222,8 @@
    "id": "S13",
    "size": "medium push in",
    "key": 40,
-   "len": 94,
-   "first": 585,
+   "len": 91,
+   "first": 595,
    "line": "Skip sleep, and the junk just keeps",
    "note": "wrecked, junk piles round his head"
   }
@@ -233,25 +233,25 @@
    "kind": "flash",
    "color": "#FFFFFF",
    "o": 0.4,
-   "f": 102
+   "f": 112
   },
   {
    "kind": "flash",
    "color": "#FFF3DC",
-   "f": 229
+   "f": 237
   },
   {
    "kind": "flash",
    "color": "#FF3344",
-   "f": 585
+   "f": 595
   }
  ],
  "audio": {
+  "voiceVol": 0.7381,
+  "sfxVol": 0.8,
+  "musicVol": 0.1359,
   "voice": "no-sleep/voice.wav",
   "sfx": "no-sleep/sfx.wav",
-  "voiceVol": 0.7296,
-  "sfxVol": 0.8,
-  "music": "no-sleep/music.wav",
-  "musicVol": 0.1359
+  "music": "no-sleep/music.wav"
  }
 }

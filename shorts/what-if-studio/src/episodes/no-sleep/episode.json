@@ -19,7 +19,7 @@
  "script": [
   {
    "beat": "1 cold open: three demos, the power's word is 'Awake.'",
-   "text": "Midnight. Awake. You read every book you own. Three a.m. Awake. Homework done. Sunrise. Still not tired."
+   "text": "It's midnight, and you're wide awake. You read every book you own. Three a.m. Awake. Homework done. Sunrise. Still not tired."
   },
   {
    "beat": "2 the premise (title card)",
@@ -154,7 +154,7 @@
   },
   {
    "shot": "S2",
-   "at": "Awake"
+   "at": "awake"
   },
   {
    "shot": "S3",
