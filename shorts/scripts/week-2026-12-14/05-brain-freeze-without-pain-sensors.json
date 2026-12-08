@@ -26,7 +26,9 @@
         "scene": "figure",
         "params": {
           "action": "freeze",
-          "word": "OUCH!"
+          "word": "OUCH!",
+          "cuts": true,
+          "cut0": 0
         },
         "headline": "Brain freeze"
       },
@@ -42,7 +44,9 @@
         "scene": "figure",
         "params": {
           "action": "idea",
-          "word": "ZERO"
+          "word": "ZERO",
+          "cuts": true,
+          "cut0": 1
         },
         "headline": "No pain sensors"
       },
@@ -57,7 +61,9 @@
         "scene": "figure",
         "params": {
           "action": "shiver",
-          "word": "COLD"
+          "word": "COLD",
+          "cuts": true,
+          "cut0": 2
         },
         "headline": "An artery widens"
       },
@@ -74,7 +80,9 @@
         "scene": "figure",
         "params": {
           "action": "shock",
-          "word": "FLOOD"
+          "word": "FLOOD",
+          "cuts": true,
+          "cut0": 3
         },
         "headline": "Blood floods in"
       },
@@ -91,7 +99,9 @@
         "scene": "figure",
         "params": {
           "action": "point",
-          "word": "13"
+          "word": "13",
+          "cuts": true,
+          "cut0": 4
         },
         "headline": "Measured in 2012"
       },
@@ -107,7 +117,9 @@
         "scene": "figure",
         "params": {
           "action": "think",
-          "word": "TONGUE"
+          "word": "TONGUE",
+          "cuts": true,
+          "cut0": 5
         },
         "headline": "Warm it up"
       },
@@ -123,7 +135,9 @@
         "scene": "figure",
         "params": {
           "action": "shrug",
-          "word": "HUH?"
+          "word": "HUH?",
+          "cuts": true,
+          "cut0": 6
         },
         "headline": "Still strange"
       },

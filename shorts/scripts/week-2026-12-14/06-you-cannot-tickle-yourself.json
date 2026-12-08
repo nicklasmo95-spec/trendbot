@@ -27,7 +27,9 @@
         "params": {
           "action": "laugh",
           "bored": true,
-          "word": "~0%"
+          "word": "~0%",
+          "cuts": true,
+          "cut0": 0
         },
         "headline": "You can't tickle yourself"
       },
@@ -43,7 +45,9 @@
         "scene": "figure",
         "params": {
           "action": "think",
-          "word": "GUESS"
+          "word": "GUESS",
+          "cuts": true,
+          "cut0": 1
         },
         "headline": "Your brain predicts"
       },
@@ -59,7 +63,9 @@
         "scene": "figure",
         "params": {
           "action": "point",
-          "word": "MUTED"
+          "word": "MUTED",
+          "cuts": true,
+          "cut0": 2
         },
         "headline": "Turned way down"
       },
@@ -74,7 +80,9 @@
         "scene": "figure",
         "params": {
           "action": "laugh",
-          "word": "HA!"
+          "word": "HA!",
+          "cuts": true,
+          "cut0": 3
         },
         "headline": "Surprise = tickle"
       },
@@ -90,7 +98,9 @@
         "scene": "figure",
         "params": {
           "action": "idea",
-          "word": "1999"
+          "word": "1999",
+          "cuts": true,
+          "cut0": 4
         },
         "headline": "The tickle robot"
       },
@@ -106,7 +116,9 @@
         "scene": "figure",
         "params": {
           "action": "shock",
-          "word": "0.2 S"
+          "word": "0.2 S",
+          "cuts": true,
+          "cut0": 5
         },
         "headline": "0.2 seconds of lag"
       },
@@ -122,7 +134,9 @@
         "scene": "figure",
         "params": {
           "action": "shrug",
-          "word": "STILL"
+          "word": "STILL",
+          "cuts": true,
+          "cut0": 6
         },
         "headline": "Still nothing"
       },

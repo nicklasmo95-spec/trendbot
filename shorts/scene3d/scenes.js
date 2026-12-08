@@ -796,16 +796,26 @@ export const SCENES = {
         if (word) { word.position.set(-1.7, 3.0, 0.5); word.material.opacity = 0.5 + 0.5 * on; }
       };
     }
+    // camera cuts (params.cuts): a new shot every CUT_S - wide, 3/4 left, medium, 3/4 right
+    const baseZ = cam.position.z, baseY = cam.position.y, CUT_S = params.cut_s || 1.5;
+    const SHOTS = [{ a: 0, k: 1, y: 0, look: 0.65 }, { a: -0.45, k: 1, y: 0, look: 0.65 }, { a: 0, k: 0.74, y: 0, look: 1.1 }, { a: 0.42, k: 1, y: -1.6, look: 0.9 }];
     return (t) => {
       update(t);
       shadow.scale.setScalar(1 - ch.body.position.y * 0.5);
-      cam.position.x = Math.sin(t * 0.5) * 0.3;
+      let shot = SHOTS[0];
+      if (params.cuts && camZ === null) {
+        let idx = (Math.floor(t / CUT_S) + (params.cut0 || 0)) % SHOTS.length;
+        if (SHOTS[idx].k < 1 && (action === "think" || action === "grow")) idx = (idx + 1) % SHOTS.length; // these need the full frame
+        shot = SHOTS[idx];
+      }
       // sound words sit beside the head, never up in the 2D headline zone
       if (word && camZ === null) { word.position.y = Math.min(word.position.y, 2.55); if (Math.abs(word.position.x) < 1.75) word.position.x = Math.sign(word.position.x || -1) * 1.75;
-        // keep the word off the face and inside the frame (inner edge >= 1.15, outer edge <= 3.15, survives the beat zoom)
-        if (!params.free) { const w = Math.min(word.scale.x, 2.0), sg = Math.sign(word.position.x); word.scale.set(w, w / 2, 1); word.position.x = sg * Math.max(Math.abs(word.position.x), 1.15 + w / 2); word.position.x = sg * Math.min(Math.abs(word.position.x), 3.15 - w / 2); } }
+        // keep the word off the face and inside the frame (inner edge >= 1.15, outer edge <= 3.15 at the wide shot, scaled for closer shots)
+        if (!params.free) { const outer = 3.15 * shot.k, w = Math.min(word.scale.x, 2.0, outer - 1.15), sg = Math.sign(word.position.x); word.scale.set(w, w / 2, 1); word.position.x = sg * Math.max(Math.abs(word.position.x), 1.15 + w / 2); word.position.x = sg * Math.min(Math.abs(word.position.x), outer - w / 2); } }
+      const R = baseZ * shot.k;
+      cam.position.set(R * Math.sin(shot.a) + Math.sin(t * 0.5) * 0.3, baseY + shot.y, R * Math.cos(shot.a));
       if (camZ !== null) cam.position.z = camZ;
-      cam.lookAt(0, camLook, 0);
+      cam.lookAt(0, camZ !== null ? camLook : (shot.k < 1 || shot.y ? shot.look : camLook), 0);
     };
   },
 };

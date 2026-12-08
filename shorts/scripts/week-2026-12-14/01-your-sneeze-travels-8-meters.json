@@ -26,7 +26,9 @@
         "scene": "figure",
         "params": {
           "action": "sneeze",
-          "word": "ACHOO!"
+          "word": "ACHOO!",
+          "cuts": true,
+          "cut0": 0
         },
         "headline": "8 meters of sneeze"
       },
@@ -42,7 +44,9 @@
         "scene": "figure",
         "params": {
           "action": "point",
-          "word": "MIT"
+          "word": "MIT",
+          "cuts": true,
+          "cut0": 1
         },
         "headline": "Filmed at MIT"
       },
@@ -59,7 +63,9 @@
         "scene": "figure",
         "params": {
           "action": "think",
-          "word": "TICKLE"
+          "word": "TICKLE",
+          "cuts": true,
+          "cut0": 2
         },
         "headline": "Your brainstem takes over"
       },
@@ -75,7 +81,9 @@
         "scene": "figure",
         "params": {
           "action": "shock",
-          "word": "SHUT!"
+          "word": "SHUT!",
+          "cuts": true,
+          "cut0": 3
         },
         "headline": "Eyes close on reflex"
       },
@@ -91,7 +99,9 @@
         "scene": "figure",
         "params": {
           "action": "grow",
-          "word": "16"
+          "word": "16",
+          "cuts": true,
+          "cut0": 4
         },
         "headline": "16 km/h, not 160"
       },
@@ -106,7 +116,9 @@
         "scene": "figure",
         "params": {
           "action": "idea",
-          "word": "SUN!"
+          "word": "SUN!",
+          "cuts": true,
+          "cut0": 5
         },
         "headline": "The sun sneeze"
       },
@@ -122,7 +134,9 @@
         "scene": "figure",
         "params": {
           "action": "hold_breath",
-          "word": "BRACE"
+          "word": "BRACE",
+          "cuts": true,
+          "cut0": 6
         },
         "headline": "Bracing for it"
       },

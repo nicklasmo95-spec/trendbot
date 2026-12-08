@@ -26,7 +26,9 @@
         "scene": "figure",
         "params": {
           "action": "shiver",
-          "word": "BRRR"
+          "word": "BRRR",
+          "cuts": true,
+          "cut0": 0
         },
         "headline": "Fur you don't have"
       },
@@ -42,7 +44,9 @@
         "scene": "figure",
         "params": {
           "action": "point",
-          "word": "MUSCLE"
+          "word": "MUSCLE",
+          "cuts": true,
+          "cut0": 1
         },
         "headline": "A muscle per hair"
       },
@@ -58,7 +62,9 @@
         "scene": "figure",
         "params": {
           "action": "shock",
-          "word": "ZAP!"
+          "word": "ZAP!",
+          "cuts": true,
+          "cut0": 2
         },
         "headline": "Hairs stand up"
       },
@@ -75,7 +81,9 @@
         "scene": "figure",
         "params": {
           "action": "grow",
-          "word": "BIGGER"
+          "word": "BIGGER",
+          "cuts": true,
+          "cut0": 3
         },
         "headline": "Warmer and bigger"
       },
@@ -92,7 +100,9 @@
         "scene": "figure",
         "params": {
           "action": "shrug",
-          "word": "BUMPS"
+          "word": "BUMPS",
+          "cuts": true,
+          "cut0": 4
         },
         "headline": "Just bumps"
       },
@@ -107,7 +117,9 @@
         "scene": "figure",
         "params": {
           "action": "idea",
-          "word": "2020"
+          "word": "2020",
+          "cuts": true,
+          "cut0": 5
         },
         "headline": "Wakes hair stem cells"
       },
@@ -123,7 +135,9 @@
         "scene": "figure",
         "params": {
           "action": "laugh",
-          "word": "CHILLS"
+          "word": "CHILLS",
+          "cuts": true,
+          "cut0": 6
         },
         "headline": "Music chills"
       },
