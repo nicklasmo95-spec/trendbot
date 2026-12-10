@@ -27,7 +27,7 @@ const FW: Record<F, number> = { thumb: 66, index: 70, middle: 74, ring: 70, pink
 const TABLE = 640;
 
 const TableHand: React.FC<{ t: number; fold: number; lift?: Partial<Record<F, number>>; strain?: number; ticks?: F[]; tickT?: number }> = ({ t, fold, lift = {}, strain = 0, ticks = [], tickT = 0 }) => (
-  <g>
+  <g transform="translate(0 -80)">
     <line x1={660} x2={1260} y1={TABLE} y2={TABLE} stroke={SCH.dim} strokeWidth={6} />
     <rect x={660} y={TABLE} width={600} height={60} fill={SCH.grid} opacity={0.6} />
     <rect x={770} y={300} width={390} height={150} rx={50} fill={SCH.ground} stroke={SCH.line} strokeWidth={5} />
@@ -57,13 +57,13 @@ const TableHand: React.FC<{ t: number; fold: number; lift?: Partial<Record<F, nu
 
 // ---------- S1 / S2: Pip and his hand ----------
 const PipHand: React.FC<{ t: number; ring?: number }> = ({ t, ring = 0 }) => (
-  <g transform={`translate(1175 ${lerp(820, 600, easeOut(clamp(t / 10)))})`}>
+  <g transform={`translate(1180 ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
     <rect x={-70} y={0} width={140} height={110} rx={40} fill={SKIN} stroke={INK} strokeWidth={6} />
     {[-52, -18, 18, 52].map((x, i) => (
       <rect key={i} x={x - 15} y={i === 2 ? -80 - ring : -96 + Math.abs(x) * 0.4} width={30} height={i === 2 ? 90 + ring : 104 - Math.abs(x) * 0.4} rx={15}
         fill={i === 2 && ring ? '#FFD3D8' : SKIN} stroke={i === 2 && ring ? '#FF4D5E' : INK} strokeWidth={6} />
     ))}
-    <rect x={-70} y={100} width={140} height={120} fill="#2A2238" stroke={INK} strokeWidth={6} />
+    <rect x={-70} y={100} width={140} height={60} fill="#2A2238" stroke={INK} strokeWidth={6} />
   </g>
 );
 export const S1 = say({ set: 'kitchen', expr: [[0, 'neutral'], [18, 'worried']], look: 0.6, yaw: 0.2, extra: (t) => <PipHand t={t} /> });
@@ -98,10 +98,10 @@ export const S5: React.FC<ShotProps> = ({ t }) => {
   );
 };
 export const S6: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(1000, 480, kf(t, [[0, 1.08], [50, 1.2]]))}>
+  <g transform={camT(960, 470, kf(t, [[0, 1.04], [50, 1.1]]))}>
     <Schematic t={t + 120} />
     <TableHand t={t} fold={1} strain={clamp((t - 2) / 6)} ticks={['thumb', 'index', 'pinky']} tickT={99} />
-    <Stamp x={1000} y={240} t={t - 10} text="WON'T BUDGE" size={58} />
+    <Stamp x={960} y={200} t={t - 10} text="WON'T BUDGE" size={58} />
   </g>
 );
 
@@ -154,7 +154,7 @@ export const S14: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(990, 450, kf(t, [[0, 1.2], [32, 1.3]]))}>
     <Schematic t={t + 240} />
     <Anatomy t={t} hi={1} bands={1} />
-    <SchLabel x={1010} y={380} t={t - 2} text="BANDS" size={40} color={YELLOW} />
+    <SchLabel x={1165} y={350} t={t - 2} text="BANDS" size={34} color={YELLOW} />
   </g>
 );
 export const S10: React.FC<ShotProps> = ({ t }) => (

@@ -38,13 +38,13 @@ const PipHand: React.FC<{ t: number; cold?: number; flush?: number; shake?: numb
   const col = flush > 0 ? `rgb(${255},${Math.round(lerp(235, 190, flush))},${Math.round(lerp(221, 190, flush))})` : `rgb(${Math.round(lerp(244, 214, cold))},${Math.round(lerp(235, 236, cold))},${Math.round(lerp(221, 248, cold))})`;
   const dx = Math.sin(t * 2.3) * 5 * shake;
   return (
-    <g transform={`translate(${1175 + dx} ${lerp(820, 600, easeOut(clamp(t / 10)))})`}>
+    <g transform={`translate(${1180 + dx} ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
       <rect x={-70} y={0} width={140} height={110} rx={40} fill={col} stroke={INK} strokeWidth={6} />
       {thumb ? <rect x={-20} y={-110} width={40} height={120} rx={20} fill={col} stroke={INK} strokeWidth={6} /> :
         [-52, -18, 18, 52].map((x, i) => <rect key={i} x={x - 15} y={-96 + Math.abs(x) * 0.4} width={30} height={104 - Math.abs(x) * 0.4} rx={15} fill={col} stroke={INK} strokeWidth={6} />)}
       {cold > 0.3 ? [[-52, -80], [18, -88], [52, -70]].map(([x, y], i) => <path key={i} d={`M ${x - 10} ${y} l 20 0 M ${x} ${y - 10} l 0 20 M ${x - 7} ${y - 7} l 14 14 M ${x + 7} ${y - 7} l -14 14`} stroke={ICE} strokeWidth={4} opacity={cold} />) : null}
       {flush > 0 ? <ellipse cx={0} cy={-20} rx={110} ry={120} fill={WARM} opacity={0.18 * flush} style={{ filter: `blur(10px)` }} /> : null}
-      <rect x={-70} y={100} width={140} height={120} fill="#2A2238" stroke={INK} strokeWidth={6} />
+      <rect x={-70} y={100} width={140} height={60} fill="#2A2238" stroke={INK} strokeWidth={6} />
     </g>
   );
 };
