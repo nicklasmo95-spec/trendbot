@@ -36,7 +36,7 @@ const Finger: React.FC<{ x: number; y: number; w: number; s?: number; line?: boo
 // ---------- S1 / S2: Pip looks at a wrinkly fingertip ----------
 export const S1 = say({
   set: 'kitchen', expr: [[0, 'neutral'], [30, 'worried']], look: 0.5, yaw: 0.2,
-  extra: (t) => <Finger x={1150} y={lerp(860, 480, easeOut(clamp(t / 12)))} w={clamp((t - 14) / 30)} s={0.72} />,
+  extra: (t) => <g opacity={clamp(t / 6)}><Finger x={1150} y={lerp(520, 480, easeOut(clamp(t / 12)))} w={clamp((t - 14) / 30)} s={0.72} /></g>,
 });
 export const S2 = say({
   set: 'kitchen', expr: [[0, 'shock']], look: 0.5, yaw: 0.2,
@@ -44,7 +44,7 @@ export const S2 = say({
 });
 
 // ---------- S3 / S14: the myth ----------
-export const S3 = words({ top: 'THE MYTH', lines: ['SKIN SOAKS', 'UP WATER'], colors: ['#F6EFE3', WATER], sizes: [96, 96], cross: true });
+export const S3 = words({ top: 'THE MYTH', lines: ['SKIN SOAKS', 'UP WATER'], colors: ['#F6EFE3', WATER], sizes: [86, 86], cross: true });
 export const S14 = say({ set: 'study', expr: [[0, 'smug']], look: 0, yaw: 0.05, label: 'NOPE.', color: RED, at: 2, size: 110 });
 
 // ---------- S4 / S5: nerve says shrink, the vessels shrink, the skin buckles ----------
@@ -97,7 +97,7 @@ const TwoFingers: React.FC<{ t: number; stamp?: boolean }> = ({ t, stamp }) => (
     </g>
     <SchLabel x={820} y={260} t={t - 2} text="CUT" size={34} color={BLOOD} />
     <SchLabel x={1100} y={260} t={t - 2} text="NORMAL" size={34} color={CYAN} />
-    {stamp ? <Stamp x={960} y={470} t={t - 4} text="NO WRINKLES" size={58} /> : null}
+    {stamp ? <Stamp x={820} y={450} t={t - 4} text="SMOOTH" size={50} /> : null}
   </g>
 );
 export const S7: React.FC<ShotProps> = ({ t }) => (
