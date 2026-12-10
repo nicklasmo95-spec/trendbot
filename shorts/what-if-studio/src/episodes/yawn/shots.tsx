@@ -11,11 +11,11 @@ const yawnKeys = (at: number) => [
   { f: at + 40, p: { armL: { a: 140, b: -20 }, armR: { a: 140, b: -20 }, headTilt: -10 } },
 ];
 
-export const S1 = roof({ keys: yawnKeys(0), expr: [[0, 'yawn']], zoom: [1.25, 1.15], camY: 600 });
+export const S1 = roof({ keys: yawnKeys(0), expr: [[0, 'yawn']], zoom: [1.25, 1.15], camY: 665 });
 
-export const S2 = say({ set: 'roof', expr: [[0, 'smug']], look: 0.6, label: 'YOU NEXT', at: 3 });
+export const S2 = say({ set: 'roof', expr: [[0, 'smug']], look: 0.6 });
 
-export const S3 = stat({ top: 'ONE STUDY', to: 55, suffix: '%', unit: 'YAWNED', size: 200 });
+export const S3 = stat({ top: 'ONE STUDY', to: 55, suffix: '%', unit: 'YAWNED', size: 200, dur: 7 });
 export const S4 = say({ set: 'study', expr: [[0, 'neutral'], [26, 'yawn']], label: '< 5 MIN', color: ORANGE, at: 4, look: -0.4 });
 
 // ---------- S5: the word itself ----------
@@ -104,7 +104,7 @@ const Dog: React.FC<{ x: number; y: number; s: number; yawn: number }> = ({ x, y
   </g>
 );
 export const S10 = roof({
-  x: 880, keys: yawnKeys(0), expr: [[0, 'yawn'], [36, 'happy']], scale: 0.95, zoom: [1.05, 1.1],
+  x: 880, keys: yawnKeys(0), expr: [[0, 'yawn'], [36, 'happy']], scale: 0.95, zoom: [1.05, 1.1], camY: 645,
   extra: (t) => <Dog x={1010} y={GROUND} s={0.95} yawn={t > 14 ? Math.sin(clamp((t - 14) / 30) * Math.PI) : 0} />,
 });
 

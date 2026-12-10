@@ -1,0 +1,301 @@
+{
+ "id": "RingFinger",
+ "slug": "ring-finger",
+ "topic": "Body Test 1: your ring finger gets stuck",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/01-body-test-1-ring-finger.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Your ring finger is about to get stuck. You can't stop it."
+  },
+  {
+   "beat": "line 2",
+   "text": "Put your hand flat on a table and fold your middle finger under."
+  },
+  {
+   "beat": "line 3",
+   "text": "Thumb, index, pinky: all fine. But your ring finger won't budge."
+  },
+  {
+   "beat": "line 4",
+   "text": "Your middle and ring fingers are moved by the same muscle in your forearm."
+  },
+  {
+   "beat": "line 5",
+   "text": "Small bands tie their tendons together, so the bent finger holds it down."
+  },
+  {
+   "beat": "line 6",
+   "text": "Your index finger and pinky each get a bonus muscle of their own, so they escape."
+  },
+  {
+   "beat": "line 7",
+   "text": "Now try it with your other hand, and"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Body Test 1: your ring finger gets stuck",
+   "source": "Standring S. (ed.), Gray's Anatomy, 42nd ed. (extensor digitorum, extensor indicis, extensor digiti minimi, juncturae tendinum); von Schroeder H.P. & Botte M.J. (1993) J. Hand Surgery, anatomy of the juncturae tendinum."
+  }
+ ],
+ "youtube": {
+  "title": "Body Test #1: Your Ring Finger Can't Do This #Shorts",
+  "description": "Body Test #1. Hand flat, middle finger folded under: thumb, index and pinky lift, the ring finger doesn't. The middle and ring fingers are driven by the same forearm muscle, and their tendons are linked by small bands (juncturae tendinum). Index and pinky each have an extra extensor of their own.\n\nSources: Standring S. (ed.), Gray's Anatomy, 42nd ed. (extensor digitorum, extensor indicis, extensor digiti minimi, juncturae tendinum); von Schroeder H.P. & Botte M.J. (1993) J. Hand Surgery, anatomy of the juncturae tendinum.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "body test",
+   "ring finger",
+   "hand anatomy",
+   "tendons",
+   "try this",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip looks at his hand"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "STUCK"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "hand flat on a table"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "middle finger folds under"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "thumb, index, pinky lift: ticks"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "ring finger strains: WON'T BUDGE"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "forearm: one muscle"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "SAME MUSCLE"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "bands tie the tendons"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "bands tighten"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "bent middle drags ring down"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "index and pinky light up"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "bonus muscles appear"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "they escape"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "try the other hand"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "stuck"
+  },
+  {
+   "shot": "S3",
+   "at": "Put"
+  },
+  {
+   "shot": "S4",
+   "at": "fold"
+  },
+  {
+   "shot": "S5",
+   "at": "Thumb"
+  },
+  {
+   "shot": "S6",
+   "at": "But"
+  },
+  {
+   "shot": "S7",
+   "at": "Your#2"
+  },
+  {
+   "shot": "S8",
+   "at": "same"
+  },
+  {
+   "shot": "S9",
+   "at": "Small"
+  },
+  {
+   "shot": "S14",
+   "at": "tendons"
+  },
+  {
+   "shot": "S10",
+   "at": "so"
+  },
+  {
+   "shot": "S11",
+   "at": "Your"
+  },
+  {
+   "shot": "S15",
+   "at": "bonus"
+  },
+  {
+   "shot": "S12",
+   "at": "so"
+  },
+  {
+   "shot": "S13",
+   "at": "Now"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S5+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S6+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S15+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S12+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

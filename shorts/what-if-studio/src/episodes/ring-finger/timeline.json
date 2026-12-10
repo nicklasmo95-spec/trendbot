@@ -1,0 +1,274 @@
+{
+ "slug": "ring-finger",
+ "title": " ",
+ "fps": 30,
+ "total": 818,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 41,
+   "t0": 0,
+   "t1": 41,
+   "line": "Your ring finger is about to get"
+  },
+  {
+   "shot": "S2",
+   "a": 41,
+   "b": 98,
+   "t0": 0,
+   "t1": 57,
+   "line": "stuck. You can't stop it."
+  },
+  {
+   "shot": "S3",
+   "a": 98,
+   "b": 144,
+   "t0": 0,
+   "t1": 46,
+   "line": "Put your hand flat on a table"
+  },
+  {
+   "shot": "S4",
+   "a": 144,
+   "b": 194,
+   "t0": 0,
+   "t1": 50,
+   "line": "and fold your middle finger under."
+  },
+  {
+   "shot": "S5",
+   "a": 194,
+   "b": 267,
+   "t0": 0,
+   "t1": 73,
+   "line": "Thumb, index, pinky: all fine."
+  },
+  {
+   "shot": "S6",
+   "a": 267,
+   "b": 325,
+   "t0": 0,
+   "t1": 58,
+   "line": "But your ring finger won't budge."
+  },
+  {
+   "shot": "S7",
+   "a": 325,
+   "b": 393,
+   "t0": 0,
+   "t1": 68,
+   "line": "Your middle and ring fingers are moved by"
+  },
+  {
+   "shot": "S8",
+   "a": 393,
+   "b": 444,
+   "t0": 0,
+   "t1": 51,
+   "line": "the same muscle in your forearm."
+  },
+  {
+   "shot": "S9",
+   "a": 444,
+   "b": 495,
+   "t0": 0,
+   "t1": 51,
+   "line": "Small bands tie their"
+  },
+  {
+   "shot": "S14",
+   "a": 495,
+   "b": 527,
+   "t0": 0,
+   "t1": 32,
+   "line": "tendons together,"
+  },
+  {
+   "shot": "S10",
+   "a": 527,
+   "b": 586,
+   "t0": 0,
+   "t1": 59,
+   "line": "so the bent finger holds it down."
+  },
+  {
+   "shot": "S11",
+   "a": 586,
+   "b": 657,
+   "t0": 0,
+   "t1": 71,
+   "line": "Your index finger and pinky each get a"
+  },
+  {
+   "shot": "S15",
+   "a": 657,
+   "b": 705,
+   "t0": 0,
+   "t1": 48,
+   "line": "bonus muscle of their own,"
+  },
+  {
+   "shot": "S12",
+   "a": 705,
+   "b": 739,
+   "t0": 0,
+   "t1": 34,
+   "line": "so they escape."
+  },
+  {
+   "shot": "S13",
+   "a": 739,
+   "b": 818,
+   "t0": 0,
+   "t1": 79,
+   "line": "Now try it with your other hand, and"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 41,
+   "first": 0,
+   "line": "Your ring finger is about to get",
+   "note": "Pip looks at his hand"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 57,
+   "first": 41,
+   "line": "stuck. You can't stop it.",
+   "note": "STUCK"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 46,
+   "first": 98,
+   "line": "Put your hand flat on a table",
+   "note": "hand flat on a table"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 50,
+   "first": 144,
+   "line": "and fold your middle finger under.",
+   "note": "middle finger folds under"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 73,
+   "first": 194,
+   "line": "Thumb, index, pinky: all fine.",
+   "note": "thumb, index, pinky lift: ticks"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 58,
+   "first": 267,
+   "line": "But your ring finger won't budge.",
+   "note": "ring finger strains: WON'T BUDGE"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 68,
+   "first": 325,
+   "line": "Your middle and ring fingers are moved by",
+   "note": "forearm: one muscle"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 51,
+   "first": 393,
+   "line": "the same muscle in your forearm.",
+   "note": "SAME MUSCLE"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 51,
+   "first": 444,
+   "line": "Small bands tie their",
+   "note": "bands tie the tendons"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 32,
+   "first": 495,
+   "line": "tendons together,",
+   "note": "bands tighten"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 59,
+   "first": 527,
+   "line": "so the bent finger holds it down.",
+   "note": "bent middle drags ring down"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 71,
+   "first": 586,
+   "line": "Your index finger and pinky each get a",
+   "note": "index and pinky light up"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 657,
+   "line": "bonus muscle of their own,",
+   "note": "bonus muscles appear"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 14,
+   "len": 34,
+   "first": 705,
+   "line": "so they escape.",
+   "note": "they escape"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 79,
+   "first": 739,
+   "line": "Now try it with your other hand, and",
+   "note": "try the other hand"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "ring-finger/voice.wav",
+  "sfx": "ring-finger/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3964,
+  "music": "ring-finger/music.wav",
+  "musicVol": 0.1031
+ }
+}
