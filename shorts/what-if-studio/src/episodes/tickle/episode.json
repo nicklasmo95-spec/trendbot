@@ -1,0 +1,323 @@
+{
+ "id": "Tickle",
+ "slug": "tickle",
+ "topic": "You can't tickle yourself",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-14/06-you-cannot-tickle-yourself.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Your brain cancels your own tickles before they land."
+  },
+  {
+   "beat": "line 2",
+   "text": "Your cerebellum predicts exactly how your own fingers will feel."
+  },
+  {
+   "beat": "line 3",
+   "text": "So it turns that feeling way down, almost to zero."
+  },
+  {
+   "beat": "line 4",
+   "text": "Someone else's fingers are a surprise, so you get the full tickle."
+  },
+  {
+   "beat": "line 5",
+   "text": "In 1999, scientists built a robot that tickled people with a tiny delay."
+  },
+  {
+   "beat": "line 6",
+   "text": "With just 0.2 seconds of lag, their own touch suddenly felt ticklish."
+  },
+  {
+   "beat": "line 7",
+   "text": "I tried it myself with my eyes closed. Still nothing, because"
+  }
+ ],
+ "science": [
+  {
+   "claim": "You can't tickle yourself",
+   "source": "Blakemore S.-J., Wolpert D.M. & Frith C.D. (1998) Nature Neuroscience, 'Central cancellation of self-produced tickle sensation'; Blakemore S.-J., Frith C.D. & Wolpert D.M. (1999) J. Cognitive Neuroscience, 'Spatio-temporal prediction modulates the perception of self-produced stimuli'."
+  }
+ ],
+ "youtube": {
+  "title": "Why You Can't Tickle Yourself #Shorts",
+  "description": "Your cerebellum predicts the touch of your own movements and turns the feeling down. A robot that added a small delay made self-tickles feel ticklish again.\n\nSources: Blakemore S.-J., Wolpert D.M. & Frith C.D. (1998) Nature Neuroscience, 'Central cancellation of self-produced tickle sensation'; Blakemore S.-J., Frith C.D. & Wolpert D.M. (1999) J. Cognitive Neuroscience, 'Spatio-temporal prediction modulates the perception of self-produced stimuli'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "tickle",
+   "brain",
+   "cerebellum",
+   "neuroscience",
+   "human body",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "Pip tickles his own ribs, bored face"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "CANCELLED stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "head profile, cerebellum glows"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "ghost hand predicted, real hand lands on it"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "real hand lands on the ghost: match"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "feeling meter drops"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "ALMOST ZERO"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "a stranger's hand from the edge"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "HAHA, full tickle"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "1999 count"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "tickle robot arm with foam tip"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "robot with a delay clock"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "0.2 SECONDS stat"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "robot tip touches Pip, delay clock"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "TICKLISH!"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "eyes closed, tickles self"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "NOTHING. loops to the start"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "tickles"
+  },
+  {
+   "shot": "S3",
+   "at": "Your"
+  },
+  {
+   "shot": "S4",
+   "at": "exactly"
+  },
+  {
+   "shot": "S16",
+   "at": "fingers"
+  },
+  {
+   "shot": "S5",
+   "at": "So"
+  },
+  {
+   "shot": "S6",
+   "at": "almost"
+  },
+  {
+   "shot": "S7",
+   "at": "Someone"
+  },
+  {
+   "shot": "S8",
+   "at": "so"
+  },
+  {
+   "shot": "S9",
+   "at": "In"
+  },
+  {
+   "shot": "S10",
+   "at": "robot"
+  },
+  {
+   "shot": "S11",
+   "at": "tiny"
+  },
+  {
+   "shot": "S12",
+   "at": "With"
+  },
+  {
+   "shot": "S13",
+   "at": "their"
+  },
+  {
+   "shot": "S17",
+   "at": "suddenly"
+  },
+  {
+   "shot": "S14",
+   "at": "I"
+  },
+  {
+   "shot": "S15",
+   "at": "Still"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S3+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S6+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S8+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S17+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

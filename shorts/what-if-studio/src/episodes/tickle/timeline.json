@@ -1,0 +1,308 @@
+{
+ "slug": "tickle",
+ "title": " ",
+ "fps": 30,
+ "total": 862,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 42,
+   "t0": 0,
+   "t1": 42,
+   "line": "Your brain cancels your own"
+  },
+  {
+   "shot": "S2",
+   "a": 42,
+   "b": 100,
+   "t0": 0,
+   "t1": 58,
+   "line": "tickles before they land."
+  },
+  {
+   "shot": "S3",
+   "a": 100,
+   "b": 135,
+   "t0": 0,
+   "t1": 35,
+   "line": "Your cerebellum predicts"
+  },
+  {
+   "shot": "S4",
+   "a": 135,
+   "b": 172,
+   "t0": 0,
+   "t1": 37,
+   "line": "exactly how your own"
+  },
+  {
+   "shot": "S16",
+   "a": 172,
+   "b": 216,
+   "t0": 0,
+   "t1": 44,
+   "line": "fingers will feel."
+  },
+  {
+   "shot": "S5",
+   "a": 216,
+   "b": 274,
+   "t0": 0,
+   "t1": 58,
+   "line": "So it turns that feeling way down,"
+  },
+  {
+   "shot": "S6",
+   "a": 274,
+   "b": 313,
+   "t0": 0,
+   "t1": 39,
+   "line": "almost to zero."
+  },
+  {
+   "shot": "S7",
+   "a": 313,
+   "b": 373,
+   "t0": 0,
+   "t1": 60,
+   "line": "Someone else's fingers are a surprise,"
+  },
+  {
+   "shot": "S8",
+   "a": 373,
+   "b": 430,
+   "t0": 0,
+   "t1": 57,
+   "line": "so you get the full tickle."
+  },
+  {
+   "shot": "S9",
+   "a": 430,
+   "b": 492,
+   "t0": 0,
+   "t1": 62,
+   "line": "In 1999, scientists built"
+  },
+  {
+   "shot": "S10",
+   "a": 492,
+   "b": 550,
+   "t0": 0,
+   "t1": 58,
+   "line": "a robot that tickled people with"
+  },
+  {
+   "shot": "S11",
+   "a": 550,
+   "b": 587,
+   "t0": 0,
+   "t1": 37,
+   "line": "a tiny delay."
+  },
+  {
+   "shot": "S12",
+   "a": 587,
+   "b": 664,
+   "t0": 0,
+   "t1": 77,
+   "line": "With just 0.2 seconds of lag,"
+  },
+  {
+   "shot": "S13",
+   "a": 664,
+   "b": 692,
+   "t0": 0,
+   "t1": 28,
+   "line": "their own touch"
+  },
+  {
+   "shot": "S17",
+   "a": 692,
+   "b": 743,
+   "t0": 0,
+   "t1": 51,
+   "line": "suddenly felt ticklish."
+  },
+  {
+   "shot": "S14",
+   "a": 743,
+   "b": 808,
+   "t0": 0,
+   "t1": 65,
+   "line": "I tried it myself with my eyes closed."
+  },
+  {
+   "shot": "S15",
+   "a": 808,
+   "b": 862,
+   "t0": 0,
+   "t1": 54,
+   "line": "Still nothing, because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 42,
+   "first": 0,
+   "line": "Your brain cancels your own",
+   "note": "Pip tickles his own ribs, bored face"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 58,
+   "first": 42,
+   "line": "tickles before they land.",
+   "note": "CANCELLED stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 35,
+   "first": 100,
+   "line": "Your cerebellum predicts",
+   "note": "head profile, cerebellum glows"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 37,
+   "first": 135,
+   "line": "exactly how your own",
+   "note": "ghost hand predicted, real hand lands on it"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 14,
+   "len": 44,
+   "first": 172,
+   "line": "fingers will feel.",
+   "note": "real hand lands on the ghost: match"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 58,
+   "first": 216,
+   "line": "So it turns that feeling way down,",
+   "note": "feeling meter drops"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 39,
+   "first": 274,
+   "line": "almost to zero.",
+   "note": "ALMOST ZERO"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 14,
+   "len": 60,
+   "first": 313,
+   "line": "Someone else's fingers are a surprise,",
+   "note": "a stranger's hand from the edge"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 57,
+   "first": 373,
+   "line": "so you get the full tickle.",
+   "note": "HAHA, full tickle"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 62,
+   "first": 430,
+   "line": "In 1999, scientists built",
+   "note": "1999 count"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 58,
+   "first": 492,
+   "line": "a robot that tickled people with",
+   "note": "tickle robot arm with foam tip"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 37,
+   "first": 550,
+   "line": "a tiny delay.",
+   "note": "robot with a delay clock"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 14,
+   "len": 77,
+   "first": 587,
+   "line": "With just 0.2 seconds of lag,",
+   "note": "0.2 SECONDS stat"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 14,
+   "len": 28,
+   "first": 664,
+   "line": "their own touch",
+   "note": "robot tip touches Pip, delay clock"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 14,
+   "len": 51,
+   "first": 692,
+   "line": "suddenly felt ticklish.",
+   "note": "TICKLISH!"
+  },
+  {
+   "id": "S14",
+   "size": "medium",
+   "key": 14,
+   "len": 65,
+   "first": 743,
+   "line": "I tried it myself with my eyes closed.",
+   "note": "eyes closed, tickles self"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 14,
+   "len": 54,
+   "first": 808,
+   "line": "Still nothing, because",
+   "note": "NOTHING. loops to the start"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "tickle/voice.wav",
+  "sfx": "tickle/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3873,
+  "music": "tickle/music.wav",
+  "musicVol": 0.1007
+ }
+}
