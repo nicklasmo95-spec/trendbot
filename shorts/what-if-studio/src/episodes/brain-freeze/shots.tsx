@@ -27,7 +27,7 @@ export const S1 = roof({
   ],
   extra: (t, p) => (
     <g>
-      <IceCream x={p.x + 60} y={p.y - 170} s={0.9} />
+      <IceCream x={p.x + 60} y={p.y - 130} s={0.85} />
       {t > 14 ? Array.from({ length: 8 }).map((_, i) => {
         const a = (i / 8) * Math.PI * 2;
         return <line key={i} x1={p.x + Math.cos(a) * 90} y1={p.y - 210 + Math.sin(a) * 90} x2={p.x + Math.cos(a) * 120} y2={p.y - 210 + Math.sin(a) * 120} stroke={CYAN} strokeWidth={6} strokeLinecap="round" opacity={clamp((t - 14) / 4)} />;
@@ -41,7 +41,7 @@ export const S2 = say({ set: 'roof', expr: [[0, 'oops']], glint: 0.5, glintColor
 export const S3: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 470, 1.0)}>
     <Schematic t={t} />
-    <HeadProfile t={t + 10} brain="#F6A6B8" brainFill={0.25} />
+    <HeadProfile dy={-60} neck={false} t={t + 10} brain="#F6A6B8" brainFill={0.25} />
     <PopText x={960} y={190} t={t - 2} text="NO PAIN SENSORS" size={60} color={YELLOW} />
   </g>
 );
@@ -66,19 +66,19 @@ const Artery: React.FC<{ w: number; flow?: number; t: number }> = ({ w, flow = 0
 export const S5: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 470, 1.0)}>
     <Schematic t={t + 40} />
-    <HeadProfile t={20}>
+    <HeadProfile dy={-60} neck={false} t={20}>
       <Artery w={lerp(8, 26, easeOut(clamp((t - 6) / 20)))} t={t} />
     </HeadProfile>
     <PopText x={960} y={170} t={t - 4} text="ARTERY WIDENS" size={62} color={BLOOD} />
   </g>
 );
 export const S6: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(1000, 440, kf(t, [[0, 1.15], [50, 1.25]]))}>
+  <g transform={camT(960, 470, kf(t, [[0, 1.0], [50, 1.06]]))}>
     <Schematic t={t + 70} />
-    <HeadProfile t={20}>
+    <HeadProfile dy={-60} neck={false} t={20}>
       <Artery w={26} flow={1} t={t} />
     </HeadProfile>
-    <PopText x={960} y={200} t={t - 2} text="BLOOD FLOODS IN" size={54} color={BLOOD} />
+    <PopText x={960} y={170} t={t - 2} text="BLOOD FLOODS IN" size={60} color={BLOOD} />
   </g>
 );
 export const S7: React.FC<ShotProps> = ({ t }) => {
@@ -86,7 +86,7 @@ export const S7: React.FC<ShotProps> = ({ t }) => {
   return (
     <g transform={camT(960, 470, 1.0)}>
       <Schematic t={t + 100} />
-      <HeadProfile t={20}>
+      <HeadProfile dy={-60} neck={false} t={20}>
         <Artery w={26} flow={0.6} t={t} />
         {Array.from({ length: 6 }).map((_, i) => (
           <path key={i} d={`M ${1040 + (i % 3) * 30} ${360 + i * 40} q 40 -20 70 ${10 - i * 6}`} stroke={ORANGE} strokeWidth={6} fill="none" strokeLinecap="round" opacity={on * (0.6 + 0.4 * Math.sin(t / 3 + i))} style={{ filter: `drop-shadow(0 0 10px ${SCH.glow})` }} />
@@ -123,7 +123,7 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
   );
 };
 
-export const S11 = words({ lines: ['THE FIX'], colors: [YELLOW], sizes: [150] });
+export const S11 = words({ lines: ['THE FIX'], colors: [YELLOW], sizes: [124] });
 export const S12 = say({
   set: 'kitchen', expr: [[0, 'smug']], look: 0, yaw: 0.05, label: 'TONGUE UP', color: ORANGE, at: 2, size: 92,
   extra: (t) => (
