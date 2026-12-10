@@ -38,7 +38,7 @@ const PipHand: React.FC<{ t: number; cold?: number; flush?: number; shake?: numb
   const col = flush > 0 ? `rgb(${255},${Math.round(lerp(235, 190, flush))},${Math.round(lerp(221, 190, flush))})` : `rgb(${Math.round(lerp(244, 214, cold))},${Math.round(lerp(235, 236, cold))},${Math.round(lerp(221, 248, cold))})`;
   const dx = Math.sin(t * 2.3) * 5 * shake;
   return (
-    <g transform={`translate(${1180 + dx} ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
+    <g transform={`translate(${1140 + dx} ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
       <rect x={-70} y={0} width={140} height={110} rx={40} fill={col} stroke={INK} strokeWidth={6} />
       {thumb ? <rect x={-20} y={-110} width={40} height={120} rx={20} fill={col} stroke={INK} strokeWidth={6} /> :
         [-52, -18, 18, 52].map((x, i) => <rect key={i} x={x - 15} y={-96 + Math.abs(x) * 0.4} width={30} height={104 - Math.abs(x) * 0.4} rx={15} fill={col} stroke={INK} strokeWidth={6} />)}
@@ -62,7 +62,7 @@ export const S2 = say({
 
 // ---------- the body heat map ----------
 const Body: React.FC<{ t: number; core?: number; tips?: number; organs?: number; loop?: number }> = ({ t, core = 1, tips = 0, organs = 0, loop = 0 }) => (
-  <g>
+  <g transform="translate(960 200) scale(0.78) translate(-960 -200)">
     <defs>
       <radialGradient id="ch-core" cx="50%" cy="45%" r="55%">
         <stop offset="0%" stopColor={WARM} stopOpacity={0.9 * core} />
@@ -88,22 +88,22 @@ export const S3: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 480, kf(t, [[0, 1.0], [60, 1.05]]))}>
     <Schematic t={t} />
     <Body t={t} core={clamp((t - 2) / 10)} />
-    <PopText x={960} y={480} t={t - 8} text="37°" size={96} color="#FFFFFF" />
-    <SchLabel x={960} y={150} t={t - 2} text="YOUR CORE" size={44} color={WARM} />
+    <PopText x={960} y={418} t={t - 8} text="37°C" size={84} color="#FFFFFF" />
+    <SchLabel x={960} y={120} t={t - 2} text="YOUR CORE" size={44} color={WARM} />
   </g>
 );
 export const S4: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(1080, 500, kf(t, [[0, 1.1], [36, 1.2]]))}>
+  <g transform={camT(960, 470, kf(t, [[0, 1.0], [36, 1.05]]))}>
     <Schematic t={t + 40} />
     <Body t={t} tips={clamp((t - 2) / 10)} />
-    <SchLabel x={1150} y={690} t={t - 4} text="FINGERTIPS" size={36} color={ICE} />
+    <SchLabel x={1108} y={585} t={t - 4} text="FINGERTIPS" size={36} color={ICE} />
   </g>
 );
 /** A thermometer whose reading falls from 37 to below 15. */
 export const S14: React.FC<ShotProps> = ({ t }) => {
   const k = easeOut(clamp((t - 2) / 22));
   const v = lerp(37, 14, k);
-  const top = 220, bot = 620, H = bot - top;
+  const top = 150, bot = 530, H = bot - top;
   const lvl = bot - H * (v / 40);
   return (
     <g transform={camT(960, 470, 1.0)}>
@@ -111,8 +111,8 @@ export const S14: React.FC<ShotProps> = ({ t }) => {
       <rect x={900} y={top} width={60} height={H} rx={30} fill="none" stroke={SCH.line} strokeWidth={6} />
       <circle cx={930} cy={bot + 40} r={50} fill={k > 0.6 ? ICE : WARM} />
       <rect x={914} y={lvl} width={32} height={bot - lvl + 20} fill={k > 0.6 ? ICE : WARM} />
-      <text x={1010} y={lvl + 20} fontFamily={FONT.title} fontWeight={800} fontSize={76} fill={k > 0.6 ? ICE : WARM}>{k > 0.97 ? '<15°' : `${Math.round(v)}°`}</text>
-      <SchLabel x={960} y={170} t={t} text="YOUR FINGERTIPS" size={40} color={ICE} />
+      <text x={1010} y={lvl + 20} fontFamily={FONT.title} fontWeight={800} fontSize={76} fill={k > 0.6 ? ICE : WARM}>{k > 0.97 ? '<15°C' : `${Math.round(v)}°C`}</text>
+      <SchLabel x={960} y={100} t={t} text="YOUR FINGERTIPS" size={40} color={ICE} />
     </g>
   );
 };
@@ -147,7 +147,7 @@ export const S6: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 480, kf(t, [[0, 1.0], [60, 1.06]]))}>
     <Schematic t={t + 160} />
     <Body t={t} tips={1} loop={clamp((t - 2) / 8)} />
-    <PopText x={960} y={150} t={t - 6} text="WARM BLOOD STAYS IN" size={46} color={WARM} />
+    <PopText x={960} y={120} t={t - 6} text="WARM BLOOD STAYS IN" size={46} color={WARM} />
   </g>
 );
 
@@ -161,9 +161,9 @@ export const S8: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 420, kf(t, [[0, 1.0], [60, 1.08]]))}>
     <Schematic t={t + 200} />
     <Body t={t} tips={1} organs={clamp((t - 2) / 8)} />
-    <SchLabel x={1080} y={210} t={t - 6} text="BRAIN" size={36} color={WARM} anchor="start" />
-    <SchLabel x={960} y={540} t={t - 10} text="HEART" size={34} color={BLOOD} />
-    <PopText x={960} y={130} t={t - 14} text="STAY WARM" size={70} color={WARM} />
+    <SchLabel x={1054} y={208} t={t - 6} text="BRAIN" size={36} color={WARM} anchor="start" />
+    <SchLabel x={960} y={465} t={t - 10} text="HEART" size={34} color={BLOOD} />
+    <PopText x={960} y={110} t={t - 14} text="STAY WARM" size={70} color={WARM} />
   </g>
 );
 

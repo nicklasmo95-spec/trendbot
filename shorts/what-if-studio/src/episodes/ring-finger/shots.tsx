@@ -57,7 +57,7 @@ const TableHand: React.FC<{ t: number; fold: number; lift?: Partial<Record<F, nu
 
 // ---------- S1 / S2: Pip and his hand ----------
 const PipHand: React.FC<{ t: number; ring?: number }> = ({ t, ring = 0 }) => (
-  <g transform={`translate(1180 ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
+  <g transform={`translate(1140 ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
     <rect x={-70} y={0} width={140} height={110} rx={40} fill={SKIN} stroke={INK} strokeWidth={6} />
     {[-52, -18, 18, 52].map((x, i) => (
       <rect key={i} x={x - 15} y={i === 2 ? -80 - ring : -96 + Math.abs(x) * 0.4} width={30} height={i === 2 ? 90 + ring : 104 - Math.abs(x) * 0.4} rx={15}
