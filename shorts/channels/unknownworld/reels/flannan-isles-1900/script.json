@@ -1,0 +1,118 @@
+{
+  "title": "Three lighthouse keepers vanished in 1900",
+  "slug": "flannan-isles-1900",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Lighthouse Keepers Who Vanished in 1900 #Shorts",
+    "description": "In December 1900 the three keepers of the Flannan Isles lighthouse on Eilean Mor, Outer Hebrides (James Ducat, Thomas Marshall and Donald MacArthur) disappeared. The relief vessel Hesperus arrived on 26 December; relief keeper Joseph Moore found the gate and door closed and the clock stopped. Two sets of oilskins were missing; MacArthur's was left behind. Superintendent Robert Muirhead found storm damage at the west landing, including a box of ropes lost from a crevice about 110 ft (33 m) above sea level, and concluded the men were swept away by an unusually large sea.\n\nSources: Robert Muirhead, report to the Northern Lighthouse Board, 8 January 1901; Northern Lighthouse Board, 'Flannan Isles' history page.\n\n#Shorts #history #mysteries #unsolved #lighthouse",
+    "tags": [
+      "Shorts",
+      "Flannan Isles",
+      "lighthouse mystery",
+      "1900",
+      "Eilean Mor",
+      "unsolved mysteries",
+      "Scotland"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "1900: three lighthouse keepers",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-1900"
+      },
+      "keywords": [
+        "1900",
+        "keepers"
+      ]
+    },
+    {
+      "text": "vanished from a tiny Scottish island.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-island"
+      },
+      "keywords": [
+        "vanished",
+        "island"
+      ]
+    },
+    {
+      "text": "On December 26th, a relief boat reached Eilean Mor in the Flannan Isles.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "relief-boat"
+      },
+      "keywords": [
+        "eilean",
+        "flannan"
+      ]
+    },
+    {
+      "text": "Nobody came down to meet it.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "nobody"
+      },
+      "keywords": [
+        "nobody"
+      ]
+    },
+    {
+      "text": "The gate and the door were shut. The clock had stopped.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "inside"
+      },
+      "keywords": [
+        "clock",
+        "stopped"
+      ]
+    },
+    {
+      "text": "Two oilskin coats were gone. The third was still on its hook.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "coats"
+      },
+      "keywords": [
+        "coats",
+        "third"
+      ]
+    },
+    {
+      "text": "33 metres up the cliff, a box of ropes was torn away.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "cliff"
+      },
+      "keywords": [
+        "ropes"
+      ]
+    },
+    {
+      "text": "The official report blamed one giant wave.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "wave"
+      },
+      "keywords": [
+        "wave"
+      ]
+    },
+    {
+      "text": "I still wonder why the third man ran out without his coat that winter of",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "coat"
+      ]
+    }
+  ]
+}

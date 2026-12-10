@@ -342,8 +342,8 @@ function drawQMark(ctx, x, y, s, t = 0, mood = 'calm', o = {}) {
   ctx.restore();
   ctx.restore();
 }
-// corner cameo: Mr. Question peeks in from the bottom-right corner (keep clear of the caption band y 1250-1420)
-function qCameo(ctx, t, k, mood = 'calm', side = 1) {
-  if (k <= 0) return; const e = backOut(clamp(k)), x = side > 0 ? 1080 - 150 : 150;
-  ctx.save(); ctx.translate(0, (1 - e) * 400); drawQMark(ctx, x, 1250, 300, t, mood, { flip: side < 0, shadow: false }); ctx.restore();
+// corner cameo: Mr. Question peeks in from the bottom-LEFT corner by default (the right edge holds YouTube's buttons; feet sit on the caption band y 1250)
+function qCameo(ctx, t, k, mood = 'calm', side = -1) {
+  if (k <= 0) return; const e = backOut(clamp(k)), x = side > 0 ? 1080 - 190 : 170;
+  ctx.save(); ctx.translate(0, (1 - e) * 400); drawQMark(ctx, x, 1250, 300, t, mood, { shadow: false }); ctx.restore();
 }

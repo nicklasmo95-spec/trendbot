@@ -14,10 +14,10 @@ window.sheet = () => { cv.width = 2160; cv.height = 2400; bg(2160, 2400);
   ['warm', 'grave', 'wow', 'smug', 'scared'].forEach((m, i) => { drawProfessor(ctx, { x: 1180 + i * 215, y: 1750, s: 330, t: i, mood: m }); text(ctx, m.toUpperCase(), 1180 + i * 215, 1810, 30, '#d4a03a', null); });
   // in-video mock: professor narrates, Mr. Question cameo
   ctx.save(); ctx.translate(380, 1880); ctx.scale(.25, .25); rrect(ctx, 0, 0, 1080, 1920, 40); ctx.clip(); nightSky(ctx); drawMoon(ctx, 820, 300, 90);
-  ctx.fillStyle = '#2b3a2a'; ctx.fillRect(0, 1250, 1080, 700); drawProfessor(ctx, { x: 420, y: 1240, s: 560, mood: 'grave', props: 'candle', t: 1 }); qCameo(ctx, 1, 1, 'suspicious');
+  ctx.fillStyle = '#2b3a2a'; ctx.fillRect(0, 1250, 1080, 700); drawProfessor(ctx, { x: 420, y: 1240, s: 560, mood: 'grave', props: 'candle', t: 1 }); qCameo(ctx, 1, 1, 'suspicious', 1);
   text(ctx, 'in 1872 a ship', 540, 1340, 70, '#fff', INK, 12); ctx.restore();
   ctx.save(); ctx.translate(1320, 1880); ctx.scale(.25, .25); rrect(ctx, 0, 0, 1080, 1920, 40); ctx.clip(); drawSky(ctx, '#3ea6ee', '#c9ecfb'); ctx.fillStyle = '#7fb069'; ctx.fillRect(0, 1250, 1080, 700);
-  drawProfessor(ctx, { x: 420, y: 1240, s: 560, mood: 'wow', props: 'book', t: 1 }); qCameo(ctx, 2, 1, 'wow'); text(ctx, '1,746 people', 540, 1340, 70, '#fff', INK, 12); ctx.restore();
+  drawProfessor(ctx, { x: 420, y: 1240, s: 560, mood: 'wow', props: 'book', t: 1 }); qCameo(ctx, 2, 1, 'wow', 1); text(ctx, '1,746 people', 540, 1340, 70, '#fff', INK, 12); ctx.restore();
   text(ctx, 'Sådan ser de ud i en video', 1080, 2380 - 0, 34, '#aaa', null);
 };
 window.avatar = () => { cv.width = 800; cv.height = 800; const g = ctx.createRadialGradient(400, 380, 60, 400, 400, 560); g.addColorStop(0, '#2f3a63'); g.addColorStop(1, '#0e1222'); ctx.fillStyle = g; ctx.fillRect(0, 0, 800, 800);
@@ -31,7 +31,7 @@ window.banner = () => { cv.width = 2560; cv.height = 1440; bg(2560, 1440, NAVY, 
 window.anim = (t) => { cv.width = 1080; cv.height = 1920; nightSky(ctx); drawMoon(ctx, 820, 300, 90); ctx.fillStyle = '#26304a'; ctx.fillRect(0, 1250, 1080, 700);
   const mood = t < 1.5 ? 'warm' : t < 3 ? 'grave' : t < 4.2 ? 'wow' : 'smug';
   drawProfessor(ctx, { x: 420, y: 1240, s: 620, t, mood, props: 'candle', bob: Math.sin(t * 2.4) * .006 });
-  qCameo(ctx, t, (t - 2.2) / .4, t < 4 ? 'suspicious' : 'wow');
+  qCameo(ctx, t, (t - 2.2) / .4, t < 4 ? 'suspicious' : 'wow', 1);
   text(ctx, 'PROFESSOR DUST + MR. QUESTION', 540, 1560, 56, '#fff', INK, 10); };
 window.ready = document.fonts.load('700 40px Poppins').then(() => true);
 </script></body></html>
