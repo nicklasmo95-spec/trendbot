@@ -1,3 +1,5 @@
+import { taller } from './taller';
+import { goosebumps } from './goosebumps';
 import { yawn } from './yawn';
 import { sneeze } from './sneeze';
 // The registry: add each new episode here (one import, one entry).
@@ -7,4 +9,4 @@ import { painOff } from './pain-off';
 import { noSleep } from './no-sleep';
 import { totalRecall } from './total-recall';
 
-export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn];
+export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller];

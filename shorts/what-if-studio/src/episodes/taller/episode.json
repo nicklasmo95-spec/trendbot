@@ -1,0 +1,333 @@
+{
+ "id": "Taller",
+ "slug": "taller",
+ "topic": "You're 1 cm taller every morning",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-14/04-you-are-taller-every-morning.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "You're 1 centimeter taller every morning. Where does it go?"
+  },
+  {
+   "beat": "line 2",
+   "text": "Your spine has 23 discs filled with water, stacked between the bones."
+  },
+  {
+   "beat": "line 3",
+   "text": "All day, gravity squeezes water out of them, and you slowly shrink."
+  },
+  {
+   "beat": "line 4",
+   "text": "At night, lying flat, they soak it back up."
+  },
+  {
+   "beat": "line 5",
+   "text": "Astronauts with no gravity grow up to 3% taller in space."
+  },
+  {
+   "beat": "line 6",
+   "text": "That can be 5 centimeters, enough to make spacesuits tight."
+  },
+  {
+   "beat": "line 7",
+   "text": "I always measure my height before breakfast, so in any height contest, remember that"
+  }
+ ],
+ "science": [
+  {
+   "claim": "You're 1 cm taller every morning",
+   "source": "Reilly T. et al. (1984) Ergonomics, diurnal variation in stature; NASA, 'Astronauts grow taller in space' (Human Research Program); Sayson J.V. et al. (2013) Spine, spinal elongation in microgravity."
+  }
+ ],
+ "youtube": {
+  "title": "You're 1 cm Taller Every Morning. Where Does It Go? #Shorts",
+  "description": "The 23 discs in your spine lose fluid under gravity during the day and soak it back up at night. In space, astronauts grow up to 3% taller.\n\nSources: Reilly T. et al. (1984) Ergonomics, diurnal variation in stature; NASA, 'Astronauts grow taller in space' (Human Research Program); Sayson J.V. et al. (2013) Spine, spinal elongation in microgravity.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "height",
+   "spine",
+   "astronauts",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "rooftop morning",
+   "key": 14,
+   "note": "Pip by a height mark, +1 cm"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "where does it go?"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "the spine, discs between bones"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "23 discs"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "spine discs glow"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "gravity squeezes the discs"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "water squeezed out"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "Pip shrinks"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "asleep"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "discs refill"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "set": "space",
+   "key": 14,
+   "note": "Pip floats in space"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "3% taller"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "in space"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "5 cm"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "spacesuit tight"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "set": "rooftop morning",
+   "key": 14,
+   "note": "measures himself before breakfast"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "height contest winner"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "winner"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "Where"
+  },
+  {
+   "shot": "S3",
+   "at": "Your"
+  },
+  {
+   "shot": "S4",
+   "at": "23"
+  },
+  {
+   "shot": "S15",
+   "at": "stacked"
+  },
+  {
+   "shot": "S5",
+   "at": "All"
+  },
+  {
+   "shot": "S16",
+   "at": "out"
+  },
+  {
+   "shot": "S6",
+   "at": "and"
+  },
+  {
+   "shot": "S7",
+   "at": "At"
+  },
+  {
+   "shot": "S8",
+   "at": "they"
+  },
+  {
+   "shot": "S9",
+   "at": "Astronauts"
+  },
+  {
+   "shot": "S10",
+   "at": "grow"
+  },
+  {
+   "shot": "S17",
+   "at": "in"
+  },
+  {
+   "shot": "S11",
+   "at": "That"
+  },
+  {
+   "shot": "S12",
+   "at": "enough"
+  },
+  {
+   "shot": "S13",
+   "at": "I"
+  },
+  {
+   "shot": "S14",
+   "at": "so"
+  },
+  {
+   "shot": "S18",
+   "at": "remember"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S4+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S8+2",
+    "sparkle",
+    0.12
+   ],
+   [
+    "S12+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

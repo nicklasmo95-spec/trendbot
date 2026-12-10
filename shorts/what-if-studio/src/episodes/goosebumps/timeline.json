@@ -1,0 +1,274 @@
+{
+ "slug": "goosebumps",
+ "title": " ",
+ "fps": 30,
+ "total": 814,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 48,
+   "t0": 0,
+   "t1": 48,
+   "line": "Goosebumps are your body trying"
+  },
+  {
+   "shot": "S2",
+   "a": 48,
+   "b": 93,
+   "t0": 0,
+   "t1": 45,
+   "line": "to puff up fur you lost."
+  },
+  {
+   "shot": "S3",
+   "a": 93,
+   "b": 151,
+   "t0": 0,
+   "t1": 58,
+   "line": "Almost every hair on your skin has"
+  },
+  {
+   "shot": "S4",
+   "a": 151,
+   "b": 219,
+   "t0": 0,
+   "t1": 68,
+   "line": "a tiny muscle attached at its root."
+  },
+  {
+   "shot": "S5",
+   "a": 219,
+   "b": 266,
+   "t0": 0,
+   "t1": 47,
+   "line": "When you're cold or scared,"
+  },
+  {
+   "shot": "S6",
+   "a": 266,
+   "b": 348,
+   "t0": 0,
+   "t1": 82,
+   "line": "those muscles contract and the hairs stand up."
+  },
+  {
+   "shot": "S7",
+   "a": 348,
+   "b": 421,
+   "t0": 0,
+   "t1": 73,
+   "line": "For a furry animal, that traps warm air"
+  },
+  {
+   "shot": "S8",
+   "a": 421,
+   "b": 457,
+   "t0": 0,
+   "t1": 36,
+   "line": "and makes it look bigger."
+  },
+  {
+   "shot": "S9",
+   "a": 457,
+   "b": 502,
+   "t0": 0,
+   "t1": 45,
+   "line": "On you, it just makes bumps."
+  },
+  {
+   "shot": "S10",
+   "a": 502,
+   "b": 563,
+   "t0": 0,
+   "t1": 61,
+   "line": "But in 2020, Harvard researchers"
+  },
+  {
+   "shot": "S14",
+   "a": 563,
+   "b": 610,
+   "t0": 0,
+   "t1": 47,
+   "line": "found the same system also"
+  },
+  {
+   "shot": "S11",
+   "a": 610,
+   "b": 678,
+   "t0": 0,
+   "t1": 68,
+   "line": "wakes up hair stem cells in mice."
+  },
+  {
+   "shot": "S12",
+   "a": 678,
+   "b": 724,
+   "t0": 0,
+   "t1": 46,
+   "line": "Music can trigger it too."
+  },
+  {
+   "shot": "S13",
+   "a": 724,
+   "b": 747,
+   "t0": 0,
+   "t1": 23,
+   "line": "I get them every time"
+  },
+  {
+   "shot": "S15",
+   "a": 747,
+   "b": 814,
+   "t0": 0,
+   "t1": 67,
+   "line": "a chorus hits, because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 48,
+   "first": 0,
+   "line": "Goosebumps are your body trying",
+   "note": "Pip shivers, hairs stand up"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 45,
+   "first": 48,
+   "line": "to puff up fur you lost.",
+   "note": "PUFF"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 58,
+   "first": 93,
+   "line": "Almost every hair on your skin has",
+   "note": "skin: a hair in its follicle"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 68,
+   "first": 151,
+   "line": "a tiny muscle attached at its root.",
+   "note": "the tiny muscle lights up"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 14,
+   "len": 47,
+   "first": 219,
+   "line": "When you're cold or scared,",
+   "note": "cold or scared"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 82,
+   "first": 266,
+   "line": "those muscles contract and the hairs stand up.",
+   "note": "muscle contracts, hair stands"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 73,
+   "first": 348,
+   "line": "For a furry animal, that traps warm air",
+   "note": "a furry animal puffs up"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 421,
+   "line": "and makes it look bigger.",
+   "note": "bigger"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 14,
+   "len": 45,
+   "first": 457,
+   "line": "On you, it just makes bumps.",
+   "note": "just bumps"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 61,
+   "first": 502,
+   "line": "But in 2020, Harvard researchers",
+   "note": "Harvard 2020"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 14,
+   "len": 47,
+   "first": 563,
+   "line": "found the same system also",
+   "note": "same system"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 68,
+   "first": 610,
+   "line": "wakes up hair stem cells in mice.",
+   "note": "stem cells wake up"
+  },
+  {
+   "id": "S12",
+   "size": "medium",
+   "key": 14,
+   "len": 46,
+   "first": 678,
+   "line": "Music can trigger it too.",
+   "note": "headphones, music notes"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 23,
+   "first": 724,
+   "line": "I get them every time",
+   "note": "the chorus hits"
+  },
+  {
+   "id": "S15",
+   "size": "medium",
+   "key": 14,
+   "len": 67,
+   "first": 747,
+   "line": "a chorus hits, because",
+   "note": "chorus hits, arms up"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.3148,
+  "musicVol": 0.1007,
+  "voice": "goosebumps/voice.wav",
+  "sfx": "goosebumps/sfx.wav",
+  "music": "goosebumps/music.wav"
+ }
+}

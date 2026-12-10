@@ -1,0 +1,325 @@
+{
+ "slug": "taller",
+ "title": " ",
+ "fps": 30,
+ "total": 877,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 73,
+   "t0": 0,
+   "t1": 73,
+   "line": "You're 1 centimeter taller every morning."
+  },
+  {
+   "shot": "S2",
+   "a": 73,
+   "b": 99,
+   "t0": 0,
+   "t1": 26,
+   "line": "Where does it go?"
+  },
+  {
+   "shot": "S3",
+   "a": 99,
+   "b": 117,
+   "t0": 0,
+   "t1": 18,
+   "line": "Your spine has"
+  },
+  {
+   "shot": "S4",
+   "a": 117,
+   "b": 191,
+   "t0": 0,
+   "t1": 74,
+   "line": "23 discs filled with water,"
+  },
+  {
+   "shot": "S15",
+   "a": 191,
+   "b": 239,
+   "t0": 0,
+   "t1": 48,
+   "line": "stacked between the bones."
+  },
+  {
+   "shot": "S5",
+   "a": 239,
+   "b": 310,
+   "t0": 0,
+   "t1": 71,
+   "line": "All day, gravity squeezes water"
+  },
+  {
+   "shot": "S16",
+   "a": 310,
+   "b": 334,
+   "t0": 0,
+   "t1": 24,
+   "line": "out of them,"
+  },
+  {
+   "shot": "S6",
+   "a": 334,
+   "b": 377,
+   "t0": 0,
+   "t1": 43,
+   "line": "and you slowly shrink."
+  },
+  {
+   "shot": "S7",
+   "a": 377,
+   "b": 421,
+   "t0": 0,
+   "t1": 44,
+   "line": "At night, lying flat,"
+  },
+  {
+   "shot": "S8",
+   "a": 421,
+   "b": 457,
+   "t0": 0,
+   "t1": 36,
+   "line": "they soak it back up."
+  },
+  {
+   "shot": "S9",
+   "a": 457,
+   "b": 508,
+   "t0": 0,
+   "t1": 51,
+   "line": "Astronauts with no gravity"
+  },
+  {
+   "shot": "S10",
+   "a": 508,
+   "b": 568,
+   "t0": 0,
+   "t1": 60,
+   "line": "grow up to 3% taller"
+  },
+  {
+   "shot": "S17",
+   "a": 568,
+   "b": 601,
+   "t0": 0,
+   "t1": 33,
+   "line": "in space."
+  },
+  {
+   "shot": "S11",
+   "a": 601,
+   "b": 647,
+   "t0": 0,
+   "t1": 46,
+   "line": "That can be 5 centimeters,"
+  },
+  {
+   "shot": "S12",
+   "a": 647,
+   "b": 710,
+   "t0": 0,
+   "t1": 63,
+   "line": "enough to make spacesuits tight."
+  },
+  {
+   "shot": "S13",
+   "a": 710,
+   "b": 784,
+   "t0": 0,
+   "t1": 74,
+   "line": "I always measure my height before breakfast,"
+  },
+  {
+   "shot": "S14",
+   "a": 784,
+   "b": 835,
+   "t0": 0,
+   "t1": 51,
+   "line": "so in any height contest,"
+  },
+  {
+   "shot": "S18",
+   "a": 835,
+   "b": 877,
+   "t0": 0,
+   "t1": 42,
+   "line": "remember that"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 73,
+   "first": 0,
+   "line": "You're 1 centimeter taller every morning.",
+   "note": "Pip by a height mark, +1 cm"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 26,
+   "first": 73,
+   "line": "Where does it go?",
+   "note": "where does it go?"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 18,
+   "first": 99,
+   "line": "Your spine has",
+   "note": "the spine, discs between bones"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 74,
+   "first": 117,
+   "line": "23 discs filled with water,",
+   "note": "23 discs"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 191,
+   "line": "stacked between the bones.",
+   "note": "spine discs glow"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 71,
+   "first": 239,
+   "line": "All day, gravity squeezes water",
+   "note": "gravity squeezes the discs"
+  },
+  {
+   "id": "S16",
+   "size": "close-up",
+   "key": 14,
+   "len": 24,
+   "first": 310,
+   "line": "out of them,",
+   "note": "water squeezed out"
+  },
+  {
+   "id": "S6",
+   "size": "medium",
+   "key": 14,
+   "len": 43,
+   "first": 334,
+   "line": "and you slowly shrink.",
+   "note": "Pip shrinks"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 14,
+   "len": 44,
+   "first": 377,
+   "line": "At night, lying flat,",
+   "note": "asleep"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 421,
+   "line": "they soak it back up.",
+   "note": "discs refill"
+  },
+  {
+   "id": "S9",
+   "size": "wide",
+   "key": 14,
+   "len": 51,
+   "first": 457,
+   "line": "Astronauts with no gravity",
+   "note": "Pip floats in space"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 60,
+   "first": 508,
+   "line": "grow up to 3% taller",
+   "note": "3% taller"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 14,
+   "len": 33,
+   "first": 568,
+   "line": "in space.",
+   "note": "in space"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 46,
+   "first": 601,
+   "line": "That can be 5 centimeters,",
+   "note": "5 cm"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 63,
+   "first": 647,
+   "line": "enough to make spacesuits tight.",
+   "note": "spacesuit tight"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 14,
+   "len": 74,
+   "first": 710,
+   "line": "I always measure my height before breakfast,",
+   "note": "measures himself before breakfast"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 14,
+   "len": 51,
+   "first": 784,
+   "line": "so in any height contest,",
+   "note": "height contest winner"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "key": 14,
+   "len": 42,
+   "first": 835,
+   "line": "remember that",
+   "note": "winner"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "taller/voice.wav",
+  "sfx": "taller/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3259,
+  "music": "taller/music.wav",
+  "musicVol": 0.0951
+ }
+}

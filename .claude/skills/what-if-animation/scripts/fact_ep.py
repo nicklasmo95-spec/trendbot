@@ -21,10 +21,10 @@ clips = {}
 for f in (STUDIO / 'src' / 'episodes').glob('*/episode.json'):
     clips.update(json.load(open(f)).get('sound', {}).get('clips', {}))
 
-events = [["S1", "roof_wind", 0.06, "onset"]]
+events = [["S1", "roof_wind", 0.04, "onset"]]
 for e in plan['edit']:
     if e.get('sfx'):
-        name, gain = (e['sfx'], 0.2) if isinstance(e['sfx'], str) else e['sfx']
+        name, gain = (e["sfx"], 0.12) if isinstance(e['sfx'], str) else e['sfx']
         events.append([f"{e['shot']}+{e.get('sfx_at', 2)}", name, gain] + (["peak"] if name in ('title_boom',) else []))
 used = sorted({ev[1] for ev in events} | {'music'})
 
@@ -41,7 +41,7 @@ ep = {
     'edit': [{'shot': e['shot'], 'at': e['at']} for e in plan['edit']],
     'fx': plan.get('fx', []),
     'tail': 0.6,
-    'sound': {'clips': {k: clips[k] for k in used}, 'events': events, 'music': {'clip': 'music'}, 'levels': {'sfx_lu': -5, 'music_lu': -13}},
+    'sound': {'clips': {k: clips[k] for k in used}, 'events': events, 'music': {'clip': 'music'}, 'levels': {'sfx_lu': -7, 'music_lu': -13}},
 }
 d = STUDIO / 'src' / 'episodes' / slug
 d.mkdir(parents=True, exist_ok=True)
