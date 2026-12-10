@@ -57,7 +57,7 @@ const TableHand: React.FC<{ t: number; fold: number; lift?: Partial<Record<F, nu
 
 // ---------- S1 / S2: Pip and his hand ----------
 const PipHand: React.FC<{ t: number; ring?: number }> = ({ t, ring = 0 }) => (
-  <g transform={`translate(1175 ${lerp(940, 720, easeOut(clamp(t / 10)))})`}>
+  <g transform={`translate(1175 ${lerp(820, 600, easeOut(clamp(t / 10)))})`}>
     <rect x={-70} y={0} width={140} height={110} rx={40} fill={SKIN} stroke={INK} strokeWidth={6} />
     {[-52, -18, 18, 52].map((x, i) => (
       <rect key={i} x={x - 15} y={i === 2 ? -80 - ring : -96 + Math.abs(x) * 0.4} width={30} height={i === 2 ? 90 + ring : 104 - Math.abs(x) * 0.4} rx={15}
@@ -108,7 +108,7 @@ export const S6: React.FC<ShotProps> = ({ t }) => (
 // ---------- S7 - S15: under the skin, fingers up, tendons to the forearm ----------
 const TX: Record<Exclude<F, 'thumb'>, number> = { index: 820, middle: 920, ring: 1020, pinky: 1110 };
 const Anatomy: React.FC<{ t: number; hi?: number; bands?: number; pull?: number; bonus?: number; free?: number }> = ({ t, hi = 0, bands = 0, pull = 0, bonus = 0, free = 0 }) => (
-  <g>
+  <g transform="translate(960 160) scale(0.74) translate(-960 -190)">
     <path d="M 760 640 C 760 700 800 760 820 820 L 1110 820 C 1130 760 1170 700 1170 640" fill="none" stroke={SCH.dim} strokeWidth={4} />
     <ellipse cx={965} cy={700} rx={120} ry={62} fill={ORANGE} fillOpacity={0.25 + 0.4 * hi} stroke={ORANGE} strokeWidth={5} style={{ filter: hi ? `drop-shadow(0 0 ${16 * hi}px ${ORANGE})` : undefined }} />
     {(Object.keys(TX) as (keyof typeof TX)[]).map((f) => {

@@ -126,7 +126,7 @@ export const S8 = say({ set: 'study', expr: [[0, 'shock']], look: 0.5, yaw: 0.15
 
 // ---------- S9, S10, S17: the brain links same-side limbs ----------
 const Body: React.FC<{ t: number; hi: number; arrows?: number; handDir?: number; footDir?: number }> = ({ t, hi, arrows = 0, handDir = 1, footDir = 1 }) => (
-  <g>
+  <g transform="translate(960 170) scale(0.75) translate(-960 -170)">
     <circle cx={960} cy={230} r={60} fill="none" stroke={SCH.line} strokeWidth={5} />
     <path d="M 935 225 c 0 -30 50 -30 50 0" stroke={YELLOW} strokeWidth={5} fill="none" opacity={0.4 + 0.6 * hi} />
     <rect x={890} y={300} width={140} height={250} rx={50} fill="none" stroke={SCH.line} strokeWidth={5} />

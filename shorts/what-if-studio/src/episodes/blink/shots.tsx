@@ -119,7 +119,7 @@ const Phone: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
     <rect x={-48} y={-92} width={96} height={170} rx={8} fill={CYAN} opacity={0.75} />
   </g>
 );
-export const S9 = say({ set: 'bedroom', expr: [[0, 'neutral']], look: 0.6, yaw: 0.2, blink: () => 0, glint: 0.6, glintColor: CYAN, label: 'SCREENS', color: CYAN, at: 2, size: 96, extra: (t) => <Phone x={1150} y={720} t={t} /> });
+export const S9 = say({ set: 'bedroom', expr: [[0, 'neutral']], look: 0.6, yaw: 0.2, blink: () => 0, glint: 0.6, glintColor: CYAN, label: 'SCREENS', color: CYAN, at: 2, size: 96, extra: (t) => <Phone x={1160} y={600} t={t} /> });
 export const S10: React.FC<ShotProps> = ({ t }) => {
   const k = easeOut(clamp((t - 2) / 16));
   const v = lerp(18, 7, k);
@@ -138,7 +138,7 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
 };
 export const S11 = say({
   set: 'bedroom', expr: [[0, 'tired']], look: 0.3, red: 0.4, label: 'DRY EYES', color: RED, at: 2, size: 96,
-  extra: (t) => <Phone x={1150} y={720} t={t} />,
+  extra: (t) => <Phone x={1160} y={600} t={t} />,
 });
 
 // ---------- S12, S13, S17 (loops to S1) ----------

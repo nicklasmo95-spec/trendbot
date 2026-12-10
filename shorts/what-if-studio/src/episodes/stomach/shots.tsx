@@ -64,7 +64,7 @@ const Broom: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
 
 // ---------- S1 / S2 ----------
 export const S1 = say({ set: 'kitchen', expr: [[0, 'neutral'], [16, 'worried']], look: 0.3, extra: (t) => <g transform={`translate(${Math.sin(t * 1.5) * 3} 0)`}><Rumble t={t} /></g> });
-export const S2 = say({ set: 'kitchen', expr: [[0, 'smug']], look: 0.4, yaw: 0.2, glint: 0.3, extra: (t) => <g><Broom x={1150} y={760} t={t} /><Rumble t={t} /></g> });
+export const S2 = say({ set: 'kitchen', expr: [[0, 'smug']], look: 0.4, yaw: 0.2, glint: 0.3, extra: (t) => <g><Broom x={1160} y={640} t={t} /><Rumble t={t} /></g> });
 
 // ---------- S3 - S7, S16: the cleaning wave ----------
 export const S3: React.FC<ShotProps> = ({ t }) => (
@@ -122,7 +122,7 @@ export const S9 = say({
 
 // ---------- S10, S11: hunger and chores ----------
 export const S10 = say({ set: 'study', expr: [[0, 'neutral']], look: -0.4, yaw: -0.15, label: 'JUST HUNGER?', color: '#F6EFE3', at: 2, size: 80 });
-export const S11 = say({ set: 'study', expr: [[0, 'smug']], look: 0.4, yaw: 0.2, label: 'DOING CHORES', color: YELLOW, at: 2, size: 74, extra: (t) => <Broom x={1150} y={760} t={t} /> });
+export const S11 = say({ set: 'study', expr: [[0, 'smug']], look: 0.4, yaw: 0.2, label: 'DOING CHORES', color: YELLOW, at: 2, size: 74, extra: (t) => <Broom x={1160} y={640} t={t} /> });
 
 // ---------- S12, S13: food pauses the wave ----------
 export const S12: React.FC<ShotProps> = ({ t }) => {
@@ -142,7 +142,7 @@ const Cookie: React.FC<{ x: number; y: number }> = ({ x, y }) => (
     <path d="M 40 -48 a 18 18 0 0 0 22 24" fill="#2A2238" />
   </g>
 );
-export const S13 = say({ set: 'kitchen', expr: [[0, 'happy']], look: 0.4, yaw: 0.2, label: 'SILENCE', color: CYAN, at: 4, size: 92, extra: () => <Cookie x={1140} y={720} /> });
+export const S13 = say({ set: 'kitchen', expr: [[0, 'happy']], look: 0.4, yaw: 0.2, label: 'SILENCE', color: CYAN, at: 4, size: 92, extra: () => <Cookie x={1150} y={600} /> });
 
 // ---------- S14, S15: space your meals (loops to S1) ----------
 export const S14: React.FC<ShotProps> = ({ t }) => (
