@@ -56,7 +56,6 @@ export const S1: React.FC<ShotProps> = ({ t, len }) => {
 // ---------- S2: "How?" ----------
 export const S2: React.FC<ShotProps> = ({ t }) => (
   <CloseUp t={t} expr={[[0, 'worried']]} look={0.5} Set={<g transform="translate(-900 -480) scale(2)"><Rooftop t={t + 40} sunX={1000} sunY={560} /></g>}>
-    <FloatLabel x={1120} y={300} t={t - 2} text="?" size={140} color="#FFE27A" />
   </CloseUp>
 );
 
@@ -118,7 +117,7 @@ export const S5: React.FC<ShotProps> = ({ t }) => (
   <CloseUp t={t} expr={[[0, 'neutral'], [6, 'oops']]} look={-0.2} yaw={0.05} Set={<g transform="translate(-900 -480) scale(2)"><Study t={t + 20} id="n5" /></g>}>
     <Sparkle x={1000} y={600} t={t - 2} s={1.2} />
     <Sparkle x={1040} y={570} t={t - 7} s={0.9} />
-    <FloatLabel x={1150} y={430} t={t - 4} text="tickle" size={70} color="#FFE27A" />
+    <FloatLabel x={1150} y={430} t={t - 4} text="TICKLE" size={70} color="#FFE27A" />
   </CloseUp>
 );
 
@@ -136,10 +135,10 @@ export const S6: React.FC<ShotProps> = ({ t }) => {
       <path d="M 790 470 C 780 380 860 320 950 320 C 1050 320 1120 380 1110 460 C 1100 520 1030 540 960 530 C 880 540 800 530 790 470 Z" fill="none" stroke={SCH.dim} strokeWidth={4} />
       {/* brainstem */}
       <path d="M 930 520 C 935 570 930 620 925 690" stroke={SCH.live} strokeWidth={22} strokeLinecap="round" fill="none" opacity={on * pulse} style={{ filter: `drop-shadow(0 0 18px ${SCH.glow})` }} />
-      <Arrow x0={925} y0={700} x1={925} y1={790} t={t - 10} color={SCH.live} />
+      <Arrow x0={925} y0={700} x1={925} y1={740} t={t - 10} color={SCH.live} />
       </g>
       <SchLabel x={960} y={150} t={t - 3} text="BRAINSTEM" size={56} color={SCH.live} />
-      <SchLabel x={960} y={760} t={t - 14} text="AUTOPILOT" size={36} />
+      <SchLabel x={960} y={212} t={t - 14} text="= AUTOPILOT" size={34} />
     </g>
   );
 };
@@ -160,7 +159,7 @@ export const S14: React.FC<ShotProps> = ({ t }) => (
     <SchLabel x={960} y={600} t={t - 5} text="KM/H" size={60} color={SCH.live} />
     {Array.from({ length: 8 }).map((_, i) => {
       const k = ((t * 0.03 + i / 8) % 1);
-      return <line key={i} x1={lerp(700, 1220, k)} x2={lerp(700, 1220, k) + 60} y1={700 + i * 14} y2={700 + i * 14} stroke={MIST} strokeWidth={4} opacity={Math.sin(k * Math.PI) * 0.7} strokeLinecap="round" />;
+      return <line key={i} x1={lerp(700, 1220, k)} x2={lerp(700, 1220, k) + 60} y1={660 + i * 10} y2={660 + i * 10} stroke={MIST} strokeWidth={4} opacity={Math.sin(k * Math.PI) * 0.7} strokeLinecap="round" />;
     })}
   </g>
 );
