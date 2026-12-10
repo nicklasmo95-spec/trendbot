@@ -1,0 +1,313 @@
+{
+ "id": "Stomach",
+ "slug": "stomach",
+ "topic": "Your stomach growl means it's cleaning",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/05-stomach-growl-means-cleaning.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "That stomach growl isn't just hunger. It's your gut cleaning house."
+  },
+  {
+   "beat": "line 2",
+   "text": "When your gut is empty, a cleaning wave sweeps through about every 90 minutes."
+  },
+  {
+   "beat": "line 3",
+   "text": "Doctors call it the migrating motor complex, and it pushes out leftover food and bacteria."
+  },
+  {
+   "beat": "line 4",
+   "text": "With no food to muffle it, the gas and fluid echo like a drum."
+  },
+  {
+   "beat": "line 5",
+   "text": "We all assume it's pure hunger, but it's also doing chores."
+  },
+  {
+   "beat": "line 6",
+   "text": "Eating interrupts the wave, which is why a snack can shut it up."
+  },
+  {
+   "beat": "line 7",
+   "text": "Space your meals out so it can finish, and remember"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Your stomach growl means it's cleaning",
+   "source": "Deloose E. et al. (2012) Nature Reviews Gastroenterology & Hepatology, 'The migrating motor complex: control mechanisms and its role in health and disease'; Takahashi T. (2013) J. Smooth Muscle Research, interdigestive migrating motor complex."
+  }
+ ],
+ "youtube": {
+  "title": "Your Stomach Growl Isn't Just Hunger. It's Cleaning #Shorts",
+  "description": "Between meals, the migrating motor complex sweeps the stomach and small intestine roughly every 90-120 minutes, clearing leftovers and bacteria. With little food to muffle it, gas and fluid make the growl. The same cleaning phase is linked to hunger signals (motilin), and eating interrupts the cycle.\n\nSources: Deloose E. et al. (2012) Nature Reviews Gastroenterology & Hepatology, 'The migrating motor complex: control mechanisms and its role in health and disease'; Takahashi T. (2013) J. Smooth Muscle Research, interdigestive migrating motor complex.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "stomach growl",
+   "digestion",
+   "gut",
+   "migrating motor complex",
+   "human body",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip's stomach rumbles"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "cleaning house: broom"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "empty gut tube"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "cleaning wave sweeps"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "every 90 minutes"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "MIGRATING MOTOR COMPLEX"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "pushes leftover food out"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "bacteria swept out"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "no food to muffle"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "gas and fluid bubbles"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "drum: GRRR"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "just hunger?"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "doing chores"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "food stops the wave"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "snack shuts it up"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "meal timeline with gaps"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "remember: loop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "It's"
+  },
+  {
+   "shot": "S3",
+   "at": "When"
+  },
+  {
+   "shot": "S4",
+   "at": "a"
+  },
+  {
+   "shot": "S5",
+   "at": "90"
+  },
+  {
+   "shot": "S6",
+   "at": "Doctors"
+  },
+  {
+   "shot": "S7",
+   "at": "and"
+  },
+  {
+   "shot": "S16",
+   "at": "bacteria"
+  },
+  {
+   "shot": "S8",
+   "at": "With"
+  },
+  {
+   "shot": "S17",
+   "at": "the"
+  },
+  {
+   "shot": "S9",
+   "at": "echo"
+  },
+  {
+   "shot": "S10",
+   "at": "We"
+  },
+  {
+   "shot": "S11",
+   "at": "but"
+  },
+  {
+   "shot": "S12",
+   "at": "Eating"
+  },
+  {
+   "shot": "S13",
+   "at": "which"
+  },
+  {
+   "shot": "S14",
+   "at": "Space"
+  },
+  {
+   "shot": "S15",
+   "at": "and"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S5+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S16+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S9+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}
