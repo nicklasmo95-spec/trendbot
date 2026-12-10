@@ -116,6 +116,7 @@ SHOTS.push({ start: 23.24, end: 28.63, tr: 'whip', draw(ctx, lt, t) {
     rrect(ctx, -380, -85, 760, 170, 20); fillStroke(ctx, '#fdf6e3', 7); text(ctx, s + '?', 40, 4, 60, INK);
     circle(ctx, -310, 0, 34); fillStroke(ctx, col, 5); ctx.restore(); });
   if (lt > 3.8) { const k = clamp((lt - 3.8) / .3); ctx.save(); ctx.globalAlpha = k; text(ctx, 'NONE PROVEN', 540, 1110, 64, '#ff5a4a', '#fff', 12); ctx.restore(); }
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'suspicious');  // Mr. Question reacts to the twist
 } });
 // H - loop line: I'd camp there for a week, nobody can explain why
 SHOTS.push({ start: 28.63, end: 32.3, tr: 'cut', draw(ctx, lt, t) {
@@ -126,6 +127,6 @@ SHOTS.push({ start: 28.63, end: 32.3, tr: 'cut', draw(ctx, lt, t) {
   drawLantern(ctx, 560, 1170, .7, 1, t);
   const orb = clamp((lt - 1.4) / .5), turn = lt > 1.9;
   applyCam(ctx, cam, .5); glowOrb(ctx, 260, 600, 26, orb); applyCam(ctx, cam, 1);
-  drawStick(ctx, C(NARRATOR, { x: 400, y: 1200, s: 420, flip: turn ? -1 : 1, face: { eyes: turn ? 'wide' : 'happy', look: turn ? [0, -.6] : [0, 0], mouth: turn ? 'o' : 'smile' }, arms: { L: [.3, -.1], R: turn ? [2.4, .3] : [.9, -2.2] } }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 400, y: 1200, s: 420, flip: turn ? -1 : 1, face: { eyes: turn ? 'wide' : 'happy', look: turn ? [0, -.6] : [0, 0], mouth: turn ? 'o' : 'smile' }, arms: { L: [.3, -.1], R: turn ? [2.4, .3] : [.9, -2.2] } }));
   darkVignette(ctx, .4);
 } });

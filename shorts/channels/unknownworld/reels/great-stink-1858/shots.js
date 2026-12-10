@@ -105,6 +105,7 @@ SHOTS.push({ start: 20.7, end: 24.63, tr: 'whip', draw(ctx, lt, t) {
     const d = Math.min(18, Math.max(1, Math.round(18 * clamp((lt - 1.0) / 1.6))));
     ctx.setTransform(1, 0, 0, 1, 0, 0); bigNumber(ctx, d + ' DAYS', 540, 260, 130, 1, '#fff');
   }
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'wow');  // Mr. Question reacts to the twist
 } });
 // H - Bazalgette's sewers, still used today
 SHOTS.push({ start: 24.63, end: 29.72, tr: 'cut', draw(ctx, lt, t) {
@@ -125,6 +126,6 @@ SHOTS.push({ start: 29.72, end: 32.81, tr: 'cut', draw(ctx, lt, t) {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [3, 1.18]]) };
   thames(ctx, t, cam, { stink: .7 });
   const up = lt > 1.2;
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1220, s: 440, face: { eyes: up ? 'happy' : 'squint', mouth: up ? 'grin' : 'frown' }, arms: nose(), headTilt: up ? .06 : 0 }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1220, s: 440, face: { eyes: up ? 'happy' : 'squint', mouth: up ? 'grin' : 'frown' }, arms: nose(), headTilt: up ? .06 : 0 }));
   darkVignette(ctx, .3);
 } });

@@ -99,6 +99,7 @@ SHOTS.push({ start: 20.46, end: 24.08, tr: 'cut', draw(ctx, lt, t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   tag(ctx, 'LIFEBOAT: GONE', 540, 300, 62, '#ff5a4a', '#fff', clamp((lt - .3) / .2));
   tag(ctx, 'IN A HURRY?', 540, 430, 54, '#ffd23a', INK, clamp((lt - 2.0) / .2));
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'suspicious');  // Mr. Question reacts to the twist
 } });
 // H - not one of them was ever seen again
 SHOTS.push({ start: 24.08, end: 26.3, tr: 'whip', draw(ctx, lt, t) {
@@ -122,6 +123,6 @@ SHOTS.push({ start: 26.3, end: 30.02, tr: 'cut', draw(ctx, lt, t) {
     rrect(ctx, -170, -55, 340, 110, 8); fillStroke(ctx, '#fff6c4', 5); text(ctx, s, 0, 2, 46, INK); ctx.restore();
     cross(ctx, 320 + (i % 2) * 440, 480 + Math.floor(i / 2) * 170, 50, clamp((lt - 1.5 - i * .2) / .2)); });
   const up = lt > 2.0;
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1220, s: 400, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [0, -.8], mouth: up ? 'o' : 'flat', browAng: up ? -.2 : .2 }, arms: { L: [.9, -2.2], R: [.3, -.1] } }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1220, s: 400, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [0, -.8], mouth: up ? 'o' : 'flat', browAng: up ? -.2 : .2 }, arms: { L: [.9, -2.2], R: [.3, -.1] } }));
   darkVignette(ctx, .45);
 } });

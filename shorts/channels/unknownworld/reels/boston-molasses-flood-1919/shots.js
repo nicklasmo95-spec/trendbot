@@ -20,7 +20,7 @@ SHOTS.push({ start: 0, end: 3.71, tr: 'whip', draw(ctx, lt, t) {
   const cam = { x: 540 + hh[0], y: 900 + hh[1], z: 1.05 + lt * .05 };
   bostonStreet(ctx, t, cam);
   syrupWave(ctx, 330 + lt * 40, 1000, 520, t);
-  drawStick(ctx, C(NARRATOR, { x: 700, y: 1180, s: 380, flip: -1, face: { eyes: 'wide', mouth: 'o', browUp: 1, look: [-1, -.3] }, arms: { L: [2.5, .3], R: [2.5, .3] }, lean: .08 }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 700, y: 1180, s: 380, flip: -1, face: { eyes: 'wide', mouth: 'o', browUp: 1, look: [-1, -.3] }, arms: { L: [2.5, .3], R: [2.5, .3] }, lean: .08 }));
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   const punch = kf(lt, [[2.75, 1], [2.9, 1.15, backOut], [3.2, 1]]);
   ctx.save(); ctx.translate(540, 330); ctx.scale(punch, punch); text(ctx, '21 DEAD', 0, 0, 150, '#ff5a4a', INK, 26); ctx.restore();
@@ -118,6 +118,7 @@ SHOTS.push({ start: 26.01, end: 30.12, tr: 'cut', draw(ctx, lt, t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   tag(ctx, 'DECADES LATER', 540, 300, 58, '#fff', INK, clamp(lt / .2));
   if (lt > 2.1) text(ctx, 'sweet...', 540, 440, 70, '#ffd23a', INK, 12);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'suspicious');  // Mr. Question reacts to the twist
 } });
 // I - loop line: the narrator and a jar of molasses
 SHOTS.push({ start: 30.12, end: 33.82, tr: 'cut', draw(ctx, lt, t) {
@@ -126,7 +127,7 @@ SHOTS.push({ start: 30.12, end: 33.82, tr: 'cut', draw(ctx, lt, t) {
   applyCam(ctx, cam, 1);
   rrect(ctx, -400, 1150, 1900, 60, 8); fillStroke(ctx, '#7a4a2a', 6);
   const up = lt > 1.7;
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1150, s: 480, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [.7, .4], mouth: up ? 'flat' : 'frown', browAng: .2 }, arms: { L: [.3, -.1], R: { ik: [.2, -.45] } } }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1150, s: 480, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [.7, .4], mouth: up ? 'flat' : 'frown', browAng: .2 }, arms: { L: [.3, -.1], R: { ik: [.2, -.45] } } }));
   // jar
   rrect(ctx, 600, 880, 110, 140, 18); fillStroke(ctx, '#6a3416', 6); rrect(ctx, 595, 860, 120, 30, 8); fillStroke(ctx, '#c9a24a', 5);
   ctx.setTransform(1, 0, 0, 1, 0, 0);

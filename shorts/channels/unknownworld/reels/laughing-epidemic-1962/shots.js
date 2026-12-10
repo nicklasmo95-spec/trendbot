@@ -104,6 +104,7 @@ SHOTS.push({ start: 23.04, end: 25.61, tr: 'cut', draw(ctx, lt, t) {
   const a = clamp((lt - .65) / .2), b = clamp((lt - 1.55) / .2);
   if (a > 0) { tag(ctx, 'VIRUS', 330, 360, 64, '#fff', INK, a); cross(ctx, 330, 360, 70, clamp((lt - .85) / .2)); }
   if (b > 0) { tag(ctx, 'POISON', 760, 360, 64, '#fff', INK, b); cross(ctx, 760, 360, 70, clamp((lt - 1.75) / .2)); }
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'suspicious');  // Mr. Question reacts to the twist
 } });
 // H - mass hysteria, set off by stress
 SHOTS.push({ start: 25.61, end: 29.69, tr: 'whip', draw(ctx, lt, t) {
@@ -124,7 +125,7 @@ SHOTS.push({ start: 29.69, end: 32.98, tr: 'cut', draw(ctx, lt, t) {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [3.3, 1.2]]) };
   schoolYard(ctx, t, cam);
   const serious = lt > 1.45;
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1220, s: 460, arms: serious ? { L: [.3, -.1], R: [.3, -.1] } : laughArms(t), face: serious ? { eyes: 'wide', mouth: 'flat', browAng: .2 } : laughFace }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1220, s: 460, arms: serious ? { L: [.3, -.1], R: [.3, -.1] } : laughArms(t), face: serious ? { eyes: 'wide', mouth: 'flat', browAng: .2 } : laughFace }));
   if (!serious) laughText(ctx, 780, 640, 60, t, 1, 21);
   darkVignette(ctx, serious ? .45 : .2);
 } });

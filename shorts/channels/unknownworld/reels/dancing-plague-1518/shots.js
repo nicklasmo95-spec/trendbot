@@ -115,6 +115,7 @@ SHOTS.push({ start: 19.27, end: 23.07, tr: 'whip', draw(ctx, lt, t) {
   ctx.setTransform(1, 0, 0, 1, 0, 0);
   tag(ctx, 'LATER CHRONICLES CLAIM', 540, 290, 52, '#fff', INK, clamp((lt - .2) / .2));
   darkVignette(ctx, .45 + .3 * fall);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'scared');  // Mr. Question reacts to the twist
 } });
 // H - famine and fear push a whole town into a trance
 SHOTS.push({ start: 23.07, end: 28.66, tr: 'whip', draw(ctx, lt, t) {
@@ -144,7 +145,7 @@ SHOTS.push({ start: 28.66, end: 32.74, tr: 'cut', draw(ctx, lt, t) {
   applyCam(ctx, cam, 1);
   drawLantern(ctx, 900, 700, 1.2, 1, t);
   const up = lt > 1.2;
-  drawStick(ctx, C(NARRATOR, { x: 480, y: 1200, s: 470, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [.5, .6], mouth: up ? 'o' : 'flat', browUp: up ? 1 : 0 }, arms: { L: { ik: [-.1, -.42] }, R: { ik: [.2, -.45] } } }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 480, y: 1200, s: 470, face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [.5, .6], mouth: up ? 'o' : 'flat', browUp: up ? 1 : 0 }, arms: { L: { ik: [-.1, -.42] }, R: { ik: [.2, -.45] } } }));
   // scroll
   rrect(ctx, 440, 950, 220, 150, 10); fillStroke(ctx, '#f1e3c4', 6); text(ctx, '1518', 550, 1010, 44, '#5a3a24', null, 0, 'Lora', 700);
   for (let i = 0; i < 3; i++) line(ctx, 470, 1045 + i * 18, 630, 1045 + i * 18, 5, 'rgba(90,60,40,.5)');

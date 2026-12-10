@@ -23,7 +23,7 @@ SHOTS.push({ start: 0, end: 3.65, tr: 'whip', draw(ctx, lt, t) {
   nightValley(ctx, t, cam);
   drawHut(ctx, 230, 1180, .9, 1); drawHut(ctx, 870, 1210, .8, 1);
   // the narrator in front, shocked
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1200, s: 400, face: { eyes: 'wide', mouth: 'o', browUp: 1 }, arms: { L: [2.6, .3], R: [2.6, .3] }, bob: Math.sin(t * 9) * .006 }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1200, s: 400, face: { eyes: 'wide', mouth: 'o', browUp: 1 }, arms: { L: [2.6, .3], R: [2.6, .3] }, bob: Math.sin(t * 9) * .006 }));
   // number: on screen from frame 0, punches again on "1,746"
   const punch = kf(lt, [[1.05, 1], [1.2, 1.12, backOut], [1.5, 1]]);
   ctx.save(); ctx.translate(540, 470); ctx.scale(punch, punch);
@@ -73,7 +73,7 @@ SHOTS.push({ start: 9.42, end: 12.82, tr: 'whip', draw(ctx, lt, t) {
   });
   // narrator investigates below
   const look = Math.sin(t * 1.5) * .8;
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1220, s: 440, face: { eyes: 'normal', look: [look, -.6], mouth: 'flat', browAng: .25 }, arms: { L: [.3, -.1], R: [.9, -2.2] }, headTilt: look * .08 }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1220, s: 440, face: { eyes: 'normal', look: [look, -.6], mouth: 'flat', browAng: .25 }, arms: { L: [.3, -.1], R: [.9, -2.2] }, headTilt: look * .08 }));
   text(ctx, 'WHAT KILLED THEM?', 540, 260, 70, '#ffd23a', INK, 14);
   darkVignette(ctx, .4);
 } });
@@ -116,6 +116,7 @@ SHOTS.push({ start: 16.4, end: 20.33, tr: 'cut', draw(ctx, lt, t) {
     const ar = kf(lt, [[2.8, 0], [3.4, 1]]); line(ctx, 540, 400, 540, 400 + 200 * ar, 16, '#ffd23a'); }
   flashFrame(ctx, .7 * (1 - clamp((lt - .65) / .3)) * (lt > .65 ? 1 : 0));
   darkVignette(ctx, .45);
+  ctx.setTransform(1, 0, 0, 1, 0, 0); qCameo(ctx, t, (lt - .9) / .35, 'scared');  // Mr. Question reacts to the twist
 } });
 // G - the cloud rolls downhill into the villages, 25 km
 SHOTS.push({ start: 20.33, end: 24.75, tr: 'whip', draw(ctx, lt, t) {
@@ -161,7 +162,7 @@ SHOTS.push({ start: 28.5, end: 31.9, tr: 'cut', draw(ctx, lt, t) {
   applyCam(ctx, cam, .6); drawLake(ctx, 560, 840, 300, 60, t, '#2a8fc0');
   drawPipe(ctx, 560, 560, 850, t, clamp((lt - .3) / .3));
   applyCam(ctx, cam, 1);
-  drawStick(ctx, C(NARRATOR, { x: 300, y: 1230, s: 380, face: { eyes: 'happy', mouth: 'smile' }, arms: { L: [.3, -.1], R: [2.2, .2] } }));
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 300, y: 1230, s: 380, face: { eyes: 'happy', mouth: 'smile' }, arms: { L: [.3, -.1], R: [2.2, .2] } }));
   tag(ctx, 'SINCE 2001', 760, 1120, 50, '#ffd23a', INK, clamp((lt - 1.2) / .2));
 } });
 // J - loop line: the narrator reading survivor stories at night
@@ -172,7 +173,7 @@ SHOTS.push({ start: 31.9, end: 35.65, tr: 'cut', draw(ctx, lt, t) {
   ctx.save(); const g = ctx.createRadialGradient(560, 1050, 40, 560, 1050, 520); g.addColorStop(0, 'rgba(255,200,110,.5)'); g.addColorStop(1, 'rgba(255,200,110,0)'); ctx.fillStyle = g; ctx.fillRect(0, 500, 1080, 1100); ctx.restore();
   const shakeHead = lt > 1.4 ? Math.sin((lt - 1.4) * 9) * .08 * Math.max(0, 1 - (lt - 1.4) / 1.6) : 0;
   const up = lt > 2.0;
-  drawStick(ctx, C(NARRATOR, { x: 540, y: 1220, s: 460, headTilt: shakeHead + (up ? 0 : .12),
+  drawProfessor(ctx, C({ t, mood: 'warm' }, { x: 540, y: 1220, s: 460, headTilt: shakeHead + (up ? 0 : .12),
     face: { eyes: up ? 'wide' : 'normal', look: up ? [0, 0] : [0, .8], mouth: up ? 'o' : 'flat', browAng: up ? -.2 : .2 },
     arms: { L: { ik: [-.12, -.42] }, R: { ik: [.12, -.42] } } }));
   // the book
