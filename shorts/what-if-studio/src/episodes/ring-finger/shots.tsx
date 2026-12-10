@@ -69,7 +69,7 @@ const PipHand: React.FC<{ t: number; ring?: number }> = ({ t, ring = 0 }) => (
 export const S1 = say({ set: 'kitchen', expr: [[0, 'neutral'], [18, 'worried']], look: 0.6, yaw: 0.2, extra: (t) => <PipHand t={t} /> });
 export const S2 = say({
   set: 'kitchen', expr: [[0, 'oops']], look: 0.6, yaw: 0.2, glint: 0.3,
-  extra: (t) => <g><PipHand t={20} ring={Math.abs(Math.sin(t * 1.2)) * 6} /><Stamp x={960} y={240} t={t - 2} text="STUCK" size={86} /></g>,
+  extra: (t) => <g><PipHand t={20} ring={Math.abs(Math.sin(t * 1.2)) * 6} /></g>,
 });
 
 // ---------- S3 - S6: the test ----------

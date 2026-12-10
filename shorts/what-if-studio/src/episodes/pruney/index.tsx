@@ -5,7 +5,7 @@ import { hookScreen } from '../factkit';
 import { S1, S2, S3, S14, S4, S5, S6, S7, S15, S8, S16, S9, S10, S17, S18, S11, S19, S12, S13 } from './shots';
 
 const TL = timeline as Timeline;
-const until = () => TL.segments.find((s) => s.shot === "S2")?.b ?? 0;
+const until = () => TL.segments.find((s) => s.shot === "S1")?.b ?? 0;
 
 export const pruney = defineEpisode("Pruney", {
   timeline: TL,

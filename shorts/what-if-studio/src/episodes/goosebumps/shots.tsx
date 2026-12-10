@@ -30,7 +30,7 @@ export const S1 = roof({
   ),
 });
 
-export const S2 = say({ set: 'roof', expr: [[0, 'shock']], label: 'PUFF!', at: 2, size: 110 });
+export const S2 = say({ set: 'roof', expr: [[0, 'shock']] });
 
 /** Skin cross-section: surface, a hair in its follicle and the little muscle at its root. k = 0 relaxed, 1 contracted. */
 const Skin: React.FC<{ t: number; k: number; glow: number; stem?: number }> = ({ k, glow, stem = 0 }) => {
@@ -109,7 +109,7 @@ export const S7: React.FC<ShotProps> = ({ t }) => (
     {Array.from({ length: 6 }).map((_, i) => (
       <path key={i} d={`M ${790 + i * 70} 700 q 10 -20 0 -40`} stroke="#FFB15A" strokeWidth={5} fill="none" opacity={clamp((t - 14) / 8) * 0.7} />
     ))}
-    <SchLabel x={960} y={760} t={t - 16} text="WARM AIR TRAPPED" size={34} color={SCH.live} />
+    <SchLabel x={960} y={610} t={t - 16} text="WARM AIR TRAPPED" size={34} color={SCH.live} />
   </g>
 );
 export const S8: React.FC<ShotProps> = ({ t }) => (

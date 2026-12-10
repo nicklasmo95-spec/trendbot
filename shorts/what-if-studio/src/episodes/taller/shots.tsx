@@ -19,7 +19,7 @@ export const S1 = roof({
   extra: (t, p) => <Mark x={p.x} y={p.y - 250} t={t - 4} text="+1 CM" />,
 });
 
-export const S2 = say({ set: 'roof', expr: [[0, 'worried']], look: 0.5, label: 'WHERE?', at: 2, size: 110 });
+export const S2 = say({ set: 'roof', expr: [[0, 'worried']], look: 0.5 });
 
 /** The spine side on: n vertebrae with a blue disc between each pair; squeeze 0..1 flattens the discs. */
 const Spine: React.FC<{ squeeze: number; glow?: number }> = ({ squeeze, glow = 0 }) => {

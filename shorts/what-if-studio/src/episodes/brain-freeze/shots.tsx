@@ -35,7 +35,7 @@ export const S1 = roof({
     </g>
   ),
 });
-export const S2 = say({ set: 'roof', expr: [[0, 'oops']], label: 'OUCH!', color: CYAN, at: 2, size: 120, glint: 0.5, glintColor: CYAN });
+export const S2 = say({ set: 'roof', expr: [[0, 'oops']], glint: 0.5, glintColor: CYAN });
 
 // ---------- S3: the brain itself: zero pain sensors ----------
 export const S3: React.FC<ShotProps> = ({ t }) => (
@@ -138,6 +138,6 @@ export const S12 = say({
 export const S13 = roof({
   x: 920, expr: [[0, 'happy']], zoom: [1.2, 1.25], camY: 560,
   keys: [{ f: 0, p: { armR: { a: 120, b: 70 }, armL: { a: 150, b: 20 } } }],
-  extra: (t, p) => <g><IceCream x={hand(p).x} y={p.y - 170} s={0.9} /><PopText x={p.x} y={250} t={t - 4} text="IT WORKS" size={88} color={YELLOW} /></g>,
+  extra: (t, p) => <g><IceCream x={hand(p).x} y={p.y - 170} s={0.9} /><PopText x={p.x} y={359} t={t - 4} text="IT WORKS" size={88} color={YELLOW} /></g>,
 });
 export const S14 = say({ set: 'roof', expr: [[0, 'neutral'], [14, 'shock']], look: 0.3, label: 'NOT YOUR BRAIN', color: CYAN, at: 2, size: 60 });

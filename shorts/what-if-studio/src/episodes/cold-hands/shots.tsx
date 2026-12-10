@@ -57,7 +57,7 @@ export const S1 = roof({
 });
 export const S2 = say({
   set: 'night', expr: [[0, 'shock']], look: 0.6, yaw: 0.2,
-  extra: (t) => <g><Snow t={t + 40} n={24} /><PipHand t={t} cold={clamp(t / 20)} shake={1} /><Stamp x={960} y={240} t={t - 6} text="SACRIFICED" size={66} /></g>,
+  extra: (t) => <g><Snow t={t + 40} n={24} /><PipHand t={t} cold={clamp(t / 20)} shake={1} /></g>,
 });
 
 // ---------- the body heat map ----------

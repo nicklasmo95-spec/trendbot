@@ -89,6 +89,11 @@ export const words = (o: { lines: string[]; colors?: string[]; sizes?: number[];
   );
 };
 
+/** Rooftop camera height: never lower than what keeps Pip's feet (GROUND) above the captions (screen y ~1330) at the widest zoom used. */
+export const roofCamY = (camY: number | undefined, z0: number, z1: number) => Math.max(camY ?? 560, GROUND - 208 / Math.max(z0, z1));
+/** World y that lands at screen y ~330 (the headline row) for a rooftop camera. */
+export const roofTextY = (camY: number, z: number) => camY - 354 / z;
+
 /** Pip full body on the rooftop at dusk. keys are poseAt keys (x, scale and y are filled in), extra draws on top. */
 export const roof = (o: {
   keys?: { f: number; p: Partial<Pose>; ease?: (t: number) => number }[]; expr: [number, Expr][]; scale?: number; x?: number; label?: string; color?: string; at?: number;
@@ -103,12 +108,13 @@ export const roof = (o: {
   const pose = { ...p0, ...fa, ...(b !== undefined ? { blink: b } : {}), ...(o.glint ? { glint: o.glint, glintColor: o.glintColor } : {}) } as Pose;
   const red = typeof o.red === 'function' ? o.red(t) : o.red ?? 0;
   const [z0, z1] = o.zoom ?? [1.1, 1.18];
+  const camY = roofCamY(o.camY, z0, z1);
   return (
-    <g transform={camT(x, o.camY ?? 560, kf(t, [[0, z0], [len, z1]]))}>
+    <g transform={camT(x, camY, kf(t, [[0, z0], [len, z1]]))}>
       <Rooftop t={t + 60} sunX={o.sunX ?? x + 140} sunY={o.sunY ?? 560} red={red} low={260} />
       <Hero look={PIP} pose={pose} shadow={0.5} rimId={red > 0.5 ? 'rimRed' : 'rimR'} />
       {o.extra?.(t, pose)}
-      {o.label ? <PopText x={x} y={250} t={t - (o.at ?? 2)} text={o.label} color={o.color ?? YELLOW} size={92} /> : null}
+      {o.label ? <PopText x={x} y={roofTextY(camY, Math.min(z0, z1))} t={t - (o.at ?? 2)} text={o.label} color={o.color ?? YELLOW} size={92} /> : null}
     </g>
   );
 };

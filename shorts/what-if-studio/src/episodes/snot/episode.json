@@ -1,0 +1,307 @@
+{
+ "id": "Snot",
+ "slug": "snot",
+ "topic": "You swallow a liter of snot a day",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/03-you-swallow-a-liter-of-snot.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "You swallow up to 1 liter of snot every single day."
+  },
+  {
+   "beat": "line 2",
+   "text": "Your nose and sinuses make it nonstop, mostly without you noticing."
+  },
+  {
+   "beat": "line 3",
+   "text": "It's a sticky trap for the dust, pollen, bacteria, and viruses in every breath."
+  },
+  {
+   "beat": "line 4",
+   "text": "Millions of tiny hairs called cilia sweep it backward, toward your throat."
+  },
+  {
+   "beat": "line 5",
+   "text": "Each one beats about 10 times a second."
+  },
+  {
+   "beat": "line 6",
+   "text": "You swallow it, and your stomach acid destroys most of what got caught."
+  },
+  {
+   "beat": "line 7",
+   "text": "Gross, sure, but it's how we stay healthy, and it means"
+  }
+ ],
+ "science": [
+  {
+   "claim": "You swallow a liter of snot a day",
+   "source": "ICRP Publication 23 (1975), Report of the Task Group on Reference Man (nasal secretion ~500-1000 mL/day); Bustamante-Marin X.M. & Ostrowski L.E. (2017) Cold Spring Harbor Perspectives in Biology, 'Cilia and mucociliary clearance'; Beule A.G. (2010) GMS Current Topics in Otorhinolaryngology, 'Physiology and pathophysiology of respiratory mucosa of the nose and the paranasal sinuses'."
+  }
+ ],
+ "youtube": {
+  "title": "You Swallow Up to a Liter of Snot Every Day #Shorts",
+  "description": "Your nose and sinuses produce mucus all day. Cilia sweep it back to your throat, you swallow it, and stomach acid deals with what it caught.\n\nSources: ICRP Publication 23 (1975), Report of the Task Group on Reference Man (nasal secretion ~500-1000 mL/day); Bustamante-Marin X.M. & Ostrowski L.E. (2017) Cold Spring Harbor Perspectives in Biology, 'Cilia and mucociliary clearance'; Beule A.G. (2010) GMS Current Topics in Otorhinolaryngology, 'Physiology and pathophysiology of respiratory mucosa of the nose and the paranasal sinuses'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "mucus",
+   "snot",
+   "immune system",
+   "nose",
+   "cilia",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip gulps"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "1 LITER bottle fills"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "head profile, nose and sinuses make it"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "Pip unaware"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "sticky trap"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "particles stick"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "viruses stuck"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "millions of tiny hairs"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "cilia wave, slime moves"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "flow to the throat"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "10 beats a second"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "down to the stomach"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "stomach acid pool"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "germs dissolve"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip disgusted then shrug"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "HEALTHY, loop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "liter"
+  },
+  {
+   "shot": "S3",
+   "at": "Your"
+  },
+  {
+   "shot": "S4",
+   "at": "mostly"
+  },
+  {
+   "shot": "S5",
+   "at": "It's"
+  },
+  {
+   "shot": "S6",
+   "at": "pollen"
+  },
+  {
+   "shot": "S14",
+   "at": "viruses"
+  },
+  {
+   "shot": "S7",
+   "at": "Millions"
+  },
+  {
+   "shot": "S15",
+   "at": "cilia"
+  },
+  {
+   "shot": "S8",
+   "at": "toward"
+  },
+  {
+   "shot": "S9",
+   "at": "beats"
+  },
+  {
+   "shot": "S10",
+   "at": "You"
+  },
+  {
+   "shot": "S11",
+   "at": "stomach"
+  },
+  {
+   "shot": "S16",
+   "at": "most"
+  },
+  {
+   "shot": "S12",
+   "at": "Gross"
+  },
+  {
+   "shot": "S13",
+   "at": "but"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S14+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S9+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S16+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

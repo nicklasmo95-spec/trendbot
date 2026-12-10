@@ -61,7 +61,7 @@ export const S1 = roof({
 
 export const S2 = say({
   set: 'roof', expr: [[0, 'tired']], look: 0, yaw: 0.05,
-  extra: (t) => <Stamp x={960} y={700} t={t - 3} text="CANCELLED" size={74} />,
+  extra: (t) => <Stamp x={960} y={680} t={t - 3} text="CANCELLED" size={74} />,
 });
 
 // ---------- S3: the cerebellum lights up ----------
@@ -191,7 +191,7 @@ export const S17 = say({
 export const S14 = roof({
   x: 940, expr: [[0, 'neutral']], zoom: [1.3, 1.4], camY: 560, blink: () => 1,
   keys: tickleKeys(4, 70),
-  extra: (t, p) => <PopText x={p.x} y={250} t={t - 4} text="EYES CLOSED" size={58} color={CYAN} />,
+  extra: (t, p) => <PopText x={p.x} y={399} t={t - 4} text="EYES CLOSED" size={58} color={CYAN} />,
 });
 export const S15 = say({
   set: 'roof', expr: [[0, 'tired']], look: 0, yaw: 0.05, label: 'NOTHING.', color: RED, at: 2, size: 100,

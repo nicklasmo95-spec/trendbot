@@ -1,0 +1,291 @@
+{
+ "slug": "snot",
+ "title": " ",
+ "fps": 30,
+ "total": 832,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 31,
+   "t0": 0,
+   "t1": 31,
+   "line": "You swallow up to 1"
+  },
+  {
+   "shot": "S2",
+   "a": 31,
+   "b": 97,
+   "t0": 0,
+   "t1": 66,
+   "line": "liter of snot every single day."
+  },
+  {
+   "shot": "S3",
+   "a": 97,
+   "b": 175,
+   "t0": 0,
+   "t1": 78,
+   "line": "Your nose and sinuses make it nonstop,"
+  },
+  {
+   "shot": "S4",
+   "a": 175,
+   "b": 226,
+   "t0": 0,
+   "t1": 51,
+   "line": "mostly without you noticing."
+  },
+  {
+   "shot": "S5",
+   "a": 226,
+   "b": 278,
+   "t0": 0,
+   "t1": 52,
+   "line": "It's a sticky trap for the dust,"
+  },
+  {
+   "shot": "S6",
+   "a": 278,
+   "b": 334,
+   "t0": 0,
+   "t1": 56,
+   "line": "pollen, bacteria,"
+  },
+  {
+   "shot": "S14",
+   "a": 334,
+   "b": 393,
+   "t0": 0,
+   "t1": 59,
+   "line": "and viruses in every breath."
+  },
+  {
+   "shot": "S7",
+   "a": 393,
+   "b": 450,
+   "t0": 0,
+   "t1": 57,
+   "line": "Millions of tiny hairs called"
+  },
+  {
+   "shot": "S15",
+   "a": 450,
+   "b": 498,
+   "t0": 0,
+   "t1": 48,
+   "line": "cilia sweep it backward,"
+  },
+  {
+   "shot": "S8",
+   "a": 498,
+   "b": 544,
+   "t0": 0,
+   "t1": 46,
+   "line": "toward your throat. Each one"
+  },
+  {
+   "shot": "S9",
+   "a": 544,
+   "b": 610,
+   "t0": 0,
+   "t1": 66,
+   "line": "beats about 10 times a second."
+  },
+  {
+   "shot": "S10",
+   "a": 610,
+   "b": 645,
+   "t0": 0,
+   "t1": 35,
+   "line": "You swallow it, and"
+  },
+  {
+   "shot": "S11",
+   "a": 645,
+   "b": 681,
+   "t0": 0,
+   "t1": 36,
+   "line": "your stomach acid destroys"
+  },
+  {
+   "shot": "S16",
+   "a": 681,
+   "b": 726,
+   "t0": 0,
+   "t1": 45,
+   "line": "most of what got caught."
+  },
+  {
+   "shot": "S12",
+   "a": 726,
+   "b": 754,
+   "t0": 0,
+   "t1": 28,
+   "line": "Gross, sure,"
+  },
+  {
+   "shot": "S13",
+   "a": 754,
+   "b": 832,
+   "t0": 0,
+   "t1": 78,
+   "line": "but it's how we stay healthy, and it means"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 31,
+   "first": 0,
+   "line": "You swallow up to 1",
+   "note": "Pip gulps"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 14,
+   "len": 66,
+   "first": 31,
+   "line": "liter of snot every single day.",
+   "note": "1 LITER bottle fills"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 78,
+   "first": 97,
+   "line": "Your nose and sinuses make it nonstop,",
+   "note": "head profile, nose and sinuses make it"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 14,
+   "len": 51,
+   "first": 175,
+   "line": "mostly without you noticing.",
+   "note": "Pip unaware"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 52,
+   "first": 226,
+   "line": "It's a sticky trap for the dust,",
+   "note": "sticky trap"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 56,
+   "first": 278,
+   "line": "pollen, bacteria,",
+   "note": "particles stick"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 59,
+   "first": 334,
+   "line": "and viruses in every breath.",
+   "note": "viruses stuck"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 57,
+   "first": 393,
+   "line": "Millions of tiny hairs called",
+   "note": "millions of tiny hairs"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 450,
+   "line": "cilia sweep it backward,",
+   "note": "cilia wave, slime moves"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 46,
+   "first": 498,
+   "line": "toward your throat. Each one",
+   "note": "flow to the throat"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 66,
+   "first": 544,
+   "line": "beats about 10 times a second.",
+   "note": "10 beats a second"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 35,
+   "first": 610,
+   "line": "You swallow it, and",
+   "note": "down to the stomach"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 645,
+   "line": "your stomach acid destroys",
+   "note": "stomach acid pool"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 681,
+   "line": "most of what got caught.",
+   "note": "germs dissolve"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 28,
+   "first": 726,
+   "line": "Gross, sure,",
+   "note": "Pip disgusted then shrug"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 78,
+   "first": 754,
+   "line": "but it's how we stay healthy, and it means",
+   "note": "HEALTHY, loop"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "snot/voice.wav",
+  "sfx": "snot/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3964,
+  "music": "snot/music.wav",
+  "musicVol": 0.1031
+ }
+}
