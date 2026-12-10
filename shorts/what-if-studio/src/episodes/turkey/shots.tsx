@@ -53,7 +53,7 @@ const Sandwich: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 
 export const S1 = say({ set: 'kitchen', expr: [[0, 'tired']], look: 0.4, yaw: 0.15, extra: () => <Turkey x={1150} y={700} s={0.7} /> });
 export const S2 = say({
   set: 'kitchen', expr: [[0, 'tired'], [10, 'yawn']], look: 0.4, yaw: 0.15,
-  extra: (t) => <g><Turkey x={1150} y={700} s={0.7} /><Stamp x={960} y={690} t={t - 14} text="NOT THE TURKEY" size={50} /></g>,
+  extra: (t) => <g><Turkey x={1190} y={700} s={0.7} /><Stamp x={880} y={590} t={t - 14} text="NOT THE TURKEY" size={44} /></g>,
 });
 
 // ---------- S3, S14, S4: tryptophan ----------
@@ -66,17 +66,17 @@ export const S3: React.FC<ShotProps> = ({ t }) => (
 );
 const Bars: React.FC<{ t: number; soy: number; grow: number }> = ({ t, soy, grow }) => {
   const B = [{ n: 'TURKEY', v: 1, c: ORANGE }, { n: 'CHICKEN', v: 1.05, c: YELLOW }, { n: 'SOYBEANS', v: 1.9, c: SOY }];
-  const base = 640, unit = 190;
+  const base = 530, unit = 150;
   return (
     <g>
       <line x1={680} x2={1240} y1={base} y2={base} stroke={SCH.line} strokeWidth={5} />
       {B.map((b, i) => {
         const k = i === 2 ? soy : grow;
         const h = unit * b.v * easeOut(k);
-        const x = 760 + i * 200;
+        const x = 780 + i * 180;
         return (
           <g key={b.n}>
-            <rect x={x - 60} y={base - h} width={120} height={h} rx={10} fill={b.c} opacity={0.85} style={{ filter: `drop-shadow(0 0 10px ${b.c})` }} />
+            <rect x={x - 55} y={base - h} width={110} height={h} rx={10} fill={b.c} opacity={0.85} style={{ filter: `drop-shadow(0 0 10px ${b.c})` }} />
             <SchLabel x={x} y={base + 50} t={k > 0 ? 20 : -1} text={b.n} size={30} color={b.c} />
           </g>
         );
@@ -89,15 +89,15 @@ export const S14: React.FC<ShotProps> = ({ t }) => (
     <Schematic t={t + 40} />
     <SchLabel x={960} y={170} t={t} text="TRYPTOPHAN" size={50} color={CYAN} />
     <Bars t={t} soy={0} grow={clamp((t - 2) / 12)} />
-    <PopText x={860} y={300} t={t - 16} text="SAME" size={64} color="#FFFFFF" />
+    <PopText x={870} y={260} t={t - 16} text="SAME" size={64} color="#FFFFFF" />
   </g>
 );
 export const S4: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(1000, 460, kf(t, [[0, 1.0], [54, 1.06]]))}>
+  <g transform={camT(960, 460, kf(t, [[0, 1.0], [54, 1.04]]))}>
     <Schematic t={t + 80} />
     <SchLabel x={960} y={170} t={t} text="TRYPTOPHAN" size={50} color={CYAN} />
     <Bars t={t} soy={clamp((t - 2) / 16)} grow={1} />
-    <PopText x={1160} y={230} t={t - 18} text="x2" size={80} color={SOY} />
+    <PopText x={1050} y={300} t={t - 18} text="x2" size={80} color={SOY} />
   </g>
 );
 
@@ -143,7 +143,7 @@ export const S9: React.FC<ShotProps> = ({ t }) => (
 
 // ---------- S10, S16: the switch ----------
 const Switch: React.FC<{ t: number; k: number }> = ({ t, k }) => (
-  <g>
+  <g transform="translate(0 -110)">
     <rect x={820} y={300} width={280} height={360} rx={40} fill={SCH.ground} stroke={SCH.line} strokeWidth={6} />
     <SchLabel x={960} y={270} t={99} text="GO" size={36} color={k < 0.5 ? ORANGE : SCH.dim} />
     <SchLabel x={960} y={710} t={99} text="REST" size={36} color={k > 0.5 ? CYAN : SCH.dim} />
@@ -155,14 +155,14 @@ export const S10: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 480, 1.0)}>
     <Schematic t={t + 200} />
     <Switch t={t} k={easeOut(clamp((t - 6) / 14))} />
-    <PopText x={960} y={170} t={t - 2} text="SWITCH" size={80} color={YELLOW} />
+    <PopText x={960} y={90} t={t - 2} text="SWITCH" size={80} color={YELLOW} />
   </g>
 );
 export const S16: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 480, kf(t, [[0, 1.0], [56, 1.06]]))}>
     <Schematic t={t + 240} />
     <Switch t={t} k={1} />
-    <PopText x={960} y={170} t={t - 2} text="REST + DIGEST" size={72} color={CYAN} />
+    <PopText x={960} y={90} t={t - 2} text="REST + DIGEST" size={72} color={CYAN} />
   </g>
 );
 

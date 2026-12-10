@@ -16,7 +16,6 @@ const Mark: React.FC<{ x: number; y: number; t: number; text: string; color?: st
 export const S1 = roof({
   x: 900, expr: [[0, 'happy']], sunY: 700, zoom: [1.3, 1.2], camY: 560,
   keys: [{ f: 0, p: { squash: 0.03 } }, { f: 10, p: { squash: -0.06, armL: { a: 20, b: 4 }, armR: { a: 20, b: 4 } }, ease: easeOut }],
-  extra: (t, p) => <Mark x={p.x} y={p.y - 250} t={t - 4} text="+1 CM" />,
 });
 
 export const S2 = say({ set: 'roof', expr: [[0, 'worried']], look: 0.5 });
@@ -29,7 +28,7 @@ const Spine: React.FC<{ squeeze: number; glow?: number }> = ({ squeeze, glow = 0
   const total = n * bone + (n - 1) * disc;
   const y0 = 470 - total / 2 + 20;
   return (
-    <g>
+    <g transform="translate(960 420) scale(0.8) translate(-960 -490)">
       {Array.from({ length: n }).map((_, i) => {
         const y = y0 + i * (bone + disc);
         return (

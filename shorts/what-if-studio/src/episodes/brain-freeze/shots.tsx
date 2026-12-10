@@ -69,7 +69,7 @@ export const S5: React.FC<ShotProps> = ({ t }) => (
     <HeadProfile t={20}>
       <Artery w={lerp(8, 26, easeOut(clamp((t - 6) / 20)))} t={t} />
     </HeadProfile>
-    <PopText x={960} y={170} t={t - 4} text="ARTERY WIDENS" size={72} color={BLOOD} />
+    <PopText x={960} y={170} t={t - 4} text="ARTERY WIDENS" size={62} color={BLOOD} />
   </g>
 );
 export const S6: React.FC<ShotProps> = ({ t }) => (
@@ -78,7 +78,7 @@ export const S6: React.FC<ShotProps> = ({ t }) => (
     <HeadProfile t={20}>
       <Artery w={26} flow={1} t={t} />
     </HeadProfile>
-    <PopText x={1000} y={200} t={t - 2} text="BLOOD FLOODS IN" size={60} color={BLOOD} />
+    <PopText x={960} y={200} t={t - 2} text="BLOOD FLOODS IN" size={54} color={BLOOD} />
   </g>
 );
 export const S7: React.FC<ShotProps> = ({ t }) => {
@@ -92,7 +92,7 @@ export const S7: React.FC<ShotProps> = ({ t }) => {
           <path key={i} d={`M ${1040 + (i % 3) * 30} ${360 + i * 40} q 40 -20 70 ${10 - i * 6}`} stroke={ORANGE} strokeWidth={6} fill="none" strokeLinecap="round" opacity={on * (0.6 + 0.4 * Math.sin(t / 3 + i))} style={{ filter: `drop-shadow(0 0 10px ${SCH.glow})` }} />
         ))}
       </HeadProfile>
-      <PopText x={960} y={170} t={t - 4} text="NERVES: PAIN!" size={72} color={ORANGE} />
+      <PopText x={960} y={170} t={t - 4} text="NERVES: PAIN!" size={64} color={ORANGE} />
     </g>
   );
 };
@@ -128,9 +128,9 @@ export const S12 = say({
   set: 'kitchen', expr: [[0, 'smug']], look: 0, yaw: 0.05, label: 'TONGUE UP', color: ORANGE, at: 2, size: 92,
   extra: (t) => (
     <g opacity={clamp((t - 6) / 6)}>
-      <path d="M 1180 700 q -60 -40 -110 -40" stroke={YELLOW} strokeWidth={10} fill="none" strokeLinecap="round" />
+      <path d="M 1180 620 q -60 -40 -110 -40" stroke={YELLOW} strokeWidth={10} fill="none" strokeLinecap="round" />
       <path d="M 1070 660 l 30 -20 m -30 20 l 26 22" stroke={YELLOW} strokeWidth={10} fill="none" strokeLinecap="round" />
-      <PopText x={1090} y={740} t={t - 8} text="WARM IT" size={50} color={YELLOW} />
+      <PopText x={1090} y={660} t={t - 8} text="WARM IT" size={50} color={YELLOW} />
     </g>
   ),
 });

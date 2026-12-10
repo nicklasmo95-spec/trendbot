@@ -36,11 +36,11 @@ const Finger: React.FC<{ x: number; y: number; w: number; s?: number; line?: boo
 // ---------- S1 / S2: Pip looks at a wrinkly fingertip ----------
 export const S1 = say({
   set: 'kitchen', expr: [[0, 'neutral'], [30, 'worried']], look: 0.5, yaw: 0.2,
-  extra: (t) => <Finger x={1130} y={lerp(860, 560, easeOut(clamp(t / 12)))} w={clamp((t - 14) / 30)} s={0.9} />,
+  extra: (t) => <Finger x={1150} y={lerp(860, 480, easeOut(clamp(t / 12)))} w={clamp((t - 14) / 30)} s={0.72} />,
 });
 export const S2 = say({
   set: 'kitchen', expr: [[0, 'shock']], look: 0.5, yaw: 0.2,
-  extra: (t) => <g><Finger x={1130} y={560} w={1} s={0.9} /><Stamp x={960} y={240} t={t - 2} text="ON PURPOSE" size={70} /></g>,
+  extra: (t) => <g><Finger x={1150} y={480} w={1} s={0.72} /><Stamp x={960} y={240} t={t - 2} text="ON PURPOSE" size={70} /></g>,
 });
 
 // ---------- S3 / S14: the myth ----------
@@ -90,8 +90,8 @@ const TwoFingers: React.FC<{ t: number; stamp?: boolean }> = ({ t, stamp }) => (
   <g>
     <Finger x={820} y={300} w={0} line t={t} />
     <Finger x={1100} y={300} w={1} line t={t} />
-    <line x1={820} y1={560} x2={820} y2={720} stroke={YELLOW} strokeWidth={6} />
-    <line x1={1100} y1={560} x2={1100} y2={720} stroke={YELLOW} strokeWidth={6} />
+    <line x1={820} y1={560} x2={820} y2={640} stroke={YELLOW} strokeWidth={6} />
+    <line x1={1100} y1={560} x2={1100} y2={640} stroke={YELLOW} strokeWidth={6} />
     <g stroke={BLOOD} strokeWidth={10} strokeLinecap="round" opacity={clamp((t - 4) / 4)}>
       <line x1={790} y1={610} x2={850} y2={670} /><line x1={850} y1={610} x2={790} y2={670} />
     </g>
@@ -135,7 +135,7 @@ export const S16: React.FC<ShotProps> = ({ t }) => (
 export const S9: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 500, kf(t, [[0, 1.0], [46, 1.08]]))}>
     <Schematic t={t + 220} />
-    <Finger x={960} y={260} w={1} s={1.4} line />
+    <Finger x={960} y={230} w={1} s={1.2} line />
     {Array.from({ length: 10 }).map((_, i) => {
       const k = ((t / 26 + i / 10) % 1);
       const side = i % 2 ? 1 : -1;
@@ -150,15 +150,15 @@ export const S10 = words({ top: 'ONE TEST IN', lines: ['2013', 'WET MARBLES'], c
 export const S17: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 500, 1.0)}>
     <Schematic t={t + 260} />
-    <rect x={700} y={600} width={160} height={110} rx={16} fill="none" stroke={SCH.line} strokeWidth={5} />
-    <rect x={1060} y={600} width={160} height={110} rx={16} fill="none" stroke={SCH.line} strokeWidth={5} />
+    <rect x={700} y={510} width={160} height={110} rx={16} fill="none" stroke={SCH.line} strokeWidth={5} />
+    <rect x={1060} y={510} width={160} height={110} rx={16} fill="none" stroke={SCH.line} strokeWidth={5} />
     {Array.from({ length: 6 }).map((_, i) => {
       const k = clamp((t - i * 7) / 12);
       const x = lerp(740 + (i % 3) * 40, 1100 + (i % 3) * 40, easeOut(k));
-      const y = 640 + Math.floor(i / 3) * 34 - Math.sin(k * Math.PI) * 140;
+      const y = 550 + Math.floor(i / 3) * 34 - Math.sin(k * Math.PI) * 140;
       return <circle key={i} cx={x} cy={y} r={18} fill={WATER} stroke={SCH.line} strokeWidth={3} />;
     })}
-    <Finger x={lerp(780, 1140, (t % 12) / 12)} y={330} w={1} s={0.7} line />
+    <Finger x={lerp(780, 1140, (t % 12) / 12)} y={250} w={1} s={0.6} line />
     <PopText x={960} y={190} t={t - 2} text="WRINKLY FINGERS" size={58} color={CYAN} />
   </g>
 );
@@ -170,5 +170,5 @@ export const S19 = words({ top: 'FOUND', lines: ['NO', 'DIFFERENCE'], colors: ['
 export const S12 = say({ set: 'kitchen', expr: [[0, 'smug']], look: 0.2, label: 'CLEVER.', color: YELLOW, at: 2, size: 104 });
 export const S13 = say({
   set: 'kitchen', expr: [[0, 'cool'], [10, 'happy']], look: 0.1, glint: 0.6, glintColor: WATER, label: 'WET MODE: ON', color: WATER, at: 3, size: 64,
-  extra: (t) => <Finger x={1130} y={560} w={1} s={0.9} />,
+  extra: (t) => <Finger x={1150} y={480} w={1} s={0.72} />,
 });

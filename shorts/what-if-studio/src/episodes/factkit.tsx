@@ -122,6 +122,8 @@ export const roof = (o: {
 /** Screen-space hook text (1080 x 1920) shown from frame 0 until frame `until`: the hook's number or question, big. */
 export const hookScreen = (text: string, until: () => number, color = YELLOW, size = 140): React.FC<{ f: number }> => ({ f }) => {
   if (f >= until()) return null;
+  // fit the longest line inside the frame (about 0.62 em per character, 960 px usable at the 1.05 pop)
+  size = Math.min(size, 920 / (0.62 * Math.max(...text.split('\n').map((l) => l.length))));
   const s = 1 + 0.05 * Math.sin(Math.min(1, f / 10) * Math.PI);
   return (
     <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>

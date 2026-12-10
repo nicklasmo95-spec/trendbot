@@ -109,7 +109,7 @@ export const S16: React.FC<ShotProps> = ({ t }) => {
 // ---------- S5: the feeling meter drains ----------
 export const S5: React.FC<ShotProps> = ({ t }) => {
   const v = lerp(1, 0.06, easeOut(clamp((t - 4) / 30)));
-  const H = 420, top = 250;
+  const H = 360, top = 230;
   return (
     <g transform={camT(960, 500, 1.0)}>
       <Schematic t={t + 160} />
@@ -117,7 +117,7 @@ export const S5: React.FC<ShotProps> = ({ t }) => {
       <rect x={890} y={top} width={140} height={H} rx={20} fill="none" stroke={SCH.line} strokeWidth={6} />
       <rect x={902} y={top + 12 + (H - 24) * (1 - v)} width={116} height={(H - 24) * v} rx={12} fill={v > 0.3 ? ORANGE : '#FF4D5E'} style={{ filter: `drop-shadow(0 0 14px ${ORANGE})` }} />
       <Arrow x0={1120} y0={300} x1={1120} y1={600} t={t - 6} color={RED} bend={0} />
-      <text x={960} y={730} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={64} fill={SCH.line}>{Math.round(v * 100)}%</text>
+      <text x={960} y={660} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={64} fill={SCH.line}>{Math.round(v * 100)}%</text>
     </g>
   );
 };
@@ -126,11 +126,11 @@ export const S6 = words({ lines: ['ALMOST', 'ZERO'], colors: ['#F6EFE3', '#FF4D5
 // ---------- S7 / S8: someone else's fingers ----------
 export const S7 = say({
   set: 'study', expr: [[0, 'neutral'], [16, 'shock']], look: 0.4,
-  extra: (t) => <g><Hand x={lerp(1420, 1150, easeOut(clamp((t - 2) / 12)))} y={760} t={t} s={1} rot={-14} /><PopText x={960} y={240} t={t - 14} text="SURPRISE!" size={92} color={YELLOW} /></g>,
+  extra: (t) => <g><Hand x={lerp(1420, 1150, easeOut(clamp((t - 2) / 12)))} y={690} t={t} s={1} rot={-14} /><PopText x={960} y={240} t={t - 14} text="SURPRISE!" size={92} color={YELLOW} /></g>,
 });
 export const S8 = say({
   set: 'roof', expr: [[0, 'happy']], look: 0, yaw: 0.05, glint: 0.4,
-  extra: (t) => <g transform={`translate(${Math.sin(t * 1.6) * 6} 0)`}><HaHa t={t} /><Hand x={1160} y={770} t={t * 1.4} rot={-14} /></g>,
+  extra: (t) => <g transform={`translate(${Math.sin(t * 1.6) * 6} 0)`}><HaHa t={t} /><Hand x={1160} y={690} t={t * 1.4} rot={-14} /></g>,
 });
 
 // ---------- S9 - S13: the 1999 tickle robot ----------
