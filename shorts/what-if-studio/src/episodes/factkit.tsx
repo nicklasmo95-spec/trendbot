@@ -127,3 +127,12 @@ export const hookScreen = (text: string, until: () => number, color = YELLOW, si
 };
 
 export { Sparkle, FloatLabel, lerp, clamp, easeOut, kf, backOut, basePose };
+
+/** A head in profile (facing right) drawn as a line on the schematic, with the brain inside. s scales about (960, 450). */
+export const HeadProfile: React.FC<{ t: number; s?: number; brain?: string; brainFill?: number; children?: React.ReactNode }> = ({ t, s = 0.85, brain = SCH.dim, brainFill = 0, children }) => (
+  <g transform={`translate(960 450) scale(${s}) translate(-960 -450)`}>
+    <path d="M 1050 820 L 1050 720 C 1160 700 1190 640 1170 600 L 1210 560 L 1170 530 C 1200 380 1080 270 950 280 C 800 290 720 400 740 520 C 750 600 800 650 850 680 L 850 820" stroke={SCH.line} strokeWidth={5} fill="none" strokeDasharray={1600} strokeDashoffset={1600 * (1 - clamp(t / 14))} />
+    <path d="M 790 470 C 780 380 860 320 950 320 C 1050 320 1120 380 1110 460 C 1100 520 1030 540 960 530 C 880 540 800 530 790 470 Z" fill={brain} fillOpacity={brainFill} stroke={brain} strokeWidth={4} />
+    {children}
+  </g>
+);

@@ -1,0 +1,304 @@
+{
+ "id": "BrainFreeze",
+ "slug": "brain-freeze",
+ "topic": "Your brain can't feel pain",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-14/05-brain-freeze-without-pain-sensors.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Your brain can't feel pain, but brain freeze still hurts."
+  },
+  {
+   "beat": "line 2",
+   "text": "The brain itself has no pain sensors."
+  },
+  {
+   "beat": "line 3",
+   "text": "When ice cold hits the roof of your mouth, an artery at the front of your brain widens."
+  },
+  {
+   "beat": "line 4",
+   "text": "Blood floods in, and nerves around that artery read the pressure as pain in your forehead."
+  },
+  {
+   "beat": "line 5",
+   "text": "Researchers triggered it in 13 volunteers and watched the blood flow change."
+  },
+  {
+   "beat": "line 6",
+   "text": "The fix: press your tongue to the roof of your mouth to warm it."
+  },
+  {
+   "beat": "line 7",
+   "text": "I've tested it, and it works. It's not your brain hurting, because"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Your brain can't feel pain",
+   "source": "Serrador J.M. et al. (2012) FASEB Journal, 'Cerebral vasodilation as a mechanism of ice-cream headache' (13 adults, transcranial Doppler); Hulihan J. (1997) BMJ, 'Ice cream headache'."
+  }
+ ],
+ "youtube": {
+  "title": "Your Brain Can't Feel Pain. So Why Does Brain Freeze Hurt? #Shorts",
+  "description": "Brain tissue has no pain receptors. Brain freeze comes from a brain artery suddenly widening when cold hits the roof of your mouth.\n\nSources: Serrador J.M. et al. (2012) FASEB Journal, 'Cerebral vasodilation as a mechanism of ice-cream headache' (13 adults, transcranial Doppler); Hulihan J. (1997) BMJ, 'Ice cream headache'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "brain freeze",
+   "ice cream",
+   "headache",
+   "brain",
+   "human body",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "Pip with an ice cream, grabs his forehead"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "OUCH"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "brain: zero pain sensors"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "ice cream, cold"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "the artery widens"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "blood floods in"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "nerves light up"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "pain in the forehead"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "researchers"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "13 volunteers"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "blood flow graph"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "THE FIX"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "tongue to the roof of the mouth"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "it works, happy"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "not your brain hurting"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "but"
+  },
+  {
+   "shot": "S3",
+   "at": "The"
+  },
+  {
+   "shot": "S4",
+   "at": "When"
+  },
+  {
+   "shot": "S5",
+   "at": "an"
+  },
+  {
+   "shot": "S6",
+   "at": "Blood"
+  },
+  {
+   "shot": "S7",
+   "at": "nerves"
+  },
+  {
+   "shot": "S8",
+   "at": "pain"
+  },
+  {
+   "shot": "S9",
+   "at": "Researchers"
+  },
+  {
+   "shot": "S15",
+   "at": "13"
+  },
+  {
+   "shot": "S10",
+   "at": "watched"
+  },
+  {
+   "shot": "S11",
+   "at": "The#2"
+  },
+  {
+   "shot": "S12",
+   "at": "press"
+  },
+  {
+   "shot": "S13",
+   "at": "I've"
+  },
+  {
+   "shot": "S14",
+   "at": "It's"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S5+2",
+    "select_draw",
+    0.12
+   ],
+   [
+    "S15+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S11+2",
+    "ding",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

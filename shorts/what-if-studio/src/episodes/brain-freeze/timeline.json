@@ -1,0 +1,274 @@
+{
+ "slug": "brain-freeze",
+ "title": " ",
+ "fps": 30,
+ "total": 851,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 46,
+   "t0": 0,
+   "t1": 46,
+   "line": "Your brain can't feel pain,"
+  },
+  {
+   "shot": "S2",
+   "a": 46,
+   "b": 114,
+   "t0": 0,
+   "t1": 68,
+   "line": "but brain freeze still hurts."
+  },
+  {
+   "shot": "S3",
+   "a": 114,
+   "b": 193,
+   "t0": 0,
+   "t1": 79,
+   "line": "The brain itself has no pain sensors."
+  },
+  {
+   "shot": "S4",
+   "a": 193,
+   "b": 267,
+   "t0": 0,
+   "t1": 74,
+   "line": "When ice cold hits the roof of your mouth,"
+  },
+  {
+   "shot": "S5",
+   "a": 267,
+   "b": 340,
+   "t0": 0,
+   "t1": 73,
+   "line": "an artery at the front of your brain widens."
+  },
+  {
+   "shot": "S6",
+   "a": 340,
+   "b": 381,
+   "t0": 0,
+   "t1": 41,
+   "line": "Blood floods in, and"
+  },
+  {
+   "shot": "S7",
+   "a": 381,
+   "b": 455,
+   "t0": 0,
+   "t1": 74,
+   "line": "nerves around that artery read the pressure"
+  },
+  {
+   "shot": "S8",
+   "a": 455,
+   "b": 496,
+   "t0": 0,
+   "t1": 41,
+   "line": "as pain in your forehead."
+  },
+  {
+   "shot": "S9",
+   "a": 496,
+   "b": 533,
+   "t0": 0,
+   "t1": 37,
+   "line": "Researchers triggered it in"
+  },
+  {
+   "shot": "S15",
+   "a": 533,
+   "b": 579,
+   "t0": 0,
+   "t1": 46,
+   "line": "13 volunteers"
+  },
+  {
+   "shot": "S10",
+   "a": 579,
+   "b": 633,
+   "t0": 0,
+   "t1": 54,
+   "line": "and watched the blood flow change."
+  },
+  {
+   "shot": "S11",
+   "a": 633,
+   "b": 658,
+   "t0": 0,
+   "t1": 25,
+   "line": "The fix:"
+  },
+  {
+   "shot": "S12",
+   "a": 658,
+   "b": 732,
+   "t0": 0,
+   "t1": 74,
+   "line": "press your tongue to the roof of your mouth to warm it."
+  },
+  {
+   "shot": "S13",
+   "a": 732,
+   "b": 780,
+   "t0": 0,
+   "t1": 48,
+   "line": "I've tested it, and it works."
+  },
+  {
+   "shot": "S14",
+   "a": 780,
+   "b": 851,
+   "t0": 0,
+   "t1": 71,
+   "line": "It's not your brain hurting, because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 46,
+   "first": 0,
+   "line": "Your brain can't feel pain,",
+   "note": "Pip with an ice cream, grabs his forehead"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 68,
+   "first": 46,
+   "line": "but brain freeze still hurts.",
+   "note": "OUCH"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 79,
+   "first": 114,
+   "line": "The brain itself has no pain sensors.",
+   "note": "brain: zero pain sensors"
+  },
+  {
+   "id": "S4",
+   "size": "close-up",
+   "key": 14,
+   "len": 74,
+   "first": 193,
+   "line": "When ice cold hits the roof of your mouth,",
+   "note": "ice cream, cold"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 73,
+   "first": 267,
+   "line": "an artery at the front of your brain widens.",
+   "note": "the artery widens"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 41,
+   "first": 340,
+   "line": "Blood floods in, and",
+   "note": "blood floods in"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 74,
+   "first": 381,
+   "line": "nerves around that artery read the pressure",
+   "note": "nerves light up"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 41,
+   "first": 455,
+   "line": "as pain in your forehead.",
+   "note": "pain in the forehead"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 14,
+   "len": 37,
+   "first": 496,
+   "line": "Researchers triggered it in",
+   "note": "researchers"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 46,
+   "first": 533,
+   "line": "13 volunteers",
+   "note": "13 volunteers"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 54,
+   "first": 579,
+   "line": "and watched the blood flow change.",
+   "note": "blood flow graph"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 25,
+   "first": 633,
+   "line": "The fix:",
+   "note": "THE FIX"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 74,
+   "first": 658,
+   "line": "press your tongue to the roof of your mouth to warm it.",
+   "note": "tongue to the roof of the mouth"
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 14,
+   "len": 48,
+   "first": 732,
+   "line": "I've tested it, and it works.",
+   "note": "it works, happy"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 14,
+   "len": 71,
+   "first": 780,
+   "line": "It's not your brain hurting, because",
+   "note": "not your brain hurting"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "brain-freeze/voice.wav",
+  "sfx": "brain-freeze/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3222,
+  "music": "brain-freeze/music.wav",
+  "musicVol": 0.0951
+ }
+}
