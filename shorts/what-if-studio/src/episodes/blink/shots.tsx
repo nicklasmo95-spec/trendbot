@@ -126,13 +126,13 @@ export const S10: React.FC<ShotProps> = ({ t }) => {
   return (
     <g transform={camT(960, 470, 1.0)}>
       <Schematic t={t + 240} />
-      <SchLabel x={960} y={230} t={t} text="BLINKS PER MINUTE" size={42} color={CYAN} />
-      <rect x={820} y={640 - v * 18} width={120} height={v * 18} rx={10} fill={CYAN} opacity={0.4} stroke={CYAN} strokeWidth={3} strokeDasharray={k > 0 ? '8 8' : undefined} />
-      <rect x={980} y={640 - v * 18} width={120} height={v * 18} rx={10} fill={k > 0.5 ? RED : CYAN} />
-      <line x1={760} x2={1160} y1={640} y2={640} stroke={SCH.line} strokeWidth={5} />
-      <SchLabel x={880} y={690} t={t} text="NORMAL" size={30} />
-      <SchLabel x={1040} y={690} t={t} text="SCREEN" size={30} color={RED} />
-      <PopText x={960} y={330} t={t - 12} text="– HALF" size={84} color={RED} />
+      <SchLabel x={960} y={200} t={t} text="BLINKS PER MINUTE" size={42} color={CYAN} />
+      <rect x={820} y={580 - 18 * 12} width={120} height={18 * 12} rx={10} fill={CYAN} />
+      <rect x={980} y={580 - v * 12} width={120} height={v * 12} rx={10} fill={k > 0.5 ? RED : CYAN} />
+      <line x1={760} x2={1160} y1={580} y2={580} stroke={SCH.line} strokeWidth={5} />
+      <SchLabel x={880} y={625} t={t} text="NORMAL" size={30} />
+      <SchLabel x={1040} y={625} t={t} text="SCREEN" size={30} color={RED} />
+      <PopText x={960} y={290} t={t - 12} text="– HALF" size={84} color={RED} />
     </g>
   );
 };
