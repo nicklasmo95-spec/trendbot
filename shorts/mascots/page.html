@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Poppins;src:url(../stickfig/web/fonts/Poppins-Bold.ttf);font-weight:700}body{margin:0;background:#000}</style></head>
+<body><canvas id="c"></canvas>
+<script src="../stickfig/web/lib.js"></script><script src="../stickfig/web/chars.js"></script><script src="../stickfig/web/env.js"></script><script src="../stickfig/web/props.js"></script><script src="mascots.js"></script>
+<script>
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+function bg(x, y, w, h, c) { const g = ctx.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, c[0]); g.addColorStop(1, c[1]); ctx.fillStyle = g; ctx.fillRect(x, y, w, h);
+  const R = rng(5); ctx.fillStyle = 'rgba(255,255,255,.5)'; for (let i = 0; i < 30; i++) { circle(ctx, x + R() * w, y + R() * h * .6, 1 + R() * 2); ctx.fill(); } }
+// overview sheet: 3x2 cards, each hero + 3 expressions
+window.sheet = (t = 0.4) => {
+  cv.width = 2160; cv.height = 2700; ctx.fillStyle = '#111018'; ctx.fillRect(0, 0, cv.width, cv.height);
+  text(ctx, 'MASKOT-KANDIDATER · The Unknown & Unsolved World', 1080, 80, 64, '#ffd23a', null);
+  MASCOTS.forEach((m, i) => { const cx = (i % 3) * 720, cy = 150 + Math.floor(i / 3) * 1270, w = 700, h = 1240;
+    ctx.save(); rrect(ctx, cx + 10, cy, w, h, 34); ctx.clip(); bg(cx + 10, cy, w, h, m.bg);
+    ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.fillRect(cx + 10, cy + 860, w, 380);
+    drawMascot(ctx, m.id, cx + 360, cy + 790, 620, t, 'idle');
+    text(ctx, (i + 1) + '. ' + m.name, cx + 360, cy + 905, 50, '#fff', INK, 10);
+    text(ctx, m.role, cx + 360, cy + 965, 34, '#ffd23a', null);
+    ['wow', 'smug', 'scared'].forEach((e, k) => drawMascot(ctx, m.id, cx + 140 + k * 220, cy + 1225, 210, t + k, e));
+    ctx.restore(); rrect(ctx, cx + 10, cy, w, h, 34); ctx.lineWidth = 6; ctx.strokeStyle = '#ffd23a'; ctx.stroke(); });
+};
+// single 1080x1920 animation frame: mascot m at time t (idle, then reacts)
+window.anim = (i, t) => {
+  cv.width = 1080; cv.height = 1920; const m = MASCOTS[i];
+  bg(0, 0, 1080, 1920, m.bg); ctx.fillStyle = 'rgba(0,0,0,.22)'; ctx.fillRect(0, 1350, 1080, 570);
+  const expr = t < 1.2 ? 'idle' : t < 2.1 ? 'wow' : t < 3.0 ? 'smug' : 'scared';
+  const pop = Math.min(1, t / .25);
+  drawMascot(ctx, m.id, 540, 1330, 1000 * (0.85 + .15 * backOut(pop)), t, expr);
+  text(ctx, m.name, 540, 1520, 92, '#fff', INK, 16); text(ctx, m.role, 540, 1620, 50, '#ffd23a', null);
+};
+window.ready = document.fonts.load('700 40px Poppins').then(() => true);
+</script></body></html>
