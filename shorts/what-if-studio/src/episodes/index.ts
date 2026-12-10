@@ -1,3 +1,4 @@
+import { footCircle } from './foot-circle';
 import { stomach } from './stomach';
 import { turkey } from './turkey';
 import { snot } from './snot';
@@ -17,4 +18,4 @@ import { painOff } from './pain-off';
 import { noSleep } from './no-sleep';
 import { totalRecall } from './total-recall';
 
-export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney, ringFinger, coldHands, snot, turkey, stomach];
+export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney, ringFinger, coldHands, snot, turkey, stomach, footCircle];

@@ -1,0 +1,304 @@
+{
+ "id": "FootCircle",
+ "slug": "foot-circle",
+ "topic": "Body Test 2: your foot flips",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/06-body-test-2-foot-circle.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Circle your right foot, then draw a 6. Your foot flips."
+  },
+  {
+   "beat": "line 2",
+   "text": "Sit down and make clockwise circles with your right foot."
+  },
+  {
+   "beat": "line 3",
+   "text": "Keep going, and with your right hand, draw the number 6 in the air."
+  },
+  {
+   "beat": "line 4",
+   "text": "Your foot probably just switched direction, and you couldn't stop it."
+  },
+  {
+   "beat": "line 5",
+   "text": "Your brain likes limbs on the same side to move in the same direction."
+  },
+  {
+   "beat": "line 6",
+   "text": "A 6 is drawn counterclockwise, so the two motions fight, and your hand wins."
+  },
+  {
+   "beat": "line 7",
+   "text": "Most of us fail it the first time. Rest for a second, then"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Body Test 2: your foot flips",
+   "source": "Baldissera F. et al. (1982) Experimental Brain Research, 'Kinematic coupling of hand and foot movements' (ipsilateral hand-foot coupling); Swinnen S.P. (2002) Nature Reviews Neuroscience, 'Intermanual coordination: from behavioural principles to neural-network interactions'."
+  }
+ ],
+ "youtube": {
+  "title": "Body Test #2: Your Foot Can't Do This #Shorts",
+  "description": "Body Test #2. Circle your right foot clockwise, then draw a 6 in the air with your right hand: for most people the foot switches direction. Movements of limbs on the same side of the body tend to couple, and a 6 is usually drawn counterclockwise.\n\nSources: Baldissera F. et al. (1982) Experimental Brain Research, 'Kinematic coupling of hand and foot movements' (ipsilateral hand-foot coupling); Swinnen S.P. (2002) Nature Reviews Neuroscience, 'Intermanual coordination: from behavioural principles to neural-network interactions'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "body test",
+   "foot test",
+   "brain",
+   "coordination",
+   "try this",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "foot circles"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "hand draws a 6"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "foot circle flips"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "sit down"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "foot clockwise circles"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "keep going"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "hand draws a 6"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "foot switches direction"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "couldn't stop it"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "body: same side limbs linked"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "same direction arrows"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "both arrows same way"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "6 is counterclockwise"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "fight"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "hand wins"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "most fail first time"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "try again: loop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S16",
+   "at": "draw"
+  },
+  {
+   "shot": "S2",
+   "at": "Your"
+  },
+  {
+   "shot": "S3",
+   "at": "Sit"
+  },
+  {
+   "shot": "S4",
+   "at": "make"
+  },
+  {
+   "shot": "S5",
+   "at": "Keep"
+  },
+  {
+   "shot": "S6",
+   "at": "draw"
+  },
+  {
+   "shot": "S7",
+   "at": "Your"
+  },
+  {
+   "shot": "S8",
+   "at": "and"
+  },
+  {
+   "shot": "S9",
+   "at": "Your"
+  },
+  {
+   "shot": "S10",
+   "at": "same"
+  },
+  {
+   "shot": "S17",
+   "at": "move"
+  },
+  {
+   "shot": "S11",
+   "at": "A"
+  },
+  {
+   "shot": "S12",
+   "at": "so"
+  },
+  {
+   "shot": "S13",
+   "at": "hand"
+  },
+  {
+   "shot": "S14",
+   "at": "Most"
+  },
+  {
+   "shot": "S15",
+   "at": "Rest"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S7+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S13+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

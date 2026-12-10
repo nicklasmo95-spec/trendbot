@@ -1,0 +1,308 @@
+{
+ "slug": "foot-circle",
+ "title": " ",
+ "fps": 30,
+ "total": 815,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 39,
+   "t0": 0,
+   "t1": 39,
+   "line": "Circle your right foot,"
+  },
+  {
+   "shot": "S16",
+   "a": 39,
+   "b": 78,
+   "t0": 0,
+   "t1": 39,
+   "line": "then draw a 6."
+  },
+  {
+   "shot": "S2",
+   "a": 78,
+   "b": 112,
+   "t0": 0,
+   "t1": 34,
+   "line": "Your foot flips."
+  },
+  {
+   "shot": "S3",
+   "a": 112,
+   "b": 135,
+   "t0": 0,
+   "t1": 23,
+   "line": "Sit down"
+  },
+  {
+   "shot": "S4",
+   "a": 135,
+   "b": 203,
+   "t0": 0,
+   "t1": 68,
+   "line": "and make clockwise circles with your right foot."
+  },
+  {
+   "shot": "S5",
+   "a": 203,
+   "b": 262,
+   "t0": 0,
+   "t1": 59,
+   "line": "Keep going, and with your right hand,"
+  },
+  {
+   "shot": "S6",
+   "a": 262,
+   "b": 317,
+   "t0": 0,
+   "t1": 55,
+   "line": "draw the number 6 in the air."
+  },
+  {
+   "shot": "S7",
+   "a": 317,
+   "b": 378,
+   "t0": 0,
+   "t1": 61,
+   "line": "Your foot probably just switched direction,"
+  },
+  {
+   "shot": "S8",
+   "a": 378,
+   "b": 416,
+   "t0": 0,
+   "t1": 38,
+   "line": "and you couldn't stop it."
+  },
+  {
+   "shot": "S9",
+   "a": 416,
+   "b": 460,
+   "t0": 0,
+   "t1": 44,
+   "line": "Your brain likes limbs on"
+  },
+  {
+   "shot": "S10",
+   "a": 460,
+   "b": 496,
+   "t0": 0,
+   "t1": 36,
+   "line": "the same side"
+  },
+  {
+   "shot": "S17",
+   "a": 496,
+   "b": 553,
+   "t0": 0,
+   "t1": 57,
+   "line": "to move in the same direction."
+  },
+  {
+   "shot": "S11",
+   "a": 553,
+   "b": 621,
+   "t0": 0,
+   "t1": 68,
+   "line": "A 6 is drawn counterclockwise,"
+  },
+  {
+   "shot": "S12",
+   "a": 621,
+   "b": 671,
+   "t0": 0,
+   "t1": 50,
+   "line": "so the two motions fight,"
+  },
+  {
+   "shot": "S13",
+   "a": 671,
+   "b": 705,
+   "t0": 0,
+   "t1": 34,
+   "line": "and your hand wins."
+  },
+  {
+   "shot": "S14",
+   "a": 705,
+   "b": 763,
+   "t0": 0,
+   "t1": 58,
+   "line": "Most of us fail it the first time."
+  },
+  {
+   "shot": "S15",
+   "a": 763,
+   "b": 815,
+   "t0": 0,
+   "t1": 52,
+   "line": "Rest for a second, then"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "insert",
+   "key": 14,
+   "len": 39,
+   "first": 0,
+   "line": "Circle your right foot,",
+   "note": "foot circles"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 14,
+   "len": 39,
+   "first": 39,
+   "line": "then draw a 6.",
+   "note": "hand draws a 6"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 14,
+   "len": 34,
+   "first": 78,
+   "line": "Your foot flips.",
+   "note": "foot circle flips"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "key": 14,
+   "len": 23,
+   "first": 112,
+   "line": "Sit down",
+   "note": "sit down"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 68,
+   "first": 135,
+   "line": "and make clockwise circles with your right foot.",
+   "note": "foot clockwise circles"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 59,
+   "first": 203,
+   "line": "Keep going, and with your right hand,",
+   "note": "keep going"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 55,
+   "first": 262,
+   "line": "draw the number 6 in the air.",
+   "note": "hand draws a 6"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 61,
+   "first": 317,
+   "line": "Your foot probably just switched direction,",
+   "note": "foot switches direction"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 38,
+   "first": 378,
+   "line": "and you couldn't stop it.",
+   "note": "couldn't stop it"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 44,
+   "first": 416,
+   "line": "Your brain likes limbs on",
+   "note": "body: same side limbs linked"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 460,
+   "line": "the same side",
+   "note": "same direction arrows"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 14,
+   "len": 57,
+   "first": 496,
+   "line": "to move in the same direction.",
+   "note": "both arrows same way"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 68,
+   "first": 553,
+   "line": "A 6 is drawn counterclockwise,",
+   "note": "6 is counterclockwise"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 14,
+   "len": 50,
+   "first": 621,
+   "line": "so the two motions fight,",
+   "note": "fight"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 14,
+   "len": 34,
+   "first": 671,
+   "line": "and your hand wins.",
+   "note": "hand wins"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 14,
+   "len": 58,
+   "first": 705,
+   "line": "Most of us fail it the first time.",
+   "note": "most fail first time"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 14,
+   "len": 52,
+   "first": 763,
+   "line": "Rest for a second, then",
+   "note": "try again: loop"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "foot-circle/voice.wav",
+  "sfx": "foot-circle/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.4396,
+  "music": "foot-circle/music.wav",
+  "musicVol": 0.0996
+ }
+}
