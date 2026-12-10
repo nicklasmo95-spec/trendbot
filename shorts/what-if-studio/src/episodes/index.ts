@@ -1,3 +1,4 @@
+import { pruney } from './pruney';
 import { tickle } from './tickle';
 import { brainFreeze } from './brain-freeze';
 import { taller } from './taller';
@@ -11,4 +12,4 @@ import { painOff } from './pain-off';
 import { noSleep } from './no-sleep';
 import { totalRecall } from './total-recall';
 
-export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle];
+export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney];

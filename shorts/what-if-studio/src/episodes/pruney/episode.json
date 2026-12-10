@@ -1,0 +1,345 @@
+{
+ "id": "Pruney",
+ "slug": "pruney",
+ "topic": "Pruney fingers are no accident",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-14/07-pruney-fingers-are-no-accident.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "After 5 minutes in water, your fingers wrinkle on purpose."
+  },
+  {
+   "beat": "line 2",
+   "text": "It's not your skin soaking up water, like most people think."
+  },
+  {
+   "beat": "line 3",
+   "text": "Your nerves tell the blood vessels under your skin to shrink."
+  },
+  {
+   "beat": "line 4",
+   "text": "Doctors noticed back in 1935 that fingers with cut nerves don't wrinkle at all."
+  },
+  {
+   "beat": "line 5",
+   "text": "Scientists think the wrinkles work like tire treads, channeling water away."
+  },
+  {
+   "beat": "line 6",
+   "text": "In one 2013 test, wrinkly fingers moved wet marbles 12% faster, but a 2014 retest found no difference."
+  },
+  {
+   "beat": "line 7",
+   "text": "I find that clever: your body switches to wet mode on its own, because"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Pruney fingers are no accident",
+   "source": "Lewis T. & Pickering G.W. (1935) Clinical Science, wrinkling absent after nerve injury; Wilder-Smith E. & Chow A. (2003) Muscle & Nerve, vasoconstriction in water-immersion wrinkling; Kareklas K., Nettle D. & Smulders T.V. (2013) Biology Letters, 'Water-induced finger wrinkles improve handling of wet objects'; Haseleu J. et al. (2014) PLOS ONE, 'Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects'."
+  }
+ ],
+ "youtube": {
+  "title": "Wrinkly Fingers in Water Are Not an Accident #Shorts",
+  "description": "Fingers wrinkle in water because nerves shrink the blood vessels under the skin. Fingers with cut nerves don't wrinkle, and one study found wrinkly fingers handle wet objects faster (a later retest did not).\n\nSources: Lewis T. & Pickering G.W. (1935) Clinical Science, wrinkling absent after nerve injury; Wilder-Smith E. & Chow A. (2003) Muscle & Nerve, vasoconstriction in water-immersion wrinkling; Kareklas K., Nettle D. & Smulders T.V. (2013) Biology Letters, 'Water-induced finger wrinkles improve handling of wet objects'; Haseleu J. et al. (2014) PLOS ONE, 'Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "pruney fingers",
+   "wrinkly fingers",
+   "nerves",
+   "evolution",
+   "human body",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip looks at a wrinkly fingertip"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "ON PURPOSE stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "SOAKING UP WATER? crossed out"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "Pip: most people think"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "finger cross-section, nerve pulse"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "vessels shrink, skin buckles"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "1935"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "cut nerve finger stays smooth"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "smooth: NO WRINKLES"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip close-up: WHY?"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "tire tread"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "water runs out through grooves"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "2013 test: wet marbles"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "wrinkly finger pushes marbles"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "12% FASTER"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "2014 retest: no difference"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "NO DIFFERENCE"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip smug: CLEVER"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "WET MODE: ON"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "wrinkle"
+  },
+  {
+   "shot": "S3",
+   "at": "It's"
+  },
+  {
+   "shot": "S14",
+   "at": "like"
+  },
+  {
+   "shot": "S4",
+   "at": "Your"
+  },
+  {
+   "shot": "S5",
+   "at": "under"
+  },
+  {
+   "shot": "S6",
+   "at": "Doctors"
+  },
+  {
+   "shot": "S7",
+   "at": "fingers"
+  },
+  {
+   "shot": "S15",
+   "at": "don't"
+  },
+  {
+   "shot": "S8",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S16",
+   "at": "tire"
+  },
+  {
+   "shot": "S9",
+   "at": "channeling"
+  },
+  {
+   "shot": "S10",
+   "at": "In"
+  },
+  {
+   "shot": "S17",
+   "at": "wrinkly"
+  },
+  {
+   "shot": "S18",
+   "at": "12%"
+  },
+  {
+   "shot": "S11",
+   "at": "but"
+  },
+  {
+   "shot": "S19",
+   "at": "found"
+  },
+  {
+   "shot": "S12",
+   "at": "I"
+  },
+  {
+   "shot": "S13",
+   "at": "wet"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S4+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S18+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S19+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S13+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

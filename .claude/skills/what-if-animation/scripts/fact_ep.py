@@ -70,6 +70,8 @@ export const {name} = defineEpisode({json.dumps(ep_id)}, {{
 }});
 """
 open(d / 'index.tsx', 'w').write(index)
+if not (d / 'shots.tsx').exists():  # stub until the real shots are written, so other renders still bundle
+    open(d / 'shots.tsx', 'w').write(''.join(f'export const {s} = () => null;\n' for s in uniq))
 reg = STUDIO / 'src' / 'episodes' / 'index.ts'
 r = reg.read_text()
 if f"from './{slug}'" not in r:

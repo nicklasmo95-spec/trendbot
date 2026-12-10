@@ -1,0 +1,342 @@
+{
+ "slug": "pruney",
+ "title": " ",
+ "fps": 30,
+ "total": 989,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 68,
+   "t0": 0,
+   "t1": 68,
+   "line": "After 5 minutes in water, your fingers"
+  },
+  {
+   "shot": "S2",
+   "a": 68,
+   "b": 112,
+   "t0": 0,
+   "t1": 44,
+   "line": "wrinkle on purpose."
+  },
+  {
+   "shot": "S3",
+   "a": 112,
+   "b": 168,
+   "t0": 0,
+   "t1": 56,
+   "line": "It's not your skin soaking up water,"
+  },
+  {
+   "shot": "S14",
+   "a": 168,
+   "b": 210,
+   "t0": 0,
+   "t1": 42,
+   "line": "like most people think."
+  },
+  {
+   "shot": "S4",
+   "a": 210,
+   "b": 260,
+   "t0": 0,
+   "t1": 50,
+   "line": "Your nerves tell the blood vessels"
+  },
+  {
+   "shot": "S5",
+   "a": 260,
+   "b": 306,
+   "t0": 0,
+   "t1": 46,
+   "line": "under your skin to shrink."
+  },
+  {
+   "shot": "S6",
+   "a": 306,
+   "b": 369,
+   "t0": 0,
+   "t1": 63,
+   "line": "Doctors noticed back in 1935"
+  },
+  {
+   "shot": "S7",
+   "a": 369,
+   "b": 413,
+   "t0": 0,
+   "t1": 44,
+   "line": "that fingers with cut nerves"
+  },
+  {
+   "shot": "S15",
+   "a": 413,
+   "b": 454,
+   "t0": 0,
+   "t1": 41,
+   "line": "don't wrinkle at all."
+  },
+  {
+   "shot": "S8",
+   "a": 454,
+   "b": 510,
+   "t0": 0,
+   "t1": 56,
+   "line": "Scientists think the wrinkles work like"
+  },
+  {
+   "shot": "S16",
+   "a": 510,
+   "b": 547,
+   "t0": 0,
+   "t1": 37,
+   "line": "tire treads,"
+  },
+  {
+   "shot": "S9",
+   "a": 547,
+   "b": 594,
+   "t0": 0,
+   "t1": 47,
+   "line": "channeling water away."
+  },
+  {
+   "shot": "S10",
+   "a": 594,
+   "b": 650,
+   "t0": 0,
+   "t1": 56,
+   "line": "In one 2013 test,"
+  },
+  {
+   "shot": "S17",
+   "a": 650,
+   "b": 718,
+   "t0": 0,
+   "t1": 68,
+   "line": "wrinkly fingers moved wet marbles"
+  },
+  {
+   "shot": "S18",
+   "a": 718,
+   "b": 763,
+   "t0": 0,
+   "t1": 45,
+   "line": "12%% faster,"
+  },
+  {
+   "shot": "S11",
+   "a": 763,
+   "b": 812,
+   "t0": 0,
+   "t1": 49,
+   "line": "but a 2014 retest"
+  },
+  {
+   "shot": "S19",
+   "a": 812,
+   "b": 857,
+   "t0": 0,
+   "t1": 45,
+   "line": "found no difference."
+  },
+  {
+   "shot": "S12",
+   "a": 857,
+   "b": 924,
+   "t0": 0,
+   "t1": 67,
+   "line": "I find that clever: your body switches"
+  },
+  {
+   "shot": "S13",
+   "a": 924,
+   "b": 989,
+   "t0": 0,
+   "t1": 65,
+   "line": "to wet mode on its own, because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 68,
+   "first": 0,
+   "line": "After 5 minutes in water, your fingers",
+   "note": "Pip looks at a wrinkly fingertip"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 44,
+   "first": 68,
+   "line": "wrinkle on purpose.",
+   "note": "ON PURPOSE stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 56,
+   "first": 112,
+   "line": "It's not your skin soaking up water,",
+   "note": "SOAKING UP WATER? crossed out"
+  },
+  {
+   "id": "S14",
+   "size": "close-up",
+   "key": 14,
+   "len": 42,
+   "first": 168,
+   "line": "like most people think.",
+   "note": "Pip: most people think"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 50,
+   "first": 210,
+   "line": "Your nerves tell the blood vessels",
+   "note": "finger cross-section, nerve pulse"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 46,
+   "first": 260,
+   "line": "under your skin to shrink.",
+   "note": "vessels shrink, skin buckles"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 63,
+   "first": 306,
+   "line": "Doctors noticed back in 1935",
+   "note": "1935"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 44,
+   "first": 369,
+   "line": "that fingers with cut nerves",
+   "note": "cut nerve finger stays smooth"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 41,
+   "first": 413,
+   "line": "don't wrinkle at all.",
+   "note": "smooth: NO WRINKLES"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 56,
+   "first": 454,
+   "line": "Scientists think the wrinkles work like",
+   "note": "Pip close-up: WHY?"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 14,
+   "len": 37,
+   "first": 510,
+   "line": "tire treads,",
+   "note": "tire tread"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 47,
+   "first": 547,
+   "line": "channeling water away.",
+   "note": "water runs out through grooves"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 56,
+   "first": 594,
+   "line": "In one 2013 test,",
+   "note": "2013 test: wet marbles"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 14,
+   "len": 68,
+   "first": 650,
+   "line": "wrinkly fingers moved wet marbles",
+   "note": "wrinkly finger pushes marbles"
+  },
+  {
+   "id": "S18",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 718,
+   "line": "12%% faster,",
+   "note": "12% FASTER"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 49,
+   "first": 763,
+   "line": "but a 2014 retest",
+   "note": "2014 retest: no difference"
+  },
+  {
+   "id": "S19",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 812,
+   "line": "found no difference.",
+   "note": "NO DIFFERENCE"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 67,
+   "first": 857,
+   "line": "I find that clever: your body switches",
+   "note": "Pip smug: CLEVER"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 65,
+   "first": 924,
+   "line": "to wet mode on its own, because",
+   "note": "WET MODE: ON"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "pruney/voice.wav",
+  "sfx": "pruney/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.3699,
+  "music": "pruney/music.wav",
+  "musicVol": 0.094
+ }
+}
