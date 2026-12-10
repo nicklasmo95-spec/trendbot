@@ -6,8 +6,8 @@
   "rate": "+8%",
   "slug": "you-spend-10-percent-with-eyes-shut",
   "youtube": {
-    "title": "You Go Blind for Over an Hour Every Day #Shorts",
-    "description": "You blink around 15-20 times a minute and each blink lasts a fraction of a second - together roughly 10% of your waking time. Your brain suppresses vision during blinks so the world doesn't go dark. Screens can cut blink rate sharply.\n\nSources: Volkmann F.C. et al. (1980) Science, 'Eye blinks and visual suppression'; Nakano T. et al. (2013) PNAS, blinks and attention; Patel S. et al. (1991) Optometry & Vision Science, reduced blink rate during VDU work.\n\n#Shorts #science #humanbody #biology",
+    "title": "You Go Blind for Almost an Hour Every Day #Shorts",
+    "description": "You blink around 15-20 times a minute and each blink lasts a fraction of a second - together roughly 5-10% of your waking time. Your brain suppresses vision during blinks so the world doesn't go dark. Screens can cut blink rate sharply.\n\nSources: Volkmann F.C. et al. (1980) Science, 'Eye blinks and visual suppression'; Nakano T. et al. (2013) PNAS, blinks and attention; Patel S. et al. (1991) Optometry & Vision Science, reduced blink rate during VDU work.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
       "blinking",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "You go blind for over 1 hour every day.",
+      "text": "You go blind for almost 1 hour every day.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -30,7 +30,7 @@
           "cuts": true,
           "cut0": 0
         },
-        "headline": "Blind 1 hour a day"
+        "headline": "Blind ~1 hour a day"
       },
       "keywords": [
         "eyes",
@@ -52,20 +52,20 @@
       ]
     },
     {
-      "text": "That's up to 10% of your waking day, in total darkness.",
+      "text": "That's about 5 to 10% of your waking day, with your eyes shut.",
       "visual": {
         "type": "bars",
         "title": "A 16-hour day",
         "items": [
           {
             "label": "Eyes open",
-            "value": 14.4,
-            "display": "~14.5 h"
+            "value": 15.0,
+            "display": "~15 h"
           },
           {
             "label": "Eyes shut",
-            "value": 1.6,
-            "display": "~1.5 h",
+            "value": 1.0,
+            "display": "~1 h",
             "highlight": true
           }
         ]
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "text": "You never notice it, and right now, as you watch this,",
+      "text": "You never notice it, but even while watching this, you keep blinking, and that's why",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
