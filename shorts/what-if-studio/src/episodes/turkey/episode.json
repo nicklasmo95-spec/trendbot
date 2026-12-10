@@ -1,0 +1,334 @@
+{
+ "id": "Turkey",
+ "slug": "turkey",
+ "topic": "The turkey isn't why you crash",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/04-turkey-is-not-why-you-crash.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "The turkey isn't why you crash after Christmas dinner."
+  },
+  {
+   "beat": "line 2",
+   "text": "Turkey has about as much tryptophan as chicken, and soybeans have nearly double."
+  },
+  {
+   "beat": "line 3",
+   "text": "So if turkey made you sleepy, every chicken sandwich would knock you out."
+  },
+  {
+   "beat": "line 4",
+   "text": "The real cause is the size: a holiday meal can pass 3,000 calories."
+  },
+  {
+   "beat": "line 5",
+   "text": "Big meals, plus sugar and alcohol, push your body into rest and digest mode."
+  },
+  {
+   "beat": "line 6",
+   "text": "Add a warm room and a long day, and your eyelids give up."
+  },
+  {
+   "beat": "line 7",
+   "text": "We'll all still blame the turkey this year, but now you know"
+  }
+ ],
+ "science": [
+  {
+   "claim": "The turkey isn't why you crash",
+   "source": "USDA FoodData Central (tryptophan content, roasted turkey and chicken, mature soybeans; approximate); Fernstrom J.D. (2013) Amino Acids, effects of food on brain tryptophan; University of Alabama at Birmingham, 'Holiday eating by the numbers' (~3,000 kcal holiday meal); Harvard Health Publishing, 'Does eating turkey make you sleepy?'."
+  }
+ ],
+ "youtube": {
+  "title": "Turkey Isn't Why You Get Sleepy After Christmas Dinner #Shorts",
+  "description": "Turkey contains tryptophan, but no more than chicken, and roughly half as much per gram as soybeans. The after-dinner crash comes mostly from the size of the meal, plus sugar, alcohol and a warm room.\n\nSources: USDA FoodData Central (tryptophan content, roasted turkey and chicken, mature soybeans; approximate); Fernstrom J.D. (2013) Amino Acids, effects of food on brain tryptophan; University of Alabama at Birmingham, 'Holiday eating by the numbers' (~3,000 kcal holiday meal); Harvard Health Publishing, 'Does eating turkey make you sleepy?'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "christmas dinner",
+   "turkey",
+   "tryptophan",
+   "food coma",
+   "myth",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip full and drowsy next to a turkey"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "NOT THE TURKEY stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "a turkey"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "tryptophan bars: turkey = chicken"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "soybeans bar nearly double"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "chicken sandwich"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "KNOCKED OUT x eyes"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "THE SIZE"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "a huge holiday plate"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "3,000 calories"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "plate + sugar + alcohol"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "REST AND DIGEST mode switch"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "REST AND DIGEST switch"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "set": "night",
+   "key": 14,
+   "note": "warm room, long day"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "long day: clock"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "eyelids give up"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "blame the turkey, loop"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "NOW YOU KNOW wink"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "crash"
+  },
+  {
+   "shot": "S3",
+   "at": "Turkey"
+  },
+  {
+   "shot": "S14",
+   "at": "tryptophan"
+  },
+  {
+   "shot": "S4",
+   "at": "soybeans"
+  },
+  {
+   "shot": "S5",
+   "at": "So"
+  },
+  {
+   "shot": "S6",
+   "at": "every"
+  },
+  {
+   "shot": "S7",
+   "at": "The"
+  },
+  {
+   "shot": "S8",
+   "at": "a"
+  },
+  {
+   "shot": "S15",
+   "at": "3,000"
+  },
+  {
+   "shot": "S9",
+   "at": "Big"
+  },
+  {
+   "shot": "S10",
+   "at": "push"
+  },
+  {
+   "shot": "S16",
+   "at": "rest"
+  },
+  {
+   "shot": "S11",
+   "at": "Add"
+  },
+  {
+   "shot": "S12",
+   "at": "and"
+  },
+  {
+   "shot": "S17",
+   "at": "and"
+  },
+  {
+   "shot": "S13",
+   "at": "We'll"
+  },
+  {
+   "shot": "S18",
+   "at": "but"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S4+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S6+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S15+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S17+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

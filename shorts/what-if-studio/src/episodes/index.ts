@@ -1,3 +1,4 @@
+import { turkey } from './turkey';
 import { snot } from './snot';
 import { coldHands } from './cold-hands';
 import { ringFinger } from './ring-finger';
@@ -15,4 +16,4 @@ import { painOff } from './pain-off';
 import { noSleep } from './no-sleep';
 import { totalRecall } from './total-recall';
 
-export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney, ringFinger, coldHands, snot];
+export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney, ringFinger, coldHands, snot, turkey];

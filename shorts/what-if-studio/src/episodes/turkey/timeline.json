@@ -1,0 +1,325 @@
+{
+ "slug": "turkey",
+ "title": " ",
+ "fps": 30,
+ "total": 863,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 33,
+   "t0": 0,
+   "t1": 33,
+   "line": "The turkey isn't why"
+  },
+  {
+   "shot": "S2",
+   "a": 33,
+   "b": 85,
+   "t0": 0,
+   "t1": 52,
+   "line": "you crash after Christmas dinner."
+  },
+  {
+   "shot": "S3",
+   "a": 85,
+   "b": 120,
+   "t0": 0,
+   "t1": 35,
+   "line": "Turkey has about as much"
+  },
+  {
+   "shot": "S14",
+   "a": 120,
+   "b": 170,
+   "t0": 0,
+   "t1": 50,
+   "line": "tryptophan as chicken,"
+  },
+  {
+   "shot": "S4",
+   "a": 170,
+   "b": 224,
+   "t0": 0,
+   "t1": 54,
+   "line": "and soybeans have nearly double."
+  },
+  {
+   "shot": "S5",
+   "a": 224,
+   "b": 277,
+   "t0": 0,
+   "t1": 53,
+   "line": "So if turkey made you sleepy,"
+  },
+  {
+   "shot": "S6",
+   "a": 277,
+   "b": 340,
+   "t0": 0,
+   "t1": 63,
+   "line": "every chicken sandwich would knock you out."
+  },
+  {
+   "shot": "S7",
+   "a": 340,
+   "b": 400,
+   "t0": 0,
+   "t1": 60,
+   "line": "The real cause is the size:"
+  },
+  {
+   "shot": "S8",
+   "a": 400,
+   "b": 441,
+   "t0": 0,
+   "t1": 41,
+   "line": "a holiday meal can pass"
+  },
+  {
+   "shot": "S15",
+   "a": 441,
+   "b": 495,
+   "t0": 0,
+   "t1": 54,
+   "line": "3,000 calories."
+  },
+  {
+   "shot": "S9",
+   "a": 495,
+   "b": 569,
+   "t0": 0,
+   "t1": 74,
+   "line": "Big meals, plus sugar and alcohol,"
+  },
+  {
+   "shot": "S10",
+   "a": 569,
+   "b": 597,
+   "t0": 0,
+   "t1": 28,
+   "line": "push your body into"
+  },
+  {
+   "shot": "S16",
+   "a": 597,
+   "b": 654,
+   "t0": 0,
+   "t1": 57,
+   "line": "rest and digest mode."
+  },
+  {
+   "shot": "S11",
+   "a": 654,
+   "b": 686,
+   "t0": 0,
+   "t1": 32,
+   "line": "Add a warm room"
+  },
+  {
+   "shot": "S12",
+   "a": 686,
+   "b": 725,
+   "t0": 0,
+   "t1": 39,
+   "line": "and a long day,"
+  },
+  {
+   "shot": "S17",
+   "a": 725,
+   "b": 765,
+   "t0": 0,
+   "t1": 40,
+   "line": "and your eyelids give up."
+  },
+  {
+   "shot": "S13",
+   "a": 765,
+   "b": 822,
+   "t0": 0,
+   "t1": 57,
+   "line": "We'll all still blame the turkey this year,"
+  },
+  {
+   "shot": "S18",
+   "a": 822,
+   "b": 863,
+   "t0": 0,
+   "t1": 41,
+   "line": "but now you know"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 33,
+   "first": 0,
+   "line": "The turkey isn't why",
+   "note": "Pip full and drowsy next to a turkey"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 52,
+   "first": 33,
+   "line": "you crash after Christmas dinner.",
+   "note": "NOT THE TURKEY stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 35,
+   "first": 85,
+   "line": "Turkey has about as much",
+   "note": "a turkey"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 50,
+   "first": 120,
+   "line": "tryptophan as chicken,",
+   "note": "tryptophan bars: turkey = chicken"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 54,
+   "first": 170,
+   "line": "and soybeans have nearly double.",
+   "note": "soybeans bar nearly double"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 14,
+   "len": 53,
+   "first": 224,
+   "line": "So if turkey made you sleepy,",
+   "note": "chicken sandwich"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 14,
+   "len": 63,
+   "first": 277,
+   "line": "every chicken sandwich would knock you out.",
+   "note": "KNOCKED OUT x eyes"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 60,
+   "first": 340,
+   "line": "The real cause is the size:",
+   "note": "THE SIZE"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 41,
+   "first": 400,
+   "line": "a holiday meal can pass",
+   "note": "a huge holiday plate"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 54,
+   "first": 441,
+   "line": "3,000 calories.",
+   "note": "3,000 calories"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 74,
+   "first": 495,
+   "line": "Big meals, plus sugar and alcohol,",
+   "note": "plate + sugar + alcohol"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 28,
+   "first": 569,
+   "line": "push your body into",
+   "note": "REST AND DIGEST mode switch"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 14,
+   "len": 57,
+   "first": 597,
+   "line": "rest and digest mode.",
+   "note": "REST AND DIGEST switch"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "key": 14,
+   "len": 32,
+   "first": 654,
+   "line": "Add a warm room",
+   "note": "warm room, long day"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 39,
+   "first": 686,
+   "line": "and a long day,",
+   "note": "long day: clock"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 14,
+   "len": 40,
+   "first": 725,
+   "line": "and your eyelids give up.",
+   "note": "eyelids give up"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 57,
+   "first": 765,
+   "line": "We'll all still blame the turkey this year,",
+   "note": "blame the turkey, loop"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "key": 14,
+   "len": 41,
+   "first": 822,
+   "line": "but now you know",
+   "note": "NOW YOU KNOW wink"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "turkey/voice.wav",
+  "sfx": "turkey/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.4056,
+  "music": "turkey/music.wav",
+  "musicVol": 0.1092
+ }
+}
