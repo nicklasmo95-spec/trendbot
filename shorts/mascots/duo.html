@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Poppins;src:url(../stickfig/web/fonts/Poppins-Bold.ttf);font-weight:700}body{margin:0}</style></head>
+<body><canvas id="c"></canvas>
+<script src="../stickfig/web/lib.js"></script><script src="../stickfig/web/chars.js"></script><script src="../stickfig/web/env.js"></script><script src="../stickfig/web/props.js"></script>
+<script>
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const NAVY = ['#121729', '#2a3150'];
+function bg(w, h, c = NAVY, stars = 40) { const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, c[0]); g.addColorStop(1, c[1]); ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+  const R = rng(5); ctx.fillStyle = 'rgba(255,255,255,.45)'; for (let i = 0; i < stars; i++) { circle(ctx, R() * w, R() * h * .7, 1 + R() * 2); ctx.fill(); } }
+window.sheet = () => { cv.width = 2160; cv.height = 2400; bg(2160, 2400);
+  text(ctx, 'MASKOTTER v2 · The Unknown & Unsolved World', 1080, 90, 64, '#d4a03a', null);
+  text(ctx, 'MR. QUESTION · logo og hjørne-cameo', 540, 200, 46, '#fff', null); text(ctx, 'PROFESSOR DUST · fortæller', 1620, 200, 46, '#fff', null);
+  drawQMark(ctx, 540, 1150, 900, .3, 'calm'); drawProfessor(ctx, { x: 1620, y: 1150, s: 820, t: .3, mood: 'grave', props: 'both' });
+  ['calm', 'wow', 'suspicious', 'scared'].forEach((m, i) => { drawQMark(ctx, 150 + i * 260, 1750, 330, i + .3, m, { noBlink: true }); text(ctx, m.toUpperCase(), 150 + i * 260, 1810, 30, '#d4a03a', null); });
+  ['warm', 'grave', 'wow', 'smug', 'scared'].forEach((m, i) => { drawProfessor(ctx, { x: 1180 + i * 215, y: 1750, s: 330, t: i, mood: m }); text(ctx, m.toUpperCase(), 1180 + i * 215, 1810, 30, '#d4a03a', null); });
+  // in-video mock: professor narrates, Mr. Question cameo
+  ctx.save(); ctx.translate(380, 1880); ctx.scale(.25, .25); rrect(ctx, 0, 0, 1080, 1920, 40); ctx.clip(); nightSky(ctx); drawMoon(ctx, 820, 300, 90);
+  ctx.fillStyle = '#2b3a2a'; ctx.fillRect(0, 1250, 1080, 700); drawProfessor(ctx, { x: 420, y: 1240, s: 560, mood: 'grave', props: 'candle', t: 1 }); qCameo(ctx, 1, 1, 'suspicious');
+  text(ctx, 'in 1872 a ship', 540, 1340, 70, '#fff', INK, 12); ctx.restore();
+  ctx.save(); ctx.translate(1320, 1880); ctx.scale(.25, .25); rrect(ctx, 0, 0, 1080, 1920, 40); ctx.clip(); drawSky(ctx, '#3ea6ee', '#c9ecfb'); ctx.fillStyle = '#7fb069'; ctx.fillRect(0, 1250, 1080, 700);
+  drawProfessor(ctx, { x: 420, y: 1240, s: 560, mood: 'wow', props: 'book', t: 1 }); qCameo(ctx, 2, 1, 'wow'); text(ctx, '1,746 people', 540, 1340, 70, '#fff', INK, 12); ctx.restore();
+  text(ctx, 'Sådan ser de ud i en video', 1080, 2380 - 0, 34, '#aaa', null);
+};
+window.avatar = () => { cv.width = 800; cv.height = 800; const g = ctx.createRadialGradient(400, 380, 60, 400, 400, 560); g.addColorStop(0, '#2f3a63'); g.addColorStop(1, '#0e1222'); ctx.fillStyle = g; ctx.fillRect(0, 0, 800, 800);
+  drawQMark(ctx, 400, 745, 640, .3, 'calm', { noLegs: true, shadow: false, still: true, noBlink: true }); };
+window.banner = () => { cv.width = 2560; cv.height = 1440; bg(2560, 1440, NAVY, 90);
+  ctx.fillStyle = 'rgba(0,0,0,.25)'; ctx.fillRect(0, 900, 2560, 540);
+  // everything inside the YouTube safe area (x 507-2053, y 509-931)
+  text(ctx, 'THE UNKNOWN &', 1280, 640, 96, '#fff', INK, 16); text(ctx, 'UNSOLVED WORLD', 1280, 750, 96, '#fff', INK, 16);
+  text(ctx, 'Strange history · unsolved mysteries', 1280, 845, 40, '#d4a03a', null);
+  drawProfessor(ctx, { x: 700, y: 925, s: 400, t: .5, mood: 'warm', props: 'candle' }); drawQMark(ctx, 1870, 925, 390, .5, 'suspicious', { noBlink: true }); };
+window.anim = (t) => { cv.width = 1080; cv.height = 1920; nightSky(ctx); drawMoon(ctx, 820, 300, 90); ctx.fillStyle = '#26304a'; ctx.fillRect(0, 1250, 1080, 700);
+  const mood = t < 1.5 ? 'warm' : t < 3 ? 'grave' : t < 4.2 ? 'wow' : 'smug';
+  drawProfessor(ctx, { x: 420, y: 1240, s: 620, t, mood, props: 'candle', bob: Math.sin(t * 2.4) * .006 });
+  qCameo(ctx, t, (t - 2.2) / .4, t < 4 ? 'suspicious' : 'wow');
+  text(ctx, 'PROFESSOR DUST + MR. QUESTION', 540, 1560, 56, '#fff', INK, 10); };
+window.ready = document.fonts.load('700 40px Poppins').then(() => true);
+</script></body></html>

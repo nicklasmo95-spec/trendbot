@@ -251,3 +251,99 @@ function laughText(ctx, x, y, size, t, a = 1, seed = 1) {
 function musicNote(ctx, x, y, s, col = '#fff') {
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ellipse(ctx, 0, 0, 22, 16, -.4); fillStroke(ctx, col, 5); line(ctx, 18, -6, 18, -80, 6); line(ctx, 18, -80, 50, -60, 6); ctx.restore();
 }
+
+// ================= channel mascots (unknownworld): Professor Dust (narrator) + Mr. Question (logo / corner cameo) =================
+function profHair(ctx, hx, hy, hr) {
+  ctx.save(); ctx.strokeStyle = INK; ctx.lineWidth = hr * .07;
+  const puffs = [[.95, -.15, .28], [1.08, .12, .24], [.8, -.45, .24], [.98, .38, .18]];
+  for (const sd of [-1, 1]) for (const [dx, dy, r] of puffs) { circle(ctx, hx + sd * hr * dx, hy + hr * dy, hr * r); ctx.fillStyle = '#ecebe4'; ctx.fill(); ctx.stroke(); }
+  for (const sd of [-1, 1]) for (const [dx, dy, r] of puffs) { circle(ctx, hx + sd * hr * dx, hy + hr * dy, hr * r - hr * .035); ctx.fillStyle = '#ecebe4'; ctx.fill(); }
+  ctx.restore();
+}
+function profFront(ctx, hx, hy, hr, grave) {
+  ctx.save(); ctx.lineWidth = hr * .07; ctx.strokeStyle = INK;
+  for (const sd of [-1, 1]) { circle(ctx, hx + sd * hr * .38, hy - hr * .03, hr * .26); ctx.fillStyle = grave ? 'rgba(160,190,220,.28)' : 'rgba(200,230,255,.3)'; ctx.fill(); ctx.stroke(); }
+  ctx.beginPath(); ctx.moveTo(hx - hr * .12, hy - hr * .05); ctx.quadraticCurveTo(hx, hy - hr * .14, hx + hr * .12, hy - hr * .05); ctx.stroke();
+  // moustache: droops when grave
+  const d = grave ? .1 : 0; ctx.fillStyle = '#ecebe4'; ctx.lineWidth = hr * .06; ctx.beginPath();
+  ctx.moveTo(hx, hy + hr * .28); ctx.quadraticCurveTo(hx - hr * .3, hy + hr * (.18 + d), hx - hr * .55, hy + hr * (.36 + d * 2)); ctx.quadraticCurveTo(hx - hr * .3, hy + hr * (.42 + d), hx, hy + hr * .34);
+  ctx.quadraticCurveTo(hx + hr * .3, hy + hr * (.42 + d), hx + hr * .55, hy + hr * (.36 + d * 2)); ctx.quadraticCurveTo(hx + hr * .3, hy + hr * (.18 + d), hx, hy + hr * .28); ctx.fill(); ctx.stroke();
+  ctx.restore();
+}
+function profCandle(ctx, x, y, s, t) {
+  ctx.save(); ctx.translate(x, y); ctx.strokeStyle = INK; ctx.lineWidth = s * .08;
+  ctx.beginPath(); ctx.ellipse(0, 0, s * .55, s * .16, 0, 0, TAU); ctx.fillStyle = '#b8892e'; ctx.fill(); ctx.stroke();
+  rrect(ctx, -s * .18, -s * .9, s * .36, s * .9, s * .05); fillStroke(ctx, '#f1e8d2', s * .08);
+  const fl = 1 + Math.sin(t * 17) * .08;
+  const g = ctx.createRadialGradient(0, -s * 1.15, 0, 0, -s * 1.15, s * 1.6); g.addColorStop(0, 'rgba(255,215,120,.5)'); g.addColorStop(1, 'rgba(255,200,100,0)'); ctx.fillStyle = g; ctx.fillRect(-s * 1.7, -s * 2.8, s * 3.4, s * 3.4);
+  ctx.beginPath(); ctx.moveTo(0, -s * .9); ctx.quadraticCurveTo(s * .2, -s * 1.1, 0, -s * (1.35 * fl)); ctx.quadraticCurveTo(-s * .2, -s * 1.1, 0, -s * .9); ctx.fillStyle = '#ffb02e'; ctx.fill(); ctx.lineWidth = s * .05; ctx.stroke();
+  ctx.restore();
+}
+function profBook(ctx, x, y, s, ang = 0) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); rrect(ctx, -s * .5, -s * .35, s, s * .7, s * .05); fillStroke(ctx, '#6e2a2a', s * .06);
+  ctx.fillStyle = '#e8d9b0'; ctx.fillRect(s * .38, -s * .3, s * .08, s * .6); text(ctx, '?', -s * .05, s * .02, s * .5, '#d4a03a', null); ctx.restore();
+}
+// Professor Dust, the channel narrator. o: drawStick options + mood 'warm'|'grave'|'wow'|'smug'|'scared', props 'book'|'candle'|'both'|'none'
+const PROF_FACE = { warm: { eyes: 'normal', mouth: 'smile' }, grave: { eyes: 'half', mouth: 'flat', browAng: .22 }, wow: { eyes: 'wide', mouth: 'o', browUp: 1 },
+  smug: { eyes: 'smug', mouth: 'smirk', browOne: 1 }, scared: { eyes: 'wide', mouth: 'teeth', browAng: -.3 } };
+const PROFESSOR = { cols: ['#6a5a4a', '#5e4f40'], hat: 'none', belt: false, vest: '#7a2a2a' };
+function drawProfessor(ctx, o) {
+  const mood = o.mood || 'warm', grave = mood === 'grave', s = o.s || 400, t = o.t || 0, pr = o.props || 'none';
+  const f = Object.assign({}, PROF_FACE[mood] || PROF_FACE.warm, o.face || {});
+  const arms = o.arms || (pr === 'none' ? { L: [.35, -.15], R: [.35, -.15] } : { L: { ik: [-.26, -.42] }, R: { ik: [.24, -.5] } });
+  drawStick(ctx, Object.assign({}, PROFESSOR, o, { face: f, arms, headBack: profHair, headFront: (c, hx, hy, hr) => profFront(c, hx, hy, hr, grave) }));
+  const fl = o.flip || 1;
+  if (pr === 'book' || pr === 'both') profBook(ctx, o.x - fl * s * .26, o.y - s * .45, s * .16, -.2 * fl);
+  if (pr === 'candle' || pr === 'both') profCandle(ctx, o.x + fl * s * .25, o.y - s * .48, s * .07, t);
+}
+// Mr. Question: antique-gold living "?" with a pocket watch. Logo, avatar and corner cameo. mood 'calm'|'wow'|'suspicious'|'scared'
+const QGOLD = '#d4a03a', QGOLD_SH = '#a87a24';
+function drawQMark(ctx, x, y, s, t = 0, mood = 'calm', o = {}) {
+  const bob = o.still ? 0 : Math.abs(Math.sin(t * 3)) * s * .012, lw = s * .028;
+  ctx.save(); ctx.translate(x, y); if (o.flip) ctx.scale(-1, 1);
+  if (o.shadow !== false) { ellipse(ctx, 0, 0, s * .17, s * .03); ctx.fillStyle = 'rgba(20,10,20,.25)'; ctx.fill(); }
+  if (!o.noLegs) { line(ctx, -s * .05, -s * .2, -s * .09, -s * .01, lw); line(ctx, s * .05, -s * .2, s * .09, -s * .01, lw);
+    for (const sd of [-1, 1]) { ellipse(ctx, sd * s * .11, -s * .005, s * .045, s * .022); ctx.fillStyle = INK; ctx.fill(); } }
+  ctx.translate(0, -bob);
+  const path = () => { ctx.beginPath(); ctx.arc(0, -s * .72, s * .2, Math.PI * 1.05, Math.PI * 2.45); ctx.quadraticCurveTo(-s * .02, -s * .5, 0, -s * .4); };
+  ctx.lineCap = 'round'; path(); ctx.lineWidth = s * .25; ctx.strokeStyle = INK; ctx.stroke(); path(); ctx.lineWidth = s * .21; ctx.strokeStyle = QGOLD; ctx.stroke();
+  ctx.save(); path(); ctx.lineWidth = s * .21; ctx.strokeStyle = QGOLD_SH; ctx.globalAlpha = .55; ctx.setLineDash([s * .02, s * 2]); ctx.restore();
+  // inner shade on the right side of the hook
+  ctx.save(); ctx.beginPath(); ctx.arc(0, -s * .72, s * .2, -.6, .9); ctx.lineWidth = s * .07; ctx.strokeStyle = QGOLD_SH; ctx.globalAlpha = .6; ctx.stroke(); ctx.restore();
+  circle(ctx, 0, -s * .2, s * .11); fillStroke(ctx, QGOLD, s * .02);
+  ctx.save(); circle(ctx, 0, -s * .2, s * .11); ctx.clip(); circle(ctx, s * .05, -s * .16, s * .1); ctx.fillStyle = QGOLD_SH; ctx.globalAlpha = .5; ctx.fill(); ctx.restore();
+  if (!o.noArms) {
+    // left arm on hip, right arm holds a swinging pocket watch
+    line(ctx, -s * .07, -s * .3, -s * .17, -s * .25, lw); line(ctx, -s * .17, -s * .25, -s * .1, -s * .19, lw);
+    const sw = Math.sin(t * 2.2) * .35, hxr = s * .2, hyr = -s * .36;
+    line(ctx, s * .07, -s * .3, hxr, hyr, lw); circle(ctx, hxr, hyr, s * .022); ctx.fillStyle = INK; ctx.fill();
+    const wx = hxr + Math.sin(sw) * s * .12, wy = hyr + Math.cos(sw) * s * .12;
+    ctx.save(); ctx.setLineDash([s * .012, s * .008]); line(ctx, hxr, hyr, wx, wy, s * .008, '#8a6a2a'); ctx.restore();
+    circle(ctx, wx, wy + s * .035, s * .042); fillStroke(ctx, '#e9c46a', s * .012); circle(ctx, wx, wy + s * .035, s * .03); fillStroke(ctx, '#fbf4e2', s * .006);
+    line(ctx, wx, wy + s * .035, wx, wy + s * .015, s * .006); line(ctx, wx, wy + s * .035, wx + s * .015, wy + s * .04, s * .006);
+  }
+  // face on the top of the hook: narrow, knowing eyes by default
+  const ex = -s * .01, ey = -s * .925, er = s * .036, blink = !o.noBlink && ((t * 1.3 + 2) % 3.1) < .12;
+  for (const sd of [-1, 1]) { const cx = ex + sd * s * .065;
+    if (blink) { line(ctx, cx - er, ey, cx + er, ey, er * .45); continue; }
+    const big = mood === 'wow' || mood === 'scared' ? 1.25 : 1;
+    circle(ctx, cx, ey, er * big); ctx.fillStyle = '#fff'; ctx.fill(); ctx.lineWidth = er * .3; ctx.strokeStyle = INK; ctx.stroke();
+    circle(ctx, cx + er * .1, ey + er * .12, er * (mood === 'scared' ? .3 : .48)); ctx.fillStyle = INK; ctx.fill();
+    if (mood === 'calm' || mood === 'suspicious') { // heavy upper lid
+      const lid = mood === 'suspicious' && sd > 0 ? .25 : .55; ctx.save(); circle(ctx, cx, ey, er * 1.05); ctx.clip(); ctx.fillStyle = QGOLD_SH; ctx.fillRect(cx - er * 1.2, ey - er * 1.2, er * 2.4, er * (1.2 * lid + .45)); ctx.restore();
+      line(ctx, cx - er * 1.05, ey - er * (1.2 - 1.2 * lid - .45) - er * 0.0, cx + er * 1.05, ey - er * (1.2 - 1.2 * lid - .45), er * .32); }
+    // brows
+    const ba = mood === 'scared' ? -.35 : mood === 'suspicious' ? (sd > 0 ? -.1 : .35) : mood === 'wow' ? 0 : .12, byy = ey - er * (mood === 'wow' ? 2.1 : 1.6);
+    ctx.save(); ctx.translate(cx, byy); ctx.rotate(sd * ba); line(ctx, -er * .9, 0, er * .9, 0, er * .38); ctx.restore(); }
+  const mx = -s * .01, my = -s * .862, mw = s * .045; ctx.save(); ctx.lineWidth = mw * .2; ctx.strokeStyle = INK; ctx.lineCap = 'round';
+  if (mood === 'wow') { ellipse(ctx, mx, my + mw * .1, mw * .26, mw * .34); ctx.fillStyle = '#5a1f2a'; ctx.fill(); ctx.stroke(); }
+  else if (mood === 'scared') { rrect(ctx, mx - mw * .55, my - mw * .1, mw * 1.1, mw * .45, mw * .15); ctx.fillStyle = '#fff'; ctx.fill(); ctx.stroke(); }
+  else { ctx.beginPath(); ctx.moveTo(mx - mw * .45, my + mw * .05); ctx.quadraticCurveTo(mx + mw * .1, my + mw * .22, mx + mw * .55, my - mw * .12); ctx.stroke(); }
+  ctx.restore();
+  ctx.restore();
+}
+// corner cameo: Mr. Question peeks in from the bottom-right corner (keep clear of the caption band y 1250-1420)
+function qCameo(ctx, t, k, mood = 'calm', side = 1) {
+  if (k <= 0) return; const e = backOut(clamp(k)), x = side > 0 ? 1080 - 150 : 150;
+  ctx.save(); ctx.translate(0, (1 - e) * 400); drawQMark(ctx, x, 1250, 300, t, mood, { flip: side < 0, shadow: false }); ctx.restore();
+}

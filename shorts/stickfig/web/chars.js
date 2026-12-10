@@ -73,6 +73,7 @@ function drawStick(ctx, o) {
   ctx.save(); ctx.translate(hx, hy); ctx.rotate(o.headTilt || 0); ctx.translate(-hx, -hy);
   if (sil) { circle(ctx, hx, hy, hr); ctx.fillStyle = sil; ctx.fill(); }
   else {
+    if (o.headBack) o.headBack(ctx, hx, hy, hr);  // (ours) hair etc. behind the head
     circle(ctx, hx, hy, hr); ctx.fillStyle = HEAD; ctx.fill();
     ctx.save(); circle(ctx, hx, hy, hr); ctx.clip(); circle(ctx, hx - .05, hy - .045, hr * 1.02); ctx.fillStyle = 'rgba(0,0,0,0)';
     ctx.beginPath(); ctx.arc(hx, hy, hr + .01, 0, TAU); ctx.arc(hx - .045, hy - .04, hr * 1.0, 0, TAU, true); ctx.fillStyle = HEAD_SH; ctx.fill(); ctx.restore();
@@ -89,6 +90,7 @@ function drawStick(ctx, o) {
   if (!sil) { circle(ctx, hx, hy, hr); fillStroke(ctx, null, lw); }
   // face
   drawFace(ctx, hx, hy, hr, o.face || {}, o, sil);
+  if (o.headFront && !sil) o.headFront(ctx, hx, hy, hr);  // (ours) glasses, moustache on top of the face
   ctx.restore();
   ctx.restore();
 }

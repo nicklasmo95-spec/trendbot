@@ -63,3 +63,9 @@ Skill: `.claude/skills/cartoon-3d-short` (fra fahniazz/claude-shorts-skills, MIT
 
 ## Branding
 Kanalen har allerede avatar og banner. Pipelinen lægger ikke vandmærke ind i videoerne; brug Studio → Tilpasning → Branding → Vandmærke, hvis du vil have ét.
+
+## Maskotter (valgt 10. dec 2026, se shorts/mascots/JURY.md)
+
+- **Professor Dust** er fortæller i alle stick-figure-videoer. Han bruger `drawProfessor` og humøret `grave` i mørke historier.
+- **Mr. Question** er profilbillede, banner og en kort hjørnereaktion (`qCameo`) ved twistet. Han er antikguld med et lommeur, så han ikke ligner Riddler. Brug aldrig grøn eller lilla til ham.
+- Filerne ligger i shorts/mascots/: `duo.html` og `duo.mjs` render sheet, avatar (800x800) og banner (2560x1440, safe area overholdt).
