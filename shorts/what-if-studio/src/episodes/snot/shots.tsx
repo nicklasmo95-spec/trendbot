@@ -23,7 +23,7 @@ const Stamp: React.FC<{ x: number; y: number; t: number; text: string; color?: s
 // ---------- S1 / S2: the gulp, the liter ----------
 export const S1 = say({
   set: 'kitchen', expr: [[0, 'neutral'], [12, 'oops']], look: 0.1,
-  extra: (t) => <g opacity={clamp((t - 10) / 3) * (1 - clamp((t - 26) / 4))}><circle cx={960} cy={820 - clamp((t - 10) / 16) * 40} r={22} fill={SNOT} opacity={0.8} /></g>,
+  extra: (t) => <g opacity={clamp((t - 10) / 3) * (1 - clamp((t - 26) / 4))}><circle cx={960} cy={720 - clamp((t - 10) / 16) * 30} r={20} fill={SNOT} opacity={0.8} /></g>,
 });
 export const S2: React.FC<ShotProps> = ({ t }) => {
   const f = easeOut(clamp((t - 2) / 26));
@@ -37,7 +37,7 @@ export const S2: React.FC<ShotProps> = ({ t }) => {
         <rect x={820} y={lerp(bot + 30, top + 80, f)} width={280} height={500} fill={SNOT} opacity={0.85} />
         <path d={`M 820 ${lerp(bot + 30, top + 80, f)} q 35 -12 70 0 q 35 12 70 0 q 35 -12 70 0 q 35 12 70 0`} fill={SNOT} transform={`translate(${Math.sin(t / 4) * 10} 0)`} />
       </g>
-      <PopText x={960} y={540} t={t - 6} text="1 LITER" size={84} color="#FFFFFF" />
+      <PopText x={960} y={540} t={t - 6} text="1 LITER" size={66} color="#FFFFFF" />
       
     </g>
   );
@@ -49,9 +49,9 @@ const Drip: React.FC<{ t: number; x: number; y: number }> = ({ t, x, y }) => {
   return <ellipse cx={x} cy={y + k * 60} rx={10} ry={14} fill={SNOT} opacity={1 - k} />;
 };
 export const S3: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(980, 470, kf(t, [[0, 1.0], [70, 1.08]]))}>
+  <g transform={camT(970, 470, kf(t, [[0, 1.0], [70, 1.04]]))}>
     <Schematic t={t + 40} />
-    <HeadProfile t={t + 10}>
+    <HeadProfile t={t + 10} dy={-60} neck={false}>
       {[[1110, 470, 34, 22], [1060, 420, 26, 18], [1070, 520, 30, 18]].map(([x, y, rx, ry], i) => (
         <ellipse key={i} cx={x} cy={y} rx={rx} ry={ry} fill={SNOT} fillOpacity={0.35 + 0.25 * Math.sin(t / 4 + i)} stroke={SNOT} strokeWidth={4} opacity={clamp((t - 4 - i * 3) / 6)} />
       ))}
@@ -151,11 +151,11 @@ export const S15: React.FC<ShotProps> = ({ t }) => (
 export const S8: React.FC<ShotProps> = ({ t }) => {
   const k = clamp((t - 2) / 26);
   return (
-    <g transform={camT(980, 500, 1.0)}>
+    <g transform={camT(970, 470, 1.0)}>
       <Schematic t={t + 280} />
-      <HeadProfile t={99}>
-        <path d="M 1110 480 C 1040 500 980 540 990 640 L 990 820" stroke={SNOT} strokeWidth={10} strokeDasharray="1 24" strokeLinecap="round" fill="none" strokeDashoffset={-t * 3} />
-        <circle cx={lerp(1110, 990, k)} cy={lerp(480, 700, k)} r={20} fill={SNOT} />
+      <HeadProfile t={99} dy={-60} neck={false}>
+        <path d="M 1110 480 C 1040 500 980 540 990 640 L 990 700" stroke={SNOT} strokeWidth={10} strokeDasharray="1 24" strokeLinecap="round" fill="none" strokeDashoffset={-t * 3} />
+        <circle cx={lerp(1110, 990, k)} cy={lerp(480, 690, k)} r={20} fill={SNOT} />
       </HeadProfile>
       <PopText x={960} y={170} t={t - 2} text="TO YOUR THROAT" size={68} color={SNOT} />
     </g>
