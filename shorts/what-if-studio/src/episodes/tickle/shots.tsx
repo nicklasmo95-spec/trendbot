@@ -48,7 +48,7 @@ const Hand: React.FC<{ x: number; y: number; t: number; s?: number; ghost?: bool
 const HaHa: React.FC<{ t: number }> = ({ t }) => (
   <g>
     {['HA', 'HA!', 'HA'].map((s, i) => (
-      <PopText key={i} x={[720, 1200, 760][i]} y={[420, 470, 640][i] + Math.sin(t * 0.8 + i) * 8} t={t - 4 - i * 4} text={s} size={64} color={YELLOW} rot={[-14, 12, -6][i]} />
+      <PopText key={i} x={[760, 1160, 800][i]} y={[420, 470, 640][i] + Math.sin(t * 0.8 + i) * 8} t={t - 4 - i * 4} text={s} size={64} color={YELLOW} rot={[-14, 12, -6][i]} />
     ))}
   </g>
 );
@@ -117,7 +117,7 @@ export const S5: React.FC<ShotProps> = ({ t }) => {
       <rect x={890} y={top} width={140} height={H} rx={20} fill="none" stroke={SCH.line} strokeWidth={6} />
       <rect x={902} y={top + 12 + (H - 24) * (1 - v)} width={116} height={(H - 24) * v} rx={12} fill={v > 0.3 ? ORANGE : '#FF4D5E'} style={{ filter: `drop-shadow(0 0 14px ${ORANGE})` }} />
       <Arrow x0={1120} y0={300} x1={1120} y1={600} t={t - 6} color={RED} bend={0} />
-      <text x={960} y={660} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={64} fill={SCH.line}>{Math.round(v * 100)}%</text>
+      <text x={960} y={660} textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={56} fill={SCH.line} opacity={clamp((t - 14) / 6)}>WAY DOWN</text>
     </g>
   );
 };
