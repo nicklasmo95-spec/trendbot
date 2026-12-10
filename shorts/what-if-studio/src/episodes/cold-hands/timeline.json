@@ -1,0 +1,325 @@
+{
+ "slug": "cold-hands",
+ "title": " ",
+ "fps": 30,
+ "total": 944,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 47,
+   "t0": 0,
+   "t1": 47,
+   "line": "In the cold, your body"
+  },
+  {
+   "shot": "S2",
+   "a": 47,
+   "b": 106,
+   "t0": 0,
+   "t1": 59,
+   "line": "sacrifices your fingers."
+  },
+  {
+   "shot": "S3",
+   "a": 106,
+   "b": 182,
+   "t0": 0,
+   "t1": 76,
+   "line": "Your core stays near 37 degrees,"
+  },
+  {
+   "shot": "S4",
+   "a": 182,
+   "b": 218,
+   "t0": 0,
+   "t1": 36,
+   "line": "while your fingertips"
+  },
+  {
+   "shot": "S14",
+   "a": 218,
+   "b": 263,
+   "t0": 0,
+   "t1": 45,
+   "line": "can drop below 15."
+  },
+  {
+   "shot": "S5",
+   "a": 263,
+   "b": 324,
+   "t0": 0,
+   "t1": 61,
+   "line": "Blood vessels in your skin clamp down"
+  },
+  {
+   "shot": "S6",
+   "a": 324,
+   "b": 391,
+   "t0": 0,
+   "t1": 67,
+   "line": "and keep warm blood around your organs."
+  },
+  {
+   "shot": "S7",
+   "a": 391,
+   "b": 428,
+   "t0": 0,
+   "t1": 37,
+   "line": "Your fingers go pale,"
+  },
+  {
+   "shot": "S15",
+   "a": 428,
+   "b": 476,
+   "t0": 0,
+   "t1": 48,
+   "line": "numb, and clumsy,"
+  },
+  {
+   "shot": "S8",
+   "a": 476,
+   "b": 542,
+   "t0": 0,
+   "t1": 66,
+   "line": "but your heart and brain stay warm."
+  },
+  {
+   "shot": "S9",
+   "a": 542,
+   "b": 614,
+   "t0": 0,
+   "t1": 72,
+   "line": "Then, after 5 to 10 minutes, your body"
+  },
+  {
+   "shot": "S10",
+   "a": 614,
+   "b": 681,
+   "t0": 0,
+   "t1": 67,
+   "line": "briefly reopens the vessels."
+  },
+  {
+   "shot": "S11",
+   "a": 681,
+   "b": 713,
+   "t0": 0,
+   "t1": 32,
+   "line": "Scientists call it"
+  },
+  {
+   "shot": "S17",
+   "a": 713,
+   "b": 761,
+   "t0": 0,
+   "t1": 48,
+   "line": "the hunting reaction:"
+  },
+  {
+   "shot": "S12",
+   "a": 761,
+   "b": 796,
+   "t0": 0,
+   "t1": 35,
+   "line": "a quick warm flush"
+  },
+  {
+   "shot": "S13",
+   "a": 796,
+   "b": 853,
+   "t0": 0,
+   "t1": 57,
+   "line": "so your fingers don't freeze."
+  },
+  {
+   "shot": "S18",
+   "a": 853,
+   "b": 901,
+   "t0": 0,
+   "t1": 48,
+   "line": "So when our hands feel like ice,"
+  },
+  {
+   "shot": "S19",
+   "a": 901,
+   "b": 944,
+   "t0": 0,
+   "t1": 43,
+   "line": "it's because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 47,
+   "first": 0,
+   "line": "In the cold, your body",
+   "note": "Pip shivers in snow on the roof"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 59,
+   "first": 47,
+   "line": "sacrifices your fingers.",
+   "note": "SACRIFICED stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 76,
+   "first": 106,
+   "line": "Your core stays near 37 degrees,",
+   "note": "body heat map, core 37"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 182,
+   "line": "while your fingertips",
+   "note": "fingertips drop below 15"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 218,
+   "line": "can drop below 15.",
+   "note": "thermometer drops to 15"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 61,
+   "first": 263,
+   "line": "Blood vessels in your skin clamp down",
+   "note": "skin vessel clamps shut"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 67,
+   "first": 324,
+   "line": "and keep warm blood around your organs.",
+   "note": "warm blood stays around the organs"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 14,
+   "len": 37,
+   "first": 391,
+   "line": "Your fingers go pale,",
+   "note": "pale numb fingers"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 428,
+   "line": "numb, and clumsy,",
+   "note": "NUMB + CLUMSY"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 66,
+   "first": 476,
+   "line": "but your heart and brain stay warm.",
+   "note": "heart and brain glow warm"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 72,
+   "first": 542,
+   "line": "Then, after 5 to 10 minutes, your body",
+   "note": "5 to 10 minutes"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 67,
+   "first": 614,
+   "line": "briefly reopens the vessels.",
+   "note": "vessel reopens, warm flush"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 14,
+   "len": 32,
+   "first": 681,
+   "line": "Scientists call it",
+   "note": "Pip: scientists call it"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 713,
+   "line": "the hunting reaction:",
+   "note": "HUNTING REACTION"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 35,
+   "first": 761,
+   "line": "a quick warm flush",
+   "note": "fingers flush pink, relief"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 57,
+   "first": 796,
+   "line": "so your fingers don't freeze.",
+   "note": "fingers saved, thumbs up"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "key": 14,
+   "len": 48,
+   "first": 853,
+   "line": "So when our hands feel like ice,",
+   "note": "hands like ice: loop"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 14,
+   "len": 43,
+   "first": 901,
+   "line": "it's because",
+   "note": "ON PURPOSE: loop"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "cold-hands/voice.wav",
+  "sfx": "cold-hands/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.415,
+  "music": "cold-hands/music.wav",
+  "musicVol": 0.0951
+ }
+}

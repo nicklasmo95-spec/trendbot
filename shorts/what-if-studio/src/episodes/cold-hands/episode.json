@@ -1,0 +1,329 @@
+{
+ "id": "ColdHands",
+ "slug": "cold-hands",
+ "topic": "Your body sacrifices your fingers in the cold",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/02-cold-hands-save-your-organs.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "In the cold, your body sacrifices your fingers."
+  },
+  {
+   "beat": "line 2",
+   "text": "Your core stays near 37 degrees, while your fingertips can drop below 15."
+  },
+  {
+   "beat": "line 3",
+   "text": "Blood vessels in your skin clamp down and keep warm blood around your organs."
+  },
+  {
+   "beat": "line 4",
+   "text": "Your fingers go pale, numb, and clumsy, but your heart and brain stay warm."
+  },
+  {
+   "beat": "line 5",
+   "text": "Then, after 5 to 10 minutes, your body briefly reopens the vessels."
+  },
+  {
+   "beat": "line 6",
+   "text": "Scientists call it the hunting reaction: a quick warm flush so your fingers don't freeze."
+  },
+  {
+   "beat": "line 7",
+   "text": "So when our hands feel like ice, it's because"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Your body sacrifices your fingers in the cold",
+   "source": "Lewis T. (1930) Heart, 'Observations upon the reactions of the vessels of the human skin to cold'; Daanen H.A.M. (2003) Eur. J. Applied Physiology, 'Finger cold-induced vasodilation: a review'; Castellani J.W. & Young A.J. (2016) Autonomic Neuroscience, human physiological responses to cold."
+  }
+ ],
+ "youtube": {
+  "title": "Why Your Hands Freeze First (On Purpose) #Shorts",
+  "description": "In the cold, blood vessels in the skin of your hands constrict to keep warm blood around your core organs. Fingertips can cool far below core temperature, and after 5-10 minutes the vessels briefly reopen - the 'hunting reaction' (cold-induced vasodilation).\n\nSources: Lewis T. (1930) Heart, 'Observations upon the reactions of the vessels of the human skin to cold'; Daanen H.A.M. (2003) Eur. J. Applied Physiology, 'Finger cold-induced vasodilation: a review'; Castellani J.W. & Young A.J. (2016) Autonomic Neuroscience, human physiological responses to cold.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "cold hands",
+   "winter",
+   "circulation",
+   "human body",
+   "hunting reaction",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "night",
+   "key": 14,
+   "note": "Pip shivers in snow on the roof"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "SACRIFICED stamp"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "body heat map, core 37"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "fingertips drop below 15"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "thermometer drops to 15"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "skin vessel clamps shut"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "warm blood stays around the organs"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "pale numb fingers"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "NUMB + CLUMSY"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "heart and brain glow warm"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "5 to 10 minutes"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "vessel reopens, warm flush"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "Pip: scientists call it"
+  },
+  {
+   "id": "S17",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "HUNTING REACTION"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "fingers flush pink, relief"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "fingers saved, thumbs up"
+  },
+  {
+   "id": "S18",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "hands like ice: loop"
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "ON PURPOSE: loop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "sacrifices"
+  },
+  {
+   "shot": "S3",
+   "at": "Your#2"
+  },
+  {
+   "shot": "S4",
+   "at": "while"
+  },
+  {
+   "shot": "S14",
+   "at": "drop"
+  },
+  {
+   "shot": "S5",
+   "at": "Blood"
+  },
+  {
+   "shot": "S6",
+   "at": "keep"
+  },
+  {
+   "shot": "S7",
+   "at": "Your#2"
+  },
+  {
+   "shot": "S15",
+   "at": "numb"
+  },
+  {
+   "shot": "S8",
+   "at": "but"
+  },
+  {
+   "shot": "S9",
+   "at": "Then"
+  },
+  {
+   "shot": "S10",
+   "at": "briefly"
+  },
+  {
+   "shot": "S11",
+   "at": "Scientists"
+  },
+  {
+   "shot": "S17",
+   "at": "hunting"
+  },
+  {
+   "shot": "S12",
+   "at": "a"
+  },
+  {
+   "shot": "S13",
+   "at": "so"
+  },
+  {
+   "shot": "S18",
+   "at": "So"
+  },
+  {
+   "shot": "S19",
+   "at": "it's"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S9+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S17+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S12+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}
