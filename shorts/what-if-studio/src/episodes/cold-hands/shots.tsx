@@ -38,7 +38,7 @@ const PipHand: React.FC<{ t: number; cold?: number; flush?: number; shake?: numb
   const col = flush > 0 ? `rgb(${255},${Math.round(lerp(235, 190, flush))},${Math.round(lerp(221, 190, flush))})` : `rgb(${Math.round(lerp(244, 214, cold))},${Math.round(lerp(235, 236, cold))},${Math.round(lerp(221, 248, cold))})`;
   const dx = Math.sin(t * 2.3) * 5 * shake;
   return (
-    <g transform={`translate(${1140 + dx} ${lerp(760, 560, easeOut(clamp(t / 10)))})`}>
+    <g opacity={clamp(t / 5)} transform={`translate(${1140 + dx} ${lerp(600, 560, easeOut(clamp(t / 10)))})`}>
       <rect x={-70} y={0} width={140} height={110} rx={40} fill={col} stroke={INK} strokeWidth={6} />
       {thumb ? <rect x={-20} y={-110} width={40} height={120} rx={20} fill={col} stroke={INK} strokeWidth={6} /> :
         [-52, -18, 18, 52].map((x, i) => <rect key={i} x={x - 15} y={-96 + Math.abs(x) * 0.4} width={30} height={104 - Math.abs(x) * 0.4} rx={15} fill={col} stroke={INK} strokeWidth={6} />)}
