@@ -1,0 +1,308 @@
+{
+ "slug": "blink",
+ "title": " ",
+ "fps": 30,
+ "total": 747,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 51,
+   "t0": 0,
+   "t1": 51,
+   "line": "You go blind for almost 1 hour"
+  },
+  {
+   "shot": "S2",
+   "a": 51,
+   "b": 79,
+   "t0": 0,
+   "t1": 28,
+   "line": "every day."
+  },
+  {
+   "shot": "S3",
+   "a": 79,
+   "b": 102,
+   "t0": 0,
+   "t1": 23,
+   "line": "You blink around"
+  },
+  {
+   "shot": "S14",
+   "a": 102,
+   "b": 146,
+   "t0": 0,
+   "t1": 44,
+   "line": "15 to 20 times"
+  },
+  {
+   "shot": "S15",
+   "a": 146,
+   "b": 176,
+   "t0": 0,
+   "t1": 30,
+   "line": "every minute."
+  },
+  {
+   "shot": "S4",
+   "a": 176,
+   "b": 243,
+   "t0": 0,
+   "t1": 67,
+   "line": "That's about 5 to 10%% of your waking day,"
+  },
+  {
+   "shot": "S5",
+   "a": 243,
+   "b": 279,
+   "t0": 0,
+   "t1": 36,
+   "line": "with your eyes shut."
+  },
+  {
+   "shot": "S6",
+   "a": 279,
+   "b": 345,
+   "t0": 0,
+   "t1": 66,
+   "line": "So why don't we ever see the world go black?"
+  },
+  {
+   "shot": "S7",
+   "a": 345,
+   "b": 390,
+   "t0": 0,
+   "t1": 45,
+   "line": "Your brain turns vision down"
+  },
+  {
+   "shot": "S16",
+   "a": 390,
+   "b": 427,
+   "t0": 0,
+   "t1": 37,
+   "line": "during each blink"
+  },
+  {
+   "shot": "S8",
+   "a": 427,
+   "b": 482,
+   "t0": 0,
+   "t1": 55,
+   "line": "and quietly fills the gap."
+  },
+  {
+   "shot": "S9",
+   "a": 482,
+   "b": 521,
+   "t0": 0,
+   "t1": 39,
+   "line": "Screens can cut your blink rate"
+  },
+  {
+   "shot": "S10",
+   "a": 521,
+   "b": 558,
+   "t0": 0,
+   "t1": 37,
+   "line": "by more than half,"
+  },
+  {
+   "shot": "S11",
+   "a": 558,
+   "b": 606,
+   "t0": 0,
+   "t1": 48,
+   "line": "which dries out your eyes."
+  },
+  {
+   "shot": "S12",
+   "a": 606,
+   "b": 639,
+   "t0": 0,
+   "t1": 33,
+   "line": "You never notice it,"
+  },
+  {
+   "shot": "S13",
+   "a": 639,
+   "b": 706,
+   "t0": 0,
+   "t1": 67,
+   "line": "but even while watching this, you keep blinking,"
+  },
+  {
+   "shot": "S17",
+   "a": 706,
+   "b": 747,
+   "t0": 0,
+   "t1": 41,
+   "line": "and that's why"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 51,
+   "first": 0,
+   "line": "You go blind for almost 1 hour",
+   "note": "Pip blinks"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 28,
+   "first": 51,
+   "line": "every day.",
+   "note": "black frame flash"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "key": 14,
+   "len": 23,
+   "first": 79,
+   "line": "You blink around",
+   "note": "Pip blinks fast"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 44,
+   "first": 102,
+   "line": "15 to 20 times",
+   "note": "15-20"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "key": 14,
+   "len": 30,
+   "first": 146,
+   "line": "every minute.",
+   "note": "every minute clock"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 67,
+   "first": 176,
+   "line": "That's about 5 to 10%% of your waking day,",
+   "note": "day bar 5-10% shut"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "key": 14,
+   "len": 36,
+   "first": 243,
+   "line": "with your eyes shut.",
+   "note": "eyes shut"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 14,
+   "len": 66,
+   "first": 279,
+   "line": "So why don't we ever see the world go black?",
+   "note": "why not black?"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 345,
+   "line": "Your brain turns vision down",
+   "note": "vision dial turns down"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "key": 14,
+   "len": 37,
+   "first": 390,
+   "line": "during each blink",
+   "note": "each blink: dimmed"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 55,
+   "first": 427,
+   "line": "and quietly fills the gap.",
+   "note": "brain fills the gap"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 14,
+   "len": 39,
+   "first": 482,
+   "line": "Screens can cut your blink rate",
+   "note": "Pip staring at a phone"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 37,
+   "first": 521,
+   "line": "by more than half,",
+   "note": "blink rate halves"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 14,
+   "len": 48,
+   "first": 558,
+   "line": "which dries out your eyes.",
+   "note": "dry eyes"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 33,
+   "first": 606,
+   "line": "You never notice it,",
+   "note": "never notice"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 67,
+   "first": 639,
+   "line": "but even while watching this, you keep blinking,",
+   "note": "you keep blinking: loop"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "key": 14,
+   "len": 41,
+   "first": 706,
+   "line": "and that's why",
+   "note": "that's why: loop"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "blink/voice.wav",
+  "sfx": "blink/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.4056,
+  "music": "blink/music.wav",
+  "musicVol": 0.1019
+ }
+}

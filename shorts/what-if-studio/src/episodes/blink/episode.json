@@ -1,0 +1,308 @@
+{
+ "id": "Blink",
+ "slug": "blink",
+ "topic": "10% of your day with your eyes shut",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-21/07-you-spend-10-percent-with-eyes-shut.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "You go blind for almost 1 hour every day."
+  },
+  {
+   "beat": "line 2",
+   "text": "You blink around 15 to 20 times every minute."
+  },
+  {
+   "beat": "line 3",
+   "text": "That's about 5 to 10% of your waking day, with your eyes shut."
+  },
+  {
+   "beat": "line 4",
+   "text": "So why don't we ever see the world go black?"
+  },
+  {
+   "beat": "line 5",
+   "text": "Your brain turns vision down during each blink and quietly fills the gap."
+  },
+  {
+   "beat": "line 6",
+   "text": "Screens can cut your blink rate by more than half, which dries out your eyes."
+  },
+  {
+   "beat": "line 7",
+   "text": "You never notice it, but even while watching this, you keep blinking, and that's why"
+  }
+ ],
+ "science": [
+  {
+   "claim": "10% of your day with your eyes shut",
+   "source": "Volkmann F.C. et al. (1980) Science, 'Eye blinks and visual suppression'; Nakano T. et al. (2013) PNAS, blinks and attention; Patel S. et al. (1991) Optometry & Vision Science, reduced blink rate during VDU work."
+  }
+ ],
+ "youtube": {
+  "title": "You Go Blind for Almost an Hour Every Day #Shorts",
+  "description": "You blink around 15-20 times a minute and each blink lasts a fraction of a second - together roughly 5-10% of your waking time. Your brain suppresses vision during blinks so the world doesn't go dark. Screens can cut blink rate sharply.\n\nSources: Volkmann F.C. et al. (1980) Science, 'Eye blinks and visual suppression'; Nakano T. et al. (2013) PNAS, blinks and attention; Patel S. et al. (1991) Optometry & Vision Science, reduced blink rate during VDU work.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "blinking",
+   "eyes",
+   "brain",
+   "screen time",
+   "human body",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "Pip blinks"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "black frame flash"
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "Pip blinks fast"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "15-20"
+  },
+  {
+   "id": "S15",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "every minute clock"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "day bar 5-10% shut"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "eyes shut"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "why not black?"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "vision dial turns down"
+  },
+  {
+   "id": "S16",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "each blink: dimmed"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "brain fills the gap"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "Pip staring at a phone"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "blink rate halves"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "dry eyes"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "never notice"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "you keep blinking: loop"
+  },
+  {
+   "id": "S17",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "that's why: loop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "every"
+  },
+  {
+   "shot": "S3",
+   "at": "You"
+  },
+  {
+   "shot": "S14",
+   "at": "15"
+  },
+  {
+   "shot": "S15",
+   "at": "every"
+  },
+  {
+   "shot": "S4",
+   "at": "That's"
+  },
+  {
+   "shot": "S5",
+   "at": "with"
+  },
+  {
+   "shot": "S6",
+   "at": "So"
+  },
+  {
+   "shot": "S7",
+   "at": "Your"
+  },
+  {
+   "shot": "S16",
+   "at": "during"
+  },
+  {
+   "shot": "S8",
+   "at": "and"
+  },
+  {
+   "shot": "S9",
+   "at": "Screens"
+  },
+  {
+   "shot": "S10",
+   "at": "by"
+  },
+  {
+   "shot": "S11",
+   "at": "which"
+  },
+  {
+   "shot": "S12",
+   "at": "You"
+  },
+  {
+   "shot": "S13",
+   "at": "but"
+  },
+  {
+   "shot": "S17",
+   "at": "and"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S14+2",
+    "counter_tick",
+    0.08
+   ],
+   [
+    "S8+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}
