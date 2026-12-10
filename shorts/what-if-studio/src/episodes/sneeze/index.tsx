@@ -12,5 +12,5 @@ export const sneeze = defineEpisode('Sneeze', {
   vertical: true,
   words: words as Word[],
   keys: ['sneeze', '8', 'meters', 'how', 'mit', 'cloud', 'tickle', 'brainstem', 'shut', '16', '160', 'myth', '1', '3', 'sunlight', 'brace'],
-  Screen: makeScreen(TL, { chip: ['SNEEZE:', '8 M'], chipShots: ['S1', 'S2'], titleShot: '-', lines: ['', '', ''] }),
+  Screen: makeScreen(TL, { chip: ['SNEEZE:', '8 M'], chipShots: [], titleShot: '-', lines: ['', '', ''] }),
 });
