@@ -157,7 +157,7 @@ export const S8: React.FC<ShotProps> = ({ t }) => {
         <path d="M 1110 480 C 1040 500 980 540 990 640 L 990 700" stroke={SNOT} strokeWidth={10} strokeDasharray="1 24" strokeLinecap="round" fill="none" strokeDashoffset={-t * 3} />
         <circle cx={lerp(1110, 990, k)} cy={lerp(480, 690, k)} r={20} fill={SNOT} />
       </HeadProfile>
-      <PopText x={960} y={170} t={t - 2} text="TO YOUR THROAT" size={68} color={SNOT} />
+      <PopText x={960} y={170} t={t - 2} text="TO YOUR THROAT" size={52} color={SNOT} />
     </g>
   );
 };
