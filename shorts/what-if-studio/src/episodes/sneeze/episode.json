@@ -1,0 +1,369 @@
+{
+ "id": "Sneeze",
+ "slug": "sneeze",
+ "topic": "Your sneeze can travel 8 meters",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-14/01-your-sneeze-travels-8-meters.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "One sneeze can reach 8 meters. How?"
+  },
+  {
+   "beat": "line 2",
+   "text": "MIT researchers filmed it with high-speed cameras, and the droplets ride a gas cloud."
+  },
+  {
+   "beat": "line 3",
+   "text": "It starts with one tiny tickle in your nose, then your brainstem takes over."
+  },
+  {
+   "beat": "line 4",
+   "text": "Your eyes slam shut, and almost nobody can keep them open."
+  },
+  {
+   "beat": "line 5",
+   "text": "The air leaves at about 16 kilometers per hour, not 160 like the myth says."
+  },
+  {
+   "beat": "line 6",
+   "text": "And up to 1 in 3 people sneeze just from looking at bright sunlight."
+  },
+  {
+   "beat": "line 7",
+   "text": "I'm one of them, so every sunny morning I brace myself, because"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Sneeze gas cloud carries droplets up to 7-8 m; exit speed ~4.5 m/s (16 km/h), not 160 km/h; photic sneeze reflex in up to ~1 in 3 people.",
+   "source": "Bourouiba L. et al. (2014) J. Fluid Mech., 'Violent expiratory events'; Bourouiba L. (2020) JAMA; Tang J.W. et al. (2013) PLOS ONE, sneeze airflow ~4.5 m/s; Breitenbach R.A. et al. (1993), photic sneeze reflex prevalence."
+  }
+ ],
+ "youtube": {
+  "title": "One Sneeze Can Reach 8 Meters. How? #Shorts",
+  "description": "High-speed cameras at MIT showed a sneeze is a turbulent gas cloud that carries droplets up to 7-8 meters. The 160 km/h sneeze is a myth.\n\nSources: Bourouiba L. et al. (2014) J. Fluid Mech., 'Violent expiratory events'; Bourouiba L. (2020) JAMA; Tang J.W. et al. (2013) PLOS ONE, sneeze airflow ~4.5 m/s; Breitenbach R.A. et al. (1993), photic sneeze reflex prevalence.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "sneeze",
+   "human body",
+   "photic sneeze",
+   "science facts",
+   "biology",
+   "reflexes"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 12,
+   "note": "wind-up and ACHOO, a cloud bursts out"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "rooftop soft",
+   "key": 10,
+   "note": "How?"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 40,
+   "note": "MIT high-speed camera: cloud along an 8 m ruler"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 20,
+   "note": "droplets ride a gas cloud"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "a tiny tickle in the nose"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 20,
+   "note": "the brainstem takes over"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "eyes slam shut"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 20,
+   "note": "16 km/h"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "160 is a myth"
+  },
+  {
+   "id": "S10",
+   "size": "wide",
+   "set": "rooftop",
+   "key": 20,
+   "note": "1 in 3 people"
+  },
+  {
+   "id": "S11",
+   "size": "medium",
+   "set": "rooftop sun",
+   "key": 20,
+   "note": "looks at the sun and sneezes"
+  },
+  {
+   "id": "S12",
+   "size": "medium push in",
+   "set": "rooftop morning",
+   "key": 30,
+   "note": "braces himself"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "How"
+  },
+  {
+   "shot": "S3",
+   "at": "MIT"
+  },
+  {
+   "shot": "S4",
+   "at": "droplets"
+  },
+  {
+   "shot": "S5",
+   "at": "It"
+  },
+  {
+   "shot": "S6",
+   "at": "then"
+  },
+  {
+   "shot": "S7",
+   "at": "Your#2"
+  },
+  {
+   "shot": "S8",
+   "at": "The"
+  },
+  {
+   "shot": "S9",
+   "at": "not"
+  },
+  {
+   "shot": "S10",
+   "at": "And"
+  },
+  {
+   "shot": "S11",
+   "at": "looking"
+  },
+  {
+   "shot": "S12",
+   "at": "I'm"
+  }
+ ],
+ "fx": [
+  {
+   "at": "S1+8",
+   "kind": "shake",
+   "amp": 18,
+   "len": 10
+  },
+  {
+   "at": "S7+3",
+   "kind": "flash",
+   "color": "#FFFFFF",
+   "o": 0.35
+  },
+  {
+   "at": "S9",
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.25
+  },
+  {
+   "at": "S11+10",
+   "kind": "shake",
+   "amp": 14,
+   "len": 8
+  }
+ ],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "room_tone": [
+    "quiet indoor room tone in the evening, faint distant city hum, no voices",
+    12.5
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "buzzer": [
+    "a game show wrong answer buzzer, short",
+    0.8
+   ],
+   "select_draw": [
+    "a quick digital selection sound, a soft rising electronic shimmer as a box is drawn on screen, short",
+    0.6
+   ],
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "gasp": [
+    "two young people gasping in surprise at the same moment, cartoon, short",
+    0.8
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
+   ],
+   "drone_hit": [
+    "a dark ominous low drone hit, deep cinematic horror sting",
+    2.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.08,
+    "onset",
+    "S3"
+   ],
+   [
+    "S1+8",
+    "title_boom",
+    0.3,
+    "peak"
+   ],
+   [
+    "S2+1",
+    "pop",
+    0.3
+   ],
+   [
+    "S3+2",
+    "select_draw",
+    0.3
+   ],
+   [
+    "S3+10",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S5+2",
+    "sparkle",
+    0.3
+   ],
+   [
+    "S7+3",
+    "gasp",
+    0.25
+   ],
+   [
+    "S8+2",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S9+1",
+    "buzzer",
+    0.15
+   ],
+   [
+    "S10+4",
+    "pop",
+    0.15
+   ],
+   [
+    "S11+10",
+    "title_boom",
+    0.25,
+    "peak"
+   ],
+   [
+    "S12",
+    "roof_wind",
+    0.05,
+    "onset"
+   ],
+   [
+    "S12+6",
+    "drone_hit",
+    0.03
+   ]
+  ],
+  "music": {
+   "clip": "music",
+   "until": "S12"
+  },
+  "levels": {
+   "sfx_lu": -5,
+   "music_lu": -13
+  }
+ }
+}

@@ -26,6 +26,7 @@ for sg in tl['segments']:
     a, b = sg['a'] / fps, sg['b'] / fps
     said = ' '.join(w['w'] + w.get('p', '') for w in words if a - 0.07 <= w['s'] < b - 0.07)
     scenes.append({'start': round(a, 2), 'dur': round(b - a, 2), 'type': info.get(sg['shot'], {}).get('set', sg['shot']), 'text': said})
+fact = ep.get('style') == 'fact_2d'
 name = f'wi-{slug}'
 dst = shorts / 'output' / f'{name}.mp4'
 shutil.copy2(src, dst)
@@ -35,13 +36,14 @@ text = ' '.join(b['text'].strip() for b in ep['script'])
 meta = {
     'file': str(dst),
     'title': yt.get('title', ep['topic'] + ' #Shorts'),
-    'description': (yt.get('description', ep['topic']) + ('\n\nSources:\n' + sources if sources else '')).strip(),
+    # a fact Short in the What If look ("style": "fact_2d") keeps its weekly script's description, which already has sources
+    'description': (yt.get('description', ep['topic']) + ('' if fact else ('\n\nSources:\n' + sources if sources else ''))).strip(),
     'tags': yt.get('tags', ['Shorts', 'what if', 'science']),
     'duration_s': round(dur, 2),
     'tts_engine': ['edge'],
     'voice': 'en-US-AndrewMultilingualNeural',
-    'script': str(studio / 'src' / 'episodes' / slug / 'episode.json'),
-    'style': 'whatif_2d',
+    'script': str(shorts / ep['source_script']) if fact else str(studio / 'src' / 'episodes' / slug / 'episode.json'),
+    'style': ep.get('style', 'whatif_2d'),
     'format': 'what-if animation (Remotion, vertical)',
     'text': text,
     'scenes': scenes,

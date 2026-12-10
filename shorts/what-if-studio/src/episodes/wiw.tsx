@@ -10,12 +10,12 @@ export const PIP = LOOKS.pipHood;
 /** His face fills the frame over a soft set; `children` sit in front. */
 export const CloseUp: React.FC<{
   t: number; Set: React.ReactNode; expr: [number, string][]; rim?: string; yaw?: number; look?: number; children?: React.ReactNode;
-  dark?: number; glint?: number; glintColor?: string; sc?: number;
-}> = ({ t, Set, expr, rim = 'rimR', yaw = 0.15, look = 0.1, children, dark = 0.22, glint = 0, glintColor, sc: sc0 = 3.4 }) => {
+  dark?: number; glint?: number; glintColor?: string; sc?: number; blink?: number;
+}> = ({ t, Set, expr, rim = 'rimR', yaw = 0.15, look = 0.1, children, dark = 0.22, glint = 0, glintColor, sc: sc0 = 3.4, blink }) => {
   const sc = sc0 * (1 + 0.04 * clamp(t / 24));
   const head = { x: 960, y: 560 };
   const pose: Pose = { ...basePose, x: head.x, y: head.y - HEAD.y * sc, scale: sc, yaw, look, armL: { a: 14, b: -6 }, armR: { a: 14, b: -6 }, ...faceAt(t, expr as never) };
-  const p = { ...pose, glint, ...(glintColor ? { glintColor } : {}) } as Pose;
+  const p = { ...pose, glint, ...(glintColor ? { glintColor } : {}), ...(blink !== undefined ? { blink } : {}) } as Pose;
   return (
     <g>
       <g filter="url(#blur16)">{Set}</g>
