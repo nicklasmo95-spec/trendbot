@@ -151,13 +151,13 @@ export const S7: React.FC<ShotProps> = ({ t }) => (
   </CloseUp>
 );
 
-// ---------- S8: 16 km/h ----------
-export const S8: React.FC<ShotProps> = ({ t }) => (
+// ---------- S14: 16 km/h ----------
+export const S14: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 540, 1.0)}>
     <Schematic t={t + 180} />
     <SchLabel x={960} y={280} t={t} text="ONE STUDY" size={40} />
-    <CountUp x={960} y={500} t={t - 52} to={16} dur={14} size={190} />
-    <SchLabel x={960} y={600} t={t - 56} text="KM/H" size={60} color={SCH.live} />
+    <CountUp x={960} y={500} t={t - 1} to={16} dur={14} size={190} />
+    <SchLabel x={960} y={600} t={t - 5} text="KM/H" size={60} color={SCH.live} />
     {Array.from({ length: 8 }).map((_, i) => {
       const k = ((t * 0.03 + i / 8) % 1);
       return <line key={i} x1={lerp(700, 1220, k)} x2={lerp(700, 1220, k) + 60} y1={700 + i * 14} y2={700 + i * 14} stroke={MIST} strokeWidth={4} opacity={Math.sin(k * Math.PI) * 0.7} strokeLinecap="round" />;
@@ -238,5 +238,13 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
 export const S13: React.FC<ShotProps> = ({ t }) => (
   <CloseUp t={t} expr={[[0, 'worried']]} look={0} yaw={-0.1} sc={4.4} blink={1} rim="rimL" Set={<g transform="translate(-700 -480) scale(2)"><Study t={t + 90} id="n13" /></g>}>
     <FloatLabel x={960} y={250} t={t - 2} text="CAN'T!" size={96} color="#FF8A8A" />
+  </CloseUp>
+);
+
+// ---------- S8: "In one study": Pip leans in, the cloud measured ----------
+export const S8: React.FC<ShotProps> = ({ t }) => (
+  <CloseUp t={t} expr={[[0, 'neutral'], [10, 'smug']]} look={0.4} yaw={0.25} sc={2.6} Set={<g transform="translate(-900 -480) scale(2)"><Study t={t + 150} id="n8" /></g>}>
+    <Cloud x={1080} y={600} k={clamp(t / 40)} reach={260} seed={21} o={0.8} />
+    <FloatLabel x={960} y={250} t={t - 2} text="ONE STUDY" size={84} color="#FFE27A" />
   </CloseUp>
 );

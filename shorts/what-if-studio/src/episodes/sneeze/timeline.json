@@ -71,10 +71,18 @@
   {
    "shot": "S8",
    "a": 525,
+   "b": 583,
+   "t0": 0,
+   "t1": 58,
+   "line": "In one study the air left at just"
+  },
+  {
+   "shot": "S14",
+   "a": 583,
    "b": 643,
    "t0": 0,
-   "t1": 118,
-   "line": "In one study the air left at just 16 kilometers per hour,"
+   "t1": 60,
+   "line": "16 kilometers per hour,"
   },
   {
    "shot": "S9",
@@ -186,9 +194,18 @@
    "id": "S8",
    "size": "insert",
    "key": 20,
-   "len": 118,
+   "len": 58,
    "first": 525,
-   "line": "In one study the air left at just 16 kilometers per hour,",
+   "line": "In one study the air left at just",
+   "note": "16 km/h"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 20,
+   "len": 60,
+   "first": 583,
+   "line": "16 kilometers per hour,",
    "note": "16 km/h"
   },
   {

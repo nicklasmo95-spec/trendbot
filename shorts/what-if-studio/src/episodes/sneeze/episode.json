@@ -158,6 +158,13 @@
    "set": "study soft",
    "key": 14,
    "note": "can't keep them open"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 20,
+   "note": "16 km/h"
   }
  ],
  "edit": [
@@ -196,6 +203,10 @@
   {
    "shot": "S8",
    "at": "In"
+  },
+  {
+   "shot": "S14",
+   "at": "16"
   },
   {
    "shot": "S9",
@@ -336,7 +347,7 @@
     0.25
    ],
    [
-    "S8+2",
+    "S14+1",
     "counter_tick",
     0.12
    ],
