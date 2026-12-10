@@ -1,0 +1,274 @@
+{
+ "slug": "yawn",
+ "title": " ",
+ "fps": 30,
+ "total": 817,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 42,
+   "t0": 0,
+   "t1": 42,
+   "line": "Half of you will yawn before"
+  },
+  {
+   "shot": "S2",
+   "a": 42,
+   "b": 78,
+   "t0": 0,
+   "t1": 36,
+   "line": "this video ends."
+  },
+  {
+   "shot": "S3",
+   "a": 78,
+   "b": 168,
+   "t0": 0,
+   "t1": 90,
+   "line": "In one study, 55%% of people yawned"
+  },
+  {
+   "shot": "S4",
+   "a": 168,
+   "b": 247,
+   "t0": 0,
+   "t1": 79,
+   "line": "within 5 minutes of watching someone yawn."
+  },
+  {
+   "shot": "S5",
+   "a": 247,
+   "b": 283,
+   "t0": 0,
+   "t1": 36,
+   "line": "Even reading the word yawn"
+  },
+  {
+   "shot": "S6",
+   "a": 283,
+   "b": 315,
+   "t0": 0,
+   "t1": 32,
+   "line": "can set it off."
+  },
+  {
+   "shot": "S7",
+   "a": 315,
+   "b": 378,
+   "t0": 0,
+   "t1": 63,
+   "line": "Babies already yawn in the womb,"
+  },
+  {
+   "shot": "S14",
+   "a": 378,
+   "b": 426,
+   "t0": 0,
+   "t1": 48,
+   "line": "at around 11 weeks."
+  },
+  {
+   "shot": "S8",
+   "a": 426,
+   "b": 476,
+   "t0": 0,
+   "t1": 50,
+   "line": "One leading theory says a yawn"
+  },
+  {
+   "shot": "S15",
+   "a": 476,
+   "b": 518,
+   "t0": 0,
+   "t1": 42,
+   "line": "pulls in cool air"
+  },
+  {
+   "shot": "S9",
+   "a": 518,
+   "b": 566,
+   "t0": 0,
+   "t1": 48,
+   "line": "to chill a warm brain."
+  },
+  {
+   "shot": "S10",
+   "a": 566,
+   "b": 632,
+   "t0": 0,
+   "t1": 66,
+   "line": "Dogs even catch yawns from their owners,"
+  },
+  {
+   "shot": "S11",
+   "a": 632,
+   "b": 682,
+   "t0": 0,
+   "t1": 50,
+   "line": "more often from people they know."
+  },
+  {
+   "shot": "S12",
+   "a": 682,
+   "b": 741,
+   "t0": 0,
+   "t1": 59,
+   "line": "I've yawned three times writing this,"
+  },
+  {
+   "shot": "S13",
+   "a": 741,
+   "b": 817,
+   "t0": 0,
+   "t1": 76,
+   "line": "so if you haven't yet, I promise"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 42,
+   "first": 0,
+   "line": "Half of you will yawn before",
+   "note": "Pip yawns, a huge stretch"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 36,
+   "first": 42,
+   "line": "this video ends.",
+   "note": "points at you"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 90,
+   "first": 78,
+   "line": "In one study, 55%% of people yawned",
+   "note": "55%"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 79,
+   "first": 168,
+   "line": "within 5 minutes of watching someone yawn.",
+   "note": "5 minutes"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 247,
+   "line": "Even reading the word yawn",
+   "note": "the word YAWN"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "key": 14,
+   "len": 32,
+   "first": 283,
+   "line": "can set it off.",
+   "note": "it sets him off"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 63,
+   "first": 315,
+   "line": "Babies already yawn in the womb,",
+   "note": "baby in the womb, 11 weeks"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 378,
+   "line": "at around 11 weeks.",
+   "note": "11 weeks"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 50,
+   "first": 426,
+   "line": "One leading theory says a yawn",
+   "note": "a leading theory"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 14,
+   "len": 42,
+   "first": 476,
+   "line": "pulls in cool air",
+   "note": "cool air in"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 48,
+   "first": 518,
+   "line": "to chill a warm brain.",
+   "note": "warm brain cools"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 14,
+   "len": 66,
+   "first": 566,
+   "line": "Dogs even catch yawns from their owners,",
+   "note": "his dog yawns back"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 50,
+   "first": 632,
+   "line": "more often from people they know.",
+   "note": "people they know"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 59,
+   "first": 682,
+   "line": "I've yawned three times writing this,",
+   "note": "x3, tired"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 76,
+   "first": 741,
+   "line": "so if you haven't yet, I promise",
+   "note": "the promise, yawns"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "yawn/voice.wav",
+  "sfx": "yawn/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.6578,
+  "music": "yawn/music.wav",
+  "musicVol": 0.1055
+ }
+}

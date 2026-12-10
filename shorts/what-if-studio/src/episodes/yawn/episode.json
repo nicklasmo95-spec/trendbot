@@ -1,0 +1,300 @@
+{
+ "id": "Yawn",
+ "slug": "yawn",
+ "topic": "Half of you will yawn before this ends",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-14/02-half-of-you-will-yawn.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Half of you will yawn before this video ends."
+  },
+  {
+   "beat": "line 2",
+   "text": "In one study, 55% of people yawned within 5 minutes of watching someone yawn."
+  },
+  {
+   "beat": "line 3",
+   "text": "Even reading the word yawn can set it off."
+  },
+  {
+   "beat": "line 4",
+   "text": "Babies already yawn in the womb, at around 11 weeks."
+  },
+  {
+   "beat": "line 5",
+   "text": "One leading theory says a yawn pulls in cool air to chill a warm brain."
+  },
+  {
+   "beat": "line 6",
+   "text": "Dogs even catch yawns from their owners, more often from people they know."
+  },
+  {
+   "beat": "line 7",
+   "text": "I've yawned three times writing this, so if you haven't yet, I promise"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Half of you will yawn before this ends",
+   "source": "Provine R.R. (1986) Ethology, 'Yawning as a stereotyped action pattern'; Gallup A.C. & Gallup G.G. (2007) Evolutionary Psychology, brain-cooling hypothesis; de Vries J.I.P. et al. (1982), fetal yawning on ultrasound; Joly-Mascheroni R.M. et al. (2008) Biology Letters; Romero T. et al. (2013) PLOS ONE, dogs yawn more to familiar people."
+  }
+ ],
+ "youtube": {
+  "title": "You Will Yawn Before This Video Ends #Shorts",
+  "description": "Yawning is contagious: in Provine's experiments about 55% of people yawned within 5 minutes of watching someone yawn. Even reading about it works.\n\nSources: Provine R.R. (1986) Ethology, 'Yawning as a stereotyped action pattern'; Gallup A.C. & Gallup G.G. (2007) Evolutionary Psychology, brain-cooling hypothesis; de Vries J.I.P. et al. (1982), fetal yawning on ultrasound; Joly-Mascheroni R.M. et al. (2008) Biology Letters; Romero T. et al. (2013) PLOS ONE, dogs yawn more to familiar people.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "yawning",
+   "contagious yawn",
+   "brain",
+   "human body",
+   "dogs",
+   "science facts"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "Pip yawns, a huge stretch"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "points at you"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "55%"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "5 minutes"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "the word YAWN"
+  },
+  {
+   "id": "S6",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "it sets him off"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "baby in the womb, 11 weeks"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "11 weeks"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "a leading theory"
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "cool air in"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "warm brain cools"
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "set": "rooftop",
+   "key": 14,
+   "note": "his dog yawns back"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "people they know"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "x3, tired"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "the promise, yawns"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "video"
+  },
+  {
+   "shot": "S3",
+   "at": "In"
+  },
+  {
+   "shot": "S4",
+   "at": "within"
+  },
+  {
+   "shot": "S5",
+   "at": "Even"
+  },
+  {
+   "shot": "S6",
+   "at": "set"
+  },
+  {
+   "shot": "S7",
+   "at": "Babies"
+  },
+  {
+   "shot": "S14",
+   "at": "at"
+  },
+  {
+   "shot": "S8",
+   "at": "One"
+  },
+  {
+   "shot": "S15",
+   "at": "pulls"
+  },
+  {
+   "shot": "S9",
+   "at": "chill"
+  },
+  {
+   "shot": "S10",
+   "at": "Dogs"
+  },
+  {
+   "shot": "S11",
+   "at": "more"
+  },
+  {
+   "shot": "S12",
+   "at": "I've"
+  },
+  {
+   "shot": "S13",
+   "at": "if"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S3+2",
+    "counter_tick",
+    0.06
+   ],
+   [
+    "S7+2",
+    "sparkle",
+    0.2
+   ],
+   [
+    "S10+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -5,
+   "music_lu": -13
+  }
+ }
+}

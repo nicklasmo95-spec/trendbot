@@ -117,7 +117,7 @@ export const S5: React.FC<ShotProps> = ({ t }) => (
   <CloseUp t={t} expr={[[0, 'neutral'], [6, 'oops']]} look={-0.2} yaw={0.05} Set={<g transform="translate(-900 -480) scale(2)"><Study t={t + 20} id="n5" /></g>}>
     <Sparkle x={1000} y={600} t={t - 2} s={1.2} />
     <Sparkle x={1040} y={570} t={t - 7} s={0.9} />
-    <FloatLabel x={1150} y={430} t={t - 4} text="TICKLE" size={70} color="#FFE27A" />
+    <FloatLabel x={1080} y={430} t={t - 4} text="TICKLE" size={64} color="#FFE27A" />
   </CloseUp>
 );
 

@@ -1,0 +1,129 @@
+import React from 'react';
+import {
+  Hero, Pose, basePose, poseAt, kf, clamp, lerp, easeOut, backOut, LEG_LEN, faceAt, camT, FloatLabel, Sparkle, Expr,
+  Study, Rooftop, Kitchen, Bedroom, Classroom, Schematic, SCH, SchLabel, CountUp, FONT,
+} from '../engine';
+import { CloseUp, PIP } from './wiw';
+
+// WhatIfWire fact Shorts in the What If look ("style": "fact_2d"): Pip is the face of every video.
+// Shot factories, so an episode is mostly a list: say (close-up + label), stat (a big number), words (a big claim),
+// roof (Pip full body on the rooftop). World is 1920 x 1080; the vertical frame shows x 960 +-300 at zoom 1, and the
+// captions sit at world y ~790+, so keep text between y 110 and 740.
+
+type FC = React.FC<{ t: number; len: number; f: number }>;
+export type SetName = 'roof' | 'study' | 'kitchen' | 'bedroom' | 'classroom' | 'night';
+export const YELLOW = '#FFE27A';
+export const ORANGE = '#FF8A3D';
+export const RED = '#FF8A8A';
+export const CYAN = '#8FF0FF';
+export const GROUND = 820;
+
+/** A set, scaled up for a soft (blurred) close-up background. */
+export const SoftSet: React.FC<{ name: SetName; t: number; red?: number }> = ({ name, t, red = 0 }) => {
+  switch (name) {
+    case 'roof': return <g transform="translate(-900 -480) scale(2)"><Rooftop t={t} sunX={1000} sunY={560} red={red} /></g>;
+    case 'kitchen': return <g transform="translate(-900 -480) scale(2)"><Kitchen t={t} id="fkk" red={red} /></g>;
+    case 'bedroom': return <g transform="translate(-900 -480) scale(2)"><Bedroom t={t} id="fkb" /></g>;
+    case 'classroom': return <g transform="translate(-700 -300) scale(2)"><Classroom t={t} id="fkc" /></g>;
+    case 'night': return <g transform="translate(-900 -480) scale(2)"><Study t={t} id="fkn" night /></g>;
+    default: return <g transform="translate(-900 -480) scale(2)"><Study t={t} id="fks" /></g>;
+  }
+};
+
+/** Close-up of Pip over a soft set, with an optional pop label above his head. */
+export const say = (o: {
+  set: SetName; expr: [number, Expr][]; label?: string; color?: string; at?: number; size?: number; look?: number; yaw?: number; sc?: number;
+  blink?: (t: number) => number | undefined; glint?: number; glintColor?: string; red?: number; rim?: string; extra?: (t: number) => React.ReactNode;
+}): FC => ({ t }) => (
+  <CloseUp t={t} expr={o.expr} look={o.look ?? 0.1} yaw={o.yaw ?? 0.15} sc={o.sc ?? 3.4} blink={o.blink?.(t)} glint={o.glint} glintColor={o.glintColor} rim={o.rim}
+    Set={<SoftSet name={o.set} t={t + 40} red={o.red} />}>
+    {o.extra?.(t)}
+    {o.label ? <PopText x={960} y={240} t={t - (o.at ?? 2)} text={o.label} color={o.color ?? YELLOW} size={o.size ?? 92} /> : null}
+  </CloseUp>
+);
+
+/** Text that pops in and stays (FloatLabel fades after a second; this one holds for the whole shot). */
+export const PopText: React.FC<{ x: number; y: number; t: number; text: string; color?: string; size?: number; rot?: number }> = ({ x, y, t, text, color = YELLOW, size = 92, rot = 0 }) => {
+  if (t < 0) return null;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${backOut(clamp(t / 7))})`}>
+      <text textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={size} fill={color} stroke="#1A1230" strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">{text}</text>
+    </g>
+  );
+};
+
+/** A big number counting up on the blue schematic, with a small line above and a unit below. */
+export const stat = (o: { top?: string; to: number; decimals?: number; prefix?: string; suffix?: string; unit?: string; sub?: string; at?: number; dur?: number; size?: number; color?: string }): FC => ({ t }) => {
+  const at = o.at ?? 1;
+  const fmt = (v: number) => (o.prefix ?? '') + (o.decimals ? v.toFixed(o.decimals) : Math.round(v).toLocaleString('en-US'));
+  return (
+    <g transform={camT(960, 540, kf(t, [[0, 1.0], [90, 1.04]]))}>
+      <Schematic t={t + 300} />
+      {o.top ? <SchLabel x={960} y={250} t={t} text={o.top} size={40} /> : null}
+      <CountUp x={960} y={500} t={t - at} to={o.to} dur={o.dur ?? 16} size={o.size ?? 180} suffix={o.suffix ?? ''} format={fmt} color={o.color ?? SCH.live} />
+      {o.unit ? <SchLabel x={960} y={600} t={t - at - 4} text={o.unit} size={56} color={SCH.live} /> : null}
+      {o.sub ? <SchLabel x={960} y={690} t={t - at - 10} text={o.sub} size={34} /> : null}
+    </g>
+  );
+};
+
+/** One or two big lines popping in on the schematic (a claim, a name), optionally crossed out or stamped. */
+export const words = (o: { lines: string[]; colors?: string[]; sizes?: number[]; stamp?: string; stampColor?: string; cross?: boolean; top?: string }): FC => ({ t }) => {
+  const n = o.lines.length;
+  const y0 = 470 - (n - 1) * 70;
+  return (
+    <g transform={camT(960, 540, kf(t, [[0, 1.0], [90, 1.04]]))}>
+      <Schematic t={t + 340} />
+      {o.top ? <SchLabel x={960} y={230} t={t} text={o.top} size={38} /> : null}
+      {o.lines.map((l, i) => (
+        <PopText key={i} x={960} y={y0 + i * 140} t={t - 1 - i * 5} text={l} color={o.colors?.[i] ?? (i ? ORANGE : '#F6EFE3')} size={o.sizes?.[i] ?? 104} />
+      ))}
+      {o.cross ? <line x1={960 - 240 * clamp((t - 10) / 6)} x2={960 + 240 * clamp((t - 10) / 6)} y1={y0 - 20} y2={y0 - 50} stroke="#FF4D5E" strokeWidth={16} strokeLinecap="round" /> : null}
+      {o.stamp ? (
+        <g transform={`translate(960 ${y0 + n * 140 + 40}) rotate(-8) scale(${backOut(clamp((t - 12) / 6))})`}>
+          <rect x={-170} y={-56} width={340} height={100} rx={14} fill="none" stroke={o.stampColor ?? '#FF4D5E'} strokeWidth={8} />
+          <text textAnchor="middle" y={22} fontFamily={FONT.title} fontWeight={800} fontSize={66} fill={o.stampColor ?? '#FF4D5E'}>{o.stamp}</text>
+        </g>
+      ) : null}
+    </g>
+  );
+};
+
+/** Pip full body on the rooftop at dusk. keys are poseAt keys (x, scale and y are filled in), extra draws on top. */
+export const roof = (o: {
+  keys?: { f: number; p: Partial<Pose>; ease?: (t: number) => number }[]; expr: [number, Expr][]; scale?: number; x?: number; label?: string; color?: string; at?: number;
+  sunX?: number; sunY?: number; red?: number | ((t: number) => number); zoom?: [number, number]; camY?: number; extra?: (t: number, pose: Pose) => React.ReactNode; glint?: number; glintColor?: string; blink?: (t: number) => number | undefined;
+}): FC => ({ t, len }) => {
+  const sc = o.scale ?? 1;
+  const x = o.x ?? 960;
+  const keys = [{ f: 0, p: { x, y: GROUND - LEG_LEN * sc, scale: sc, yaw: 0.15, armL: { a: 12, b: -6 }, armR: { a: 12, b: -6 } } as Partial<Pose> }, ...(o.keys ?? [])];
+  const p0 = poseAt(t, keys);
+  const fa = faceAt(t, o.expr);
+  const b = o.blink?.(t);
+  const pose = { ...p0, ...fa, ...(b !== undefined ? { blink: b } : {}), ...(o.glint ? { glint: o.glint, glintColor: o.glintColor } : {}) } as Pose;
+  const red = typeof o.red === 'function' ? o.red(t) : o.red ?? 0;
+  const [z0, z1] = o.zoom ?? [1.1, 1.18];
+  return (
+    <g transform={camT(x, o.camY ?? 560, kf(t, [[0, z0], [len, z1]]))}>
+      <Rooftop t={t + 60} sunX={o.sunX ?? x + 140} sunY={o.sunY ?? 560} red={red} low={260} />
+      <Hero look={PIP} pose={pose} shadow={0.5} rimId={red > 0.5 ? 'rimRed' : 'rimR'} />
+      {o.extra?.(t, pose)}
+      {o.label ? <PopText x={x} y={250} t={t - (o.at ?? 2)} text={o.label} color={o.color ?? YELLOW} size={92} /> : null}
+    </g>
+  );
+};
+
+/** Screen-space hook text (1080 x 1920) shown from frame 0 until frame `until`: the hook's number or question, big. */
+export const hookScreen = (text: string, until: () => number, color = YELLOW, size = 140): React.FC<{ f: number }> => ({ f }) => {
+  if (f >= until()) return null;
+  const s = 1 + 0.05 * Math.sin(Math.min(1, f / 10) * Math.PI);
+  return (
+    <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: 'absolute', inset: 0 }}>
+      <g transform={`translate(540 330) scale(${s})`} fontFamily={FONT.title} fontWeight={800} textAnchor="middle" stroke="#1A1230" strokeWidth={16} paintOrder="stroke" strokeLinejoin="round">
+        {text.split('\n').map((l, i) => <text key={i} y={i * size * 1.05} fontSize={size} fill={color}>{l}</text>)}
+      </g>
+    </svg>
+  );
+};
+
+export { Sparkle, FloatLabel, lerp, clamp, easeOut, kf, backOut, basePose };
