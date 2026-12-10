@@ -37,7 +37,7 @@
   },
   {
    "beat": "line 5",
-   "text": "The air leaves at about 16 kilometers per hour, not 160 like the myth says."
+   "text": "In one study the air left at just 16 kilometers per hour, not 160 like the myth says."
   },
   {
    "beat": "line 6",
@@ -151,6 +151,13 @@
    "set": "rooftop morning",
    "key": 30,
    "note": "braces himself"
+  },
+  {
+   "id": "S13",
+   "size": "punch-in close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "can't keep them open"
   }
  ],
  "edit": [
@@ -183,8 +190,12 @@
    "at": "Your#2"
   },
   {
+   "shot": "S13",
+   "at": "almost"
+  },
+  {
    "shot": "S8",
-   "at": "The"
+   "at": "In"
   },
   {
    "shot": "S9",

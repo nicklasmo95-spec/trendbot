@@ -48,7 +48,7 @@ export const S1: React.FC<ShotProps> = ({ t, len }) => {
       <Rooftop t={t} sunX={1120} sunY={600} />
       <Hero look={PIP} pose={pose} shadow={0.6} rimId="rimR" />
       <Cloud x={m.x} y={m.y} k={clamp((t - hit) / 40)} reach={560} />
-      <FloatLabel x={900} y={330} t={t - hit} text="ACHOO!" size={80} color="#FFE27A" />
+      <FloatLabel x={940} y={470} t={t - hit} text="ACHOO!" size={80} color="#FFE27A" />
     </g>
   );
 };
@@ -64,13 +64,13 @@ export const S2: React.FC<ShotProps> = ({ t }) => (
 export const S3: React.FC<ShotProps> = ({ t }) => {
   const k = clamp((t - 6) / 34);
   const x0 = 760;
-  const yTop = 230;
-  const yBot = 900;
+  const yTop = 210;
+  const yBot = 740;
   const yAt = (m: number) => lerp(yBot, yTop, m / 8);
   return (
     <g transform={camT(960, 560, 1.0)}>
       <Schematic t={t} />
-      <SchLabel x={960} y={120} t={t} text="MIT · HIGH-SPEED CAMERA" size={34} />
+      <SchLabel x={960} y={110} t={t} text="MIT · HIGH-SPEED CAMERA" size={34} />
       {/* the ruler */}
       <DrawOn d={`M ${x0} ${yBot} L ${x0} ${yTop}`} t={t} dur={10} color={SCH.dim} width={4} />
       {Array.from({ length: 9 }).map((_, i) => (
@@ -107,8 +107,8 @@ export const S4: React.FC<ShotProps> = ({ t }) => {
           <circle key={i} cx={820 + rnd(4, i) * 300 + Math.sin(t / 6 + i) * 8} cy={520 + rnd(5, i) * 170 + Math.cos(t / 7 + i) * 8} r={6 + 6 * rnd(6, i)} fill={SCH.live} opacity={clamp((t - i * 0.4) / 6)} />
         ))}
       </g>
-      <SchLabel x={960} y={360} t={t - 2} text="GAS CLOUD" size={52} color={SCH.line} />
-      <SchLabel x={960} y={830} t={t - 8} text="+ DROPLETS" size={44} color={SCH.live} />
+      <SchLabel x={960} y={300} t={t - 2} text="GAS CLOUD" size={52} color={SCH.line} />
+      <SchLabel x={960} y={375} t={t - 8} text="+ DROPLETS" size={40} color={SCH.live} />
     </g>
   );
 };
@@ -129,15 +129,17 @@ export const S6: React.FC<ShotProps> = ({ t }) => {
   return (
     <g transform={camT(960, 520, 1.0)}>
       <Schematic t={t + 120} />
+      <g transform="translate(960 450) scale(0.8) translate(-960 -450)">
       {/* head in profile */}
       <DrawOn d="M 1050 820 L 1050 720 C 1160 700 1190 640 1170 600 L 1210 560 L 1170 530 C 1200 380 1080 270 950 280 C 800 290 720 400 740 520 C 750 600 800 650 850 680 L 850 820" t={t} dur={14} color={SCH.line} width={5} />
       {/* brain */}
       <path d="M 790 470 C 780 380 860 320 950 320 C 1050 320 1120 380 1110 460 C 1100 520 1030 540 960 530 C 880 540 800 530 790 470 Z" fill="none" stroke={SCH.dim} strokeWidth={4} />
       {/* brainstem */}
       <path d="M 930 520 C 935 570 930 620 925 690" stroke={SCH.live} strokeWidth={22} strokeLinecap="round" fill="none" opacity={on * pulse} style={{ filter: `drop-shadow(0 0 18px ${SCH.glow})` }} />
-      <Arrow x0={925} y0={700} x1={925} y1={860} t={t - 10} color={SCH.live} />
-      <SchLabel x={960} y={200} t={t - 3} text="BRAINSTEM" size={56} color={SCH.live} />
-      <SchLabel x={960} y={930} t={t - 14} text="AUTOPILOT" size={40} />
+      <Arrow x0={925} y0={700} x1={925} y1={790} t={t - 10} color={SCH.live} />
+      </g>
+      <SchLabel x={960} y={150} t={t - 3} text="BRAINSTEM" size={56} color={SCH.live} />
+      <SchLabel x={960} y={760} t={t - 14} text="AUTOPILOT" size={36} />
     </g>
   );
 };
@@ -153,9 +155,9 @@ export const S7: React.FC<ShotProps> = ({ t }) => (
 export const S8: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 540, 1.0)}>
     <Schematic t={t + 180} />
-    <SchLabel x={960} y={280} t={t} text="REAL SPEED" size={40} />
-    <CountUp x={960} y={500} t={t - 2} to={16} dur={18} size={190} />
-    <SchLabel x={960} y={600} t={t - 6} text="KM/H" size={60} color={SCH.live} />
+    <SchLabel x={960} y={280} t={t} text="ONE STUDY" size={40} />
+    <CountUp x={960} y={500} t={t - 52} to={16} dur={14} size={190} />
+    <SchLabel x={960} y={600} t={t - 56} text="KM/H" size={60} color={SCH.live} />
     {Array.from({ length: 8 }).map((_, i) => {
       const k = ((t * 0.03 + i / 8) % 1);
       return <line key={i} x1={lerp(700, 1220, k)} x2={lerp(700, 1220, k) + 60} y1={700 + i * 14} y2={700 + i * 14} stroke={MIST} strokeWidth={4} opacity={Math.sin(k * Math.PI) * 0.7} strokeLinecap="round" />;
@@ -231,3 +233,10 @@ export const S12: React.FC<ShotProps> = ({ t, len }) => {
     </g>
   );
 };
+
+// ---------- S13: punch-in: he can't keep them open ----------
+export const S13: React.FC<ShotProps> = ({ t }) => (
+  <CloseUp t={t} expr={[[0, 'worried']]} look={0} yaw={-0.1} sc={4.4} blink={1} rim="rimL" Set={<g transform="translate(-700 -480) scale(2)"><Study t={t + 90} id="n13" /></g>}>
+    <FloatLabel x={960} y={250} t={t - 2} text="CAN'T!" size={96} color="#FF8A8A" />
+  </CloseUp>
+);

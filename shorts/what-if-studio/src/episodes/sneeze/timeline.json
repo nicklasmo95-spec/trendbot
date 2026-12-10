@@ -2,102 +2,110 @@
  "slug": "sneeze",
  "title": " ",
  "fps": 30,
- "total": 922,
+ "total": 958,
  "segments": [
   {
    "shot": "S1",
    "a": 0,
-   "b": 79,
+   "b": 70,
    "t0": 0,
-   "t1": 79,
+   "t1": 70,
    "line": "One sneeze can reach 8 meters."
   },
   {
    "shot": "S2",
-   "a": 79,
-   "b": 97,
+   "a": 70,
+   "b": 88,
    "t0": 0,
    "t1": 18,
    "line": "How?"
   },
   {
    "shot": "S3",
-   "a": 97,
+   "a": 88,
    "b": 198,
    "t0": 0,
-   "t1": 101,
-   "line": "MIT researchers filmed it with highspeed cameras,"
+   "t1": 110,
+   "line": "MIT researchers filmed it with high-speed cameras, and"
   },
   {
    "shot": "S4",
    "a": 198,
-   "b": 257,
+   "b": 259,
    "t0": 0,
-   "t1": 59,
-   "line": "and the droplets ride a gas cloud."
+   "t1": 61,
+   "line": "the droplets ride a gas cloud."
   },
   {
    "shot": "S5",
-   "a": 257,
-   "b": 337,
+   "a": 259,
+   "b": 340,
    "t0": 0,
-   "t1": 80,
+   "t1": 81,
    "line": "It starts with one tiny tickle in your nose,"
   },
   {
    "shot": "S6",
-   "a": 337,
-   "b": 399,
+   "a": 340,
+   "b": 405,
    "t0": 0,
-   "t1": 62,
+   "t1": 65,
    "line": "then your brainstem takes over."
   },
   {
    "shot": "S7",
-   "a": 399,
-   "b": 512,
+   "a": 405,
+   "b": 471,
    "t0": 0,
-   "t1": 113,
-   "line": "Your eyes slam shut, and almost nobody can keep them open."
+   "t1": 66,
+   "line": "Your eyes slam shut, and"
+  },
+  {
+   "shot": "S13",
+   "a": 471,
+   "b": 525,
+   "t0": 0,
+   "t1": 54,
+   "line": "almost nobody can keep them open."
   },
   {
    "shot": "S8",
-   "a": 512,
-   "b": 599,
+   "a": 525,
+   "b": 643,
    "t0": 0,
-   "t1": 87,
-   "line": "The air leaves at about 16 kilometers per hour,"
+   "t1": 118,
+   "line": "In one study the air left at just 16 kilometers per hour,"
   },
   {
    "shot": "S9",
-   "a": 599,
-   "b": 667,
+   "a": 643,
+   "b": 708,
    "t0": 0,
-   "t1": 68,
+   "t1": 65,
    "line": "not 160 like the myth says."
   },
   {
    "shot": "S10",
-   "a": 667,
-   "b": 742,
+   "a": 708,
+   "b": 785,
    "t0": 0,
-   "t1": 75,
+   "t1": 77,
    "line": "And up to 1 in 3 people sneeze just"
   },
   {
    "shot": "S11",
-   "a": 742,
-   "b": 787,
+   "a": 785,
+   "b": 826,
    "t0": 0,
-   "t1": 45,
+   "t1": 41,
    "line": "from looking at bright sunlight."
   },
   {
    "shot": "S12",
-   "a": 787,
-   "b": 922,
+   "a": 826,
+   "b": 958,
    "t0": 0,
-   "t1": 135,
+   "t1": 132,
    "line": "I'm one of them, so every sunny morning I brace myself, because"
   }
  ],
@@ -106,7 +114,7 @@
    "id": "S1",
    "size": "medium",
    "key": 12,
-   "len": 79,
+   "len": 70,
    "first": 0,
    "line": "One sneeze can reach 8 meters.",
    "note": "wind-up and ACHOO, a cloud bursts out"
@@ -116,7 +124,7 @@
    "size": "close-up",
    "key": 10,
    "len": 18,
-   "first": 79,
+   "first": 70,
    "line": "How?",
    "note": "How?"
   },
@@ -124,26 +132,26 @@
    "id": "S3",
    "size": "insert",
    "key": 40,
-   "len": 101,
-   "first": 97,
-   "line": "MIT researchers filmed it with highspeed cameras,",
+   "len": 110,
+   "first": 88,
+   "line": "MIT researchers filmed it with high-speed cameras, and",
    "note": "MIT high-speed camera: cloud along an 8 m ruler"
   },
   {
    "id": "S4",
    "size": "insert",
    "key": 20,
-   "len": 59,
+   "len": 61,
    "first": 198,
-   "line": "and the droplets ride a gas cloud.",
+   "line": "the droplets ride a gas cloud.",
    "note": "droplets ride a gas cloud"
   },
   {
    "id": "S5",
    "size": "close-up",
    "key": 14,
-   "len": 80,
-   "first": 257,
+   "len": 81,
+   "first": 259,
    "line": "It starts with one tiny tickle in your nose,",
    "note": "a tiny tickle in the nose"
   },
@@ -151,8 +159,8 @@
    "id": "S6",
    "size": "insert",
    "key": 20,
-   "len": 62,
-   "first": 337,
+   "len": 65,
+   "first": 340,
    "line": "then your brainstem takes over.",
    "note": "the brainstem takes over"
   },
@@ -160,26 +168,35 @@
    "id": "S7",
    "size": "close-up",
    "key": 14,
-   "len": 113,
-   "first": 399,
-   "line": "Your eyes slam shut, and almost nobody can keep them open.",
+   "len": 66,
+   "first": 405,
+   "line": "Your eyes slam shut, and",
    "note": "eyes slam shut"
+  },
+  {
+   "id": "S13",
+   "size": "punch-in close-up",
+   "key": 14,
+   "len": 54,
+   "first": 471,
+   "line": "almost nobody can keep them open.",
+   "note": "can't keep them open"
   },
   {
    "id": "S8",
    "size": "insert",
    "key": 20,
-   "len": 87,
-   "first": 512,
-   "line": "The air leaves at about 16 kilometers per hour,",
+   "len": 118,
+   "first": 525,
+   "line": "In one study the air left at just 16 kilometers per hour,",
    "note": "16 km/h"
   },
   {
    "id": "S9",
    "size": "insert",
    "key": 14,
-   "len": 68,
-   "first": 599,
+   "len": 65,
+   "first": 643,
    "line": "not 160 like the myth says.",
    "note": "160 is a myth"
   },
@@ -187,8 +204,8 @@
    "id": "S10",
    "size": "wide",
    "key": 20,
-   "len": 75,
-   "first": 667,
+   "len": 77,
+   "first": 708,
    "line": "And up to 1 in 3 people sneeze just",
    "note": "1 in 3 people"
   },
@@ -196,8 +213,8 @@
    "id": "S11",
    "size": "medium",
    "key": 20,
-   "len": 45,
-   "first": 742,
+   "len": 41,
+   "first": 785,
    "line": "from looking at bright sunlight.",
    "note": "looks at the sun and sneezes"
   },
@@ -205,8 +222,8 @@
    "id": "S12",
    "size": "medium push in",
    "key": 30,
-   "len": 135,
-   "first": 787,
+   "len": 132,
+   "first": 826,
    "line": "I'm one of them, so every sunny morning I brace myself, because",
    "note": "braces himself"
   }
@@ -222,27 +239,27 @@
    "kind": "flash",
    "color": "#FFFFFF",
    "o": 0.35,
-   "f": 402
+   "f": 408
   },
   {
    "kind": "flash",
    "color": "#FF3344",
    "o": 0.25,
-   "f": 599
+   "f": 643
   },
   {
    "kind": "shake",
    "amp": 14,
    "len": 8,
-   "f": 752
+   "f": 795
   }
  ],
  "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4933,
+  "musicVol": 0.0996,
   "voice": "sneeze/voice.wav",
   "sfx": "sneeze/sfx.wav",
-  "voiceVol": 0.8,
-  "sfxVol": 0.5106,
-  "music": "sneeze/music.wav",
-  "musicVol": 0.1019
+  "music": "sneeze/music.wav"
  }
 }
