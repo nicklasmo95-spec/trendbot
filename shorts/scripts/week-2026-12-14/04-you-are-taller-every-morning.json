@@ -6,7 +6,7 @@
   "rate": "+8%",
   "slug": "you-are-taller-every-morning",
   "youtube": {
-    "title": "You're Taller in the Morning (Here's Why) #Shorts",
+    "title": "You're 1 cm Taller Every Morning. Where Does It Go? #Shorts",
     "description": "The 23 discs in your spine lose fluid under gravity during the day and soak it back up at night. In space, astronauts grow up to 3% taller.\n\nSources: Reilly T. et al. (1984) Ergonomics, diurnal variation in stature; NASA, 'Astronauts grow taller in space' (Human Research Program); Sayson J.V. et al. (2013) Spine, spinal elongation in microgravity.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "You're about 1 centimeter taller every morning.",
+      "text": "You're 1 centimeter taller every morning. Where does it go?",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -30,7 +30,7 @@
           "cuts": true,
           "cut0": 0
         },
-        "headline": "Taller at breakfast"
+        "headline": "Where does 1 cm go?"
       },
       "keywords": [
         "taller",

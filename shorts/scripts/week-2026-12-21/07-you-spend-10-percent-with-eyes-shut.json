@@ -6,7 +6,7 @@
   "rate": "+8%",
   "slug": "you-spend-10-percent-with-eyes-shut",
   "youtube": {
-    "title": "You Spend Up to 10% of Your Day With Your Eyes Closed #Shorts",
+    "title": "You Go Blind for Over an Hour Every Day #Shorts",
     "description": "You blink around 15-20 times a minute and each blink lasts a fraction of a second - together roughly 10% of your waking time. Your brain suppresses vision during blinks so the world doesn't go dark. Screens can cut blink rate sharply.\n\nSources: Volkmann F.C. et al. (1980) Science, 'Eye blinks and visual suppression'; Nakano T. et al. (2013) PNAS, blinks and attention; Patel S. et al. (1991) Optometry & Vision Science, reduced blink rate during VDU work.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "Up to 10% of your waking day, your eyes are shut.",
+      "text": "You go blind for over 1 hour every day.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -30,7 +30,7 @@
           "cuts": true,
           "cut0": 0
         },
-        "headline": "Eyes shut, 10% of the day"
+        "headline": "Blind 1 hour a day"
       },
       "keywords": [
         "eyes",
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "text": "Over a day, that adds up to more than an hour of darkness.",
+      "text": "That's up to 10% of your waking day, in total darkness.",
       "visual": {
         "type": "bars",
         "title": "A 16-hour day",
@@ -123,7 +123,7 @@
       ]
     },
     {
-      "text": "You never notice it, but",
+      "text": "You never notice it, and right now, as you watch this,",
       "visual": {
         "type": "scene3d",
         "scene": "figure",

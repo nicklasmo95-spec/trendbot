@@ -6,7 +6,7 @@
   "rate": "+8%",
   "slug": "your-sneeze-travels-8-meters",
   "youtube": {
-    "title": "Your Sneeze Cloud Travels 8 Meters #Shorts",
+    "title": "One Sneeze Can Reach 8 Meters. How? #Shorts",
     "description": "High-speed cameras at MIT showed a sneeze is a turbulent gas cloud that carries droplets up to 7-8 meters. The 160 km/h sneeze is a myth.\n\nSources: Bourouiba L. et al. (2014) J. Fluid Mech., 'Violent expiratory events'; Bourouiba L. (2020) JAMA; Tang J.W. et al. (2013) PLOS ONE, sneeze airflow ~4.5 m/s; Breitenbach R.A. et al. (1993), photic sneeze reflex prevalence.\n\n#Shorts #science #humanbody #biology",
     "tags": [
       "Shorts",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "Your sneeze cloud can travel up to 8 meters.",
+      "text": "One sneeze can reach 8 meters. How?",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -30,7 +30,7 @@
           "cuts": true,
           "cut0": 0
         },
-        "headline": "8 meters of sneeze"
+        "headline": "8 meters. How?"
       },
       "keywords": [
         "sneeze",
