@@ -48,7 +48,7 @@ export const S1: React.FC<ShotProps> = ({ t, len }) => {
       <Rooftop t={t} sunX={1120} sunY={600} />
       <Hero look={PIP} pose={pose} shadow={0.6} rimId="rimR" />
       <Cloud x={m.x} y={m.y} k={clamp((t - hit) / 40)} reach={560} />
-      <FloatLabel x={1000} y={330} t={t - hit} text="ACHOO!" size={84} color="#FFE27A" />
+      <FloatLabel x={900} y={330} t={t - hit} text="ACHOO!" size={80} color="#FFE27A" />
     </g>
   );
 };
