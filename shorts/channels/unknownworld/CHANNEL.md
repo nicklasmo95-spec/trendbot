@@ -21,6 +21,21 @@ Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen. Videoer
 
 **Mønster:** Et konkret sted eller en konkret begivenhed + en ekstrem/ulækker detalje vinder. Vage titler ("Glitch in the Matrix?", "Time Travel is Real Here") taber. Titler skal kunne forstås uden emoji.
 
+## Første batch i ny stil (Studio 15. dec 2026)
+| Short | Format | Visninger | Blev og så | Visningstid | Abonnenter |
+|---|---|---|---|---|---|
+| The Doctor Who Got Fired for Washing His Hands | cartoon-3d, 30 sek | 1.380 | **34,7 %** | 2,3 t | 0 |
+| Boston's Deadly Wave of Molasses (1919) | stick-figure | 1.334 | 51,4 % | 3,6 t | 2 |
+| The Lake That Killed 1,746 People in One Night | stick-figure | 1.223 | 53,1 % | **4,6 t** | 0 |
+| The Laughing Epidemic That Closed 14 Schools | stick-figure | 1.188 | **54,3 %** | 4,0 t | 2 |
+| The Valley in Norway Where Lights Still Can't Be Explained | stick-figure | 1.158 | 45,4 % | 2,8 t | 1 |
+
+**Læring:**
+- Alle 5 nye videoer lander på 1.150-1.400 visninger. De gamle videoer på kanalen fik næsten intet i samme periode.
+- I stick-figure-videoerne bliver 51-54 % hængende, når der er et tal eller en konsekvens i titlen og det første billede. Cartoon-3d tabte 2 ud af 3 seere i første sekund og gav halvt så meget visningstid pr. visning. **Stick-figure er hovedformatet. Cartoon-3d bruges ikke, før det bliver testet igen med et stærkere første billede.**
+- Hessdalen havde det svageste hook (45 %). Lys uden et dødstal eller en målbar konsekvens trækker mindre end katastrofer med tal. Prioritér "tal + konsekvens"-emner.
+- Abonnenter: 5 ud af 6.300 visninger. Det er lavt. Maskotterne v2 (fra Dancing Plague og frem) skal give kanalen et ansigt. Mål det på de næste 3 uploads.
+
 ## Allerede lavet (gentag ikke uden en ny vinkel)
 Bekræftet fra YouTube Studio 7. dec 2026 (titel → emne):
 - America's Most Disgusting Unsolved Mystery → **Kentucky-kødregnen 1876**
