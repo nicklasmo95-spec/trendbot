@@ -7,7 +7,7 @@
   "style": "stick_figure",
   "youtube": {
     "title": "The City That Stopped to Watch a Burning Ship (Halifax 1917) #shorts",
-    "description": "On 6 December 1917 the French cargo ship SS Mont-Blanc, loaded with about 2,900 tonnes of explosives, collided with SS Imo in the Narrows of Halifax Harbour, Nova Scotia. The burning ship drew crowds to windows and the waterfront. Its explosion was the largest man-made explosion before the atomic bomb, killing about 2,000 people and injuring around 9,000; hundreds suffered eye injuries from flying glass. Train dispatcher Vince Coleman stayed at his post to warn an incoming passenger train and was killed.\n\nSources: Nova Scotia Archives, 'A City of Ruins: The Halifax Explosion'; Maritime Museum of the Atlantic, 'Halifax Explosion'; Canadian Encyclopedia, 'Halifax Explosion'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "description": "On 6 December 1917 the French cargo ship SS Mont-Blanc, loaded with about 2,900 tonnes of explosives, was struck by the SS Imo in the Narrows of Halifax Harbour, Nova Scotia. The burning ship drew crowds to windows and the waterfront. Its explosion was the largest man-made explosion before the atomic bomb, killing about 2,000 people and injuring around 9,000; hundreds lost an eye to flying glass and about 40 were left totally blind. Train dispatcher Vince Coleman stayed at his post to warn an incoming passenger train and was killed; he is credited with saving around 300 passengers.\n\nSources: Nova Scotia Archives, 'A City of Ruins: The Halifax Explosion'; Maritime Museum of the Atlantic, 'Halifax Explosion'; Canadian Encyclopedia, 'Halifax Explosion'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
     "tags": [
       "Shorts",
       "Halifax Explosion",
@@ -20,7 +20,7 @@
   },
   "scenes": [
     {
-      "text": "2,000 people died after a city stopped to watch a burning ship.",
+      "text": "2,000 died. Many were just watching a burning ship.",
       "visual": {
         "type": "stickfig",
         "shot": "hook-watch"
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "text": "In Halifax in 1917, a ship full of explosives hit another.",
+      "text": "In Halifax in 1917, a ship full of explosives collided with another.",
       "visual": {
         "type": "stickfig",
         "shot": "collision"
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "text": "Then it exploded, bigger than any blast before the atomic bomb.",
+      "text": "Then it exploded, bigger than any man-made blast before the atomic bomb.",
       "visual": {
         "type": "stickfig",
         "shot": "blast"
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "text": "Hundreds were blinded by glass from the windows they watched through.",
+      "text": "Hundreds lost eyes to glass from the windows they watched through.",
       "visual": {
         "type": "stickfig",
         "shot": "glass"
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "text": "His warning saved around 300 passengers. He died at his desk.",
+      "text": "He's credited with saving about 300 passengers. He died at his desk.",
       "visual": {
         "type": "stickfig",
         "shot": "saved"

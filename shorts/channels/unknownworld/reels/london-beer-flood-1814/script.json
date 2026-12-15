@@ -7,7 +7,7 @@
   "style": "stick_figure",
   "youtube": {
     "title": "The London Beer Flood: What Really Happened (1814) #shorts",
-    "description": "On 17 October 1814 a vat of porter burst at the Meux Horse Shoe Brewery on Tottenham Court Road, London, breaking other vats. Roughly 1.47 million litres of beer flooded the slum of St Giles, destroying houses and killing eight people, all women and children. The popular story that crowds drank the beer and that someone died of alcohol poisoning does not appear in contemporary reports, which describe crowds keeping quiet to listen for the trapped. The inquest ruled the deaths an act of God, and the brewery had the excise duty on the lost beer refunded.\n\nSources: The Times, 19 October 1814; Morning Post, October 1814; Martyn Cornell, Beer: The Story of the Pint (2003) and 'The London Beer Flood' research on zythophile.co.uk.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "description": "On 17 October 1814 a vat of porter burst at the Meux Horse Shoe Brewery on Tottenham Court Road, London, breaking other vats. Up to about 1.47 million litres (including beer from other vats that broke) of beer flooded the slum of St Giles, destroying houses and killing eight people, all women and children. The popular story that crowds drank the beer and that someone died of alcohol poisoning does not appear in contemporary reports, which describe calls for silence so the trapped could be heard. The inquest found the deaths happened 'casually, accidentally and by misfortune', and the brewery had the excise duty on the lost beer refunded.\n\nSources: The Times, 19 October 1814; Morning Post, October 1814; Martyn Cornell, Beer: The Story of the Pint (2003) and 'The London Beer Flood' research on zythophile.co.uk.\n\n#shorts #history #mysteries #unsolved #strangehistory",
     "tags": [
       "Shorts",
       "London Beer Flood",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "text": "Almost 1.5 million litres poured into the streets.",
+      "text": "Up to 1.5 million litres poured into the streets.",
       "visual": {
         "type": "stickfig",
         "shot": "wave"
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "text": "I checked the old reports. That never happened.",
+      "text": "But the 1814 newspapers don't mention it.",
       "visual": {
         "type": "stickfig",
         "shot": "checked"
@@ -85,7 +85,7 @@
       ]
     },
     {
-      "text": "Reports say crowds went quiet, listening for the trapped.",
+      "text": "They say people called for silence, to hear the trapped.",
       "visual": {
         "type": "stickfig",
         "shot": "quiet"
@@ -95,7 +95,7 @@
       ]
     },
     {
-      "text": "A court called it an act of God. The brewery even got its beer tax back.",
+      "text": "The inquest ruled it a misfortune. The brewery even got its beer tax back.",
       "visual": {
         "type": "stickfig",
         "shot": "court"
@@ -106,7 +106,7 @@
       ]
     },
     {
-      "text": "And nobody was ever punished for",
+      "text": "I still can't believe nobody was punished when",
       "visual": {
         "type": "stickfig",
         "shot": "professor"

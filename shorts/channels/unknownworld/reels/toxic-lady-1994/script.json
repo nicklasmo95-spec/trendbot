@@ -7,15 +7,14 @@
   "style": "stick_figure",
   "youtube": {
     "title": "23 Hospital Workers Got Sick From One Patient (1994) #shorts",
-    "description": "On 19 February 1994 Gloria Ramirez, 31, was brought to Riverside General Hospital in California with a racing heart. Staff noticed an oily sheen on her skin and a garlic-like smell; her blood was said to smell of ammonia. Staff began fainting and the emergency department was evacuated to the parking lot. Ramirez died that night. In total 23 staff reported symptoms; one doctor spent about two weeks in intensive care. Scientists at Lawrence Livermore National Laboratory proposed that dimethyl sulfoxide (DMSO), possibly used as a home pain remedy, was converted into dimethyl sulfate. The theory was never proven. We remember Gloria Ramirez with respect.\n\nSources: Grant P. et al. / Lawrence Livermore National Laboratory report to the Riverside County Coroner (1994); Los Angeles Times coverage, Feb-Nov 1994; Stone M. 'The Toxic Lady', Discover (1995).\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "description": "On 19 February 1994 Gloria Ramirez, 31, was brought to Riverside General Hospital in California with a racing heart. Staff noticed an oily sheen on her skin and a garlic-like smell; her blood was said to smell of ammonia. Staff began fainting and the emergency department was evacuated to the parking lot. Ramirez died that night. In total 23 staff reported symptoms; one doctor spent about two weeks in intensive care. Scientists at Lawrence Livermore National Laboratory proposed that dimethyl sulfoxide (DMSO), possibly used as a home pain remedy, was converted in her body and then in the blood sample into dimethyl sulfate. State health officials suggested mass sociogenic illness. Neither explanation was proven. We remember Gloria Ramirez with respect.\n\nSources: Grant P. et al. / Lawrence Livermore National Laboratory report to the Riverside County Coroner (1994); Los Angeles Times coverage, Feb-Nov 1994; Stone R. 'Analysis of a Toxic Death', Discover, April 1995.\n\n#shorts #history #mysteries #unsolved #strangehistory",
     "tags": [
       "Shorts",
       "Gloria Ramirez",
       "1994",
       "unsolved mysteries",
       "medical mystery",
-      "Riverside",
-      "toxic lady"
+      "Riverside"
     ]
   },
   "scenes": [
@@ -63,7 +62,7 @@
       ]
     },
     {
-      "text": "The ER was evacuated into the parking lot.",
+      "text": "The ER was evacuated.",
       "visual": {
         "type": "stickfig",
         "shot": "evacuate"
@@ -84,7 +83,7 @@
       ]
     },
     {
-      "text": "I read the lab's report.",
+      "text": "A nuclear weapons lab investigated.",
       "visual": {
         "type": "stickfig",
         "shot": "report"
@@ -94,7 +93,7 @@
       ]
     },
     {
-      "text": "Their best guess: a pain remedy called DMSO turned into a toxic chemical in the room.",
+      "text": "Their best guess: a pain remedy called DMSO turned into a toxic gas in her blood sample.",
       "visual": {
         "type": "stickfig",
         "shot": "dmso"
@@ -105,7 +104,7 @@
       ]
     },
     {
-      "text": "It was never proven, so we still don't know how",
+      "text": "Others blamed mass panic. Neither was proven, and I still can't explain how",
       "visual": {
         "type": "stickfig",
         "shot": "professor"

@@ -11,7 +11,7 @@ function battery(ctx, x, y, s, unplugged = 0) { ctx.save(); ctx.translate(x, y);
 S(0, 1.9, 'cut', (ctx, lt, t) => {
   const cam = { x: 540, y: 940, z: 1.02 + lt * .03 }; auroraNight(ctx, cam, t, 1, ['80,255,160', '255,60,90']); applyCam(ctx, cam, .3); drawHills(ctx, 1080, ['#1a2030', '#141a28'], 3, 140);
   HUD(ctx); drawProfessor(ctx, { x: 220, y: 1235, s: 400, t, mood: 'wow', props: 'none', face: { look: [.3, -.8] } });
-  bigNumber(ctx, '3 STRANGE THINGS', 540, 260, 104, 1, '#fff'); tag(ctx, 'FROM ONE SOLAR STORM', 540, 400, 56, QGOLD, INK, 1);
+  bigNumber(ctx, '3 STRANGE THINGS', 540, 260, 104, 1, '#fff'); tag(ctx, 'BIGGEST SOLAR STORM EVER', 540, 400, 52, QGOLD, INK, 1);
 });
 // A2 - ...the biggest solar storm ever recorded
 S(1.9, 3.69, 'cut', (ctx, lt, t) => {

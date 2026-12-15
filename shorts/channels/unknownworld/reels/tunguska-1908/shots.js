@@ -15,7 +15,7 @@ function forest(ctx, cx, cy, k, burnt = 0, seed = 7, n = 70, rad = [140, 900], s
   if (standCore) { const R2 = rng(seed + 1); for (let i = 0; i < 9; i++) barePole(ctx, cx - 150 + R2() * 300, cy + 10 + R2() * 60, 170 + R2() * 60); }
 }
 // A - hook: 80 million trees fell (frame 0: number + forest)
-S(0, 1.95, 'cut', (ctx, lt, t) => {
+S(0.00, 1.87, 'cut', (ctx, lt, t) => {
   const hh = handheld(t, lt > .35 ? 9 : 2), cam = { x: 540 + hh[0], y: 940 + hh[1], z: 1.02 };
   taiga(ctx, cam, t); forest(ctx, 600, 1060, kf(lt, [[.3, 0], [.9, 1]]), 0, 7, 70, [60, 800]);
   HUD(ctx); flashFrame(ctx, kf(lt, [[.25, 0], [.35, .9], [.8, 0]]), '255,240,200');
@@ -23,14 +23,14 @@ S(0, 1.95, 'cut', (ctx, lt, t) => {
   bigNumber(ctx, '80 MILLION', 540, 260, 140, 1, '#fff'); tag(ctx, 'TREES DOWN', 540, 410, 62, QGOLD, INK, 1);
 });
 // B - and nobody found a crater
-S(1.95, 3.53, 'cut', (ctx, lt, t) => {
+S(1.87, 3.42, 'cut', (ctx, lt, t) => {
   const cam = { x: 540, y: 980, z: kf(lt, [[0, 1.0], [1.6, 1.12]]) };
   taiga(ctx, cam, t); forest(ctx, 540, 1060, 1, 1, 9, 80, [160, 900]);
   ctx.save(); ctx.setLineDash([22, 16]); ellipse(ctx, 540, 1070, 150, 70); ctx.lineWidth = 8; ctx.strokeStyle = '#fff'; ctx.stroke(); ctx.restore();
   HUD(ctx); bigNumber(ctx, 'CRATER: 0', 540, 280, 130, clamp(lt / .12), '#ff5a4a');
 });
 // C - Tunguska, Siberia, 1908
-S(3.53, 7.25, 'whip', (ctx, lt, t) => {
+S(3.42, 7.20, 'whip', (ctx, lt, t) => {
   const cam = { x: kf(lt, [[0, 460], [3.7, 640]]), y: 900, z: 1.05 };
   taiga(ctx, cam, t, { ground: '#e8eef2', sky: '#a9c4dc' }); applyCam(ctx, cam, 1);
   for (let i = 0; i < 12; i++) pineTree(ctx, -200 + i * 150, 1000 + (i % 3) * 40, .9, '#2f5a3c');
@@ -39,7 +39,7 @@ S(3.53, 7.25, 'whip', (ctx, lt, t) => {
   bigNumber(ctx, 'SIBERIA', 540, 270, 130, clamp(lt / .15), '#fff'); tag(ctx, '30 JUNE 1908', 540, 410, 60, QGOLD, INK, clamp((lt - 1.8) / .2));
 });
 // D - 65 km away, a man thrown off his porch by the heat
-S(7.25, 11.69, 'whip', (ctx, lt, t) => {
+S(7.20, 11.98, 'whip', (ctx, lt, t) => {
   const hit = clamp((lt - 1.6) / .5), cam = { x: 540 + shake(t, 14 * hit * (1 - clamp((lt - 2.6))), 1, 3)[0], y: 960, z: 1.05 };
   taiga(ctx, cam, t, { sky: mix('#8fb6d8', '#ffb46a', hit), sky2: mix('#e7eef2', '#ffe2b0', hit) }); applyCam(ctx, cam, 1);
   drawHut(ctx, 360, 1150, 1.6, 0); rrect(ctx, 150, 1130, 560, 26, 6); fillStroke(ctx, '#7a5236', 5);
@@ -49,7 +49,7 @@ S(7.25, 11.69, 'whip', (ctx, lt, t) => {
   HUD(ctx); bigNumber(ctx, '65 KM AWAY', 540, 270, 120, clamp(lt / .15), '#fff'); tag(ctx, 'THROWN OFF HIS PORCH', 540, 410, 54, '#ff5a4a', INK, clamp((lt - 1.9) / .2));
 });
 // E - skies over Europe glowed: reading at midnight
-S(11.69, 16.32, 'whip', (ctx, lt, t) => {
+S(11.98, 16.57, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [4.6, 1.08]]) };
   applyCam(ctx, cam, .05); drawSky(ctx, '#2a2050', '#ff9a6a', -400, 1150); applyCam(ctx, cam, .4);
   for (let i = 0; i < 8; i++) drawBuilding(ctx, 40 + i * 150, 1120, 130, 260 + (i * 73) % 220, '#3a3350', { lit: .3 });
@@ -59,14 +59,14 @@ S(11.69, 16.32, 'whip', (ctx, lt, t) => {
   HUD(ctx); bigNumber(ctx, 'MIDNIGHT', 540, 270, 130, clamp(lt / .15), '#fff'); tag(ctx, 'BRIGHT ENOUGH TO READ', 540, 410, 52, QGOLD, INK, clamp((lt - 2.2) / .2));
 });
 // F - scientists reached the spot 19 years later
-S(16.32, 19.79, 'whip', (ctx, lt, t) => {
+S(16.57, 20.06, 'whip', (ctx, lt, t) => {
   const cam = { x: kf(lt, [[0, 420], [3.4, 660]]), y: 960, z: 1.05 };
   taiga(ctx, cam, t, { ground: '#6b6a52' }); applyCam(ctx, cam, 1); forest(ctx, 900, 1150, 1, 1, 4, 40, [40, 700]);
   [[380, 0], [540, 1]].forEach(([x, i]) => drawStick(ctx, LOCAL(['#6a5a3a', '#6a5a3a'], { x: x + lt * 60, y: 1235, s: 300, hat: 'fedora', hatCol: '#4a3a2a', legs: walkLegs(t + i), arms: walkArms(t + i), face: { eyes: 'wide', mouth: 'o' } })));
   HUD(ctx); bigNumber(ctx, '19 YEARS LATER', 540, 270, 110, clamp(lt / .15), '#fff'); tag(ctx, '1927 EXPEDITION', 540, 400, 56, QGOLD, INK, clamp((lt - 1) / .2));
 });
 // G - at the centre, trees still stood, burned bare (Mr. Question cameo)
-S(19.79, 24.56, 'cut', (ctx, lt, t) => {
+S(20.06, 24.64, 'cut', (ctx, lt, t) => {
   const cam = { x: 540, y: 980, z: kf(lt, [[0, 1.25], [4.7, 1.0]]) };
   taiga(ctx, cam, t, { ground: '#5a5446', sky: '#b9b2a6', sky2: '#e8e0d0' }); applyCam(ctx, cam, 1);
   forest(ctx, 540, 1020, 1, 1, 12, 60, [260, 900], 1);
@@ -74,7 +74,7 @@ S(19.79, 24.56, 'cut', (ctx, lt, t) => {
   qCameo(ctx, t, (lt - 1.9) / .35, 'wow');
 });
 // H - a space rock exploded in the air
-S(24.56, 29.57, 'whip', (ctx, lt, t) => {
+S(24.64, 29.94, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: 1 }, k = clamp(lt / 2.2), boom = clamp((lt - 2.2) / .8);
   taiga(ctx, cam, t, { sky: '#2d3a5a', sky2: '#8fa3c0' }); applyCam(ctx, cam, 1);
   forest(ctx, 540, 1250, ease(clamp((lt - 2.4) / .6)), 0, 3, 45, [60, 520]);
@@ -84,7 +84,7 @@ S(24.56, 29.57, 'whip', (ctx, lt, t) => {
   HUD(ctx); flashFrame(ctx, kf(lt, [[2.15, 0], [2.3, .8], [2.9, 0]])); bigNumber(ctx, 'AIRBURST', 540, 270, 130, clamp((lt - .2) / .15), '#ffd25a');
 });
 // I - Professor: I doubt we'd see it coming. Next time... (loops into "80 million trees")
-S(29.57, 33.2, 'whip', (ctx, lt, t) => {
+S(29.94, 34.64, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 920, z: kf(lt, [[0, 1], [3.6, 1.1]]) };
   applyCam(ctx, cam, .05); nightSky(ctx, '#0d1224', '#2b3352', 6, 80); applyCam(ctx, cam, .3); drawHills(ctx, 1000, ['#1f2a3a', '#18222f'], 3, 90);
   applyCam(ctx, cam, 1); ctx.fillStyle = '#1a2230'; ctx.fillRect(-600, 1080, 2300, 900);
