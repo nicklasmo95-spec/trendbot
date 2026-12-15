@@ -2,100 +2,100 @@
  "slug": "sore",
  "title": " ",
  "fps": 30,
- "total": 625,
+ "total": 641,
  "segments": [
   {
    "shot": "S1",
    "a": 0,
-   "b": 57,
+   "b": 61,
    "t0": 0,
-   "t1": 57,
-   "line": "Ten slow sit-downs today will make"
+   "t1": 61,
+   "line": "Ten slow sit-downs today can make"
   },
   {
    "shot": "S2",
-   "a": 57,
-   "b": 108,
+   "a": 61,
+   "b": 111,
    "t0": 0,
-   "t1": 51,
+   "t1": 50,
    "line": "you sore in two days."
   },
   {
    "shot": "S3",
-   "a": 108,
-   "b": 172,
+   "a": 111,
+   "b": 175,
    "t0": 0,
    "t1": 64,
    "line": "The slow lowering is the trick."
   },
   {
    "shot": "S4",
-   "a": 172,
-   "b": 232,
+   "a": 175,
+   "b": 239,
    "t0": 0,
-   "t1": 60,
+   "t1": 64,
    "line": "Your muscles stretch while they work."
   },
   {
    "shot": "S5",
-   "a": 232,
-   "b": 306,
+   "a": 239,
+   "b": 313,
    "t0": 0,
    "t1": 74,
    "line": "That makes tiny tears in the fibers."
   },
   {
    "shot": "S6",
-   "a": 306,
-   "b": 354,
+   "a": 313,
+   "b": 359,
    "t0": 0,
-   "t1": 48,
+   "t1": 46,
    "line": "It's not lactic acid."
   },
   {
    "shot": "S7",
-   "a": 354,
-   "b": 391,
+   "a": 359,
+   "b": 395,
    "t0": 0,
-   "t1": 37,
+   "t1": 36,
    "line": "That's gone within an hour."
   },
   {
    "shot": "S8",
-   "a": 391,
-   "b": 445,
+   "a": 395,
+   "b": 454,
    "t0": 0,
-   "t1": 54,
-   "line": "The ache is repair work,"
+   "t1": 59,
+   "line": "The ache is repair work, and"
   },
   {
    "shot": "S9",
-   "a": 445,
-   "b": 502,
+   "a": 454,
+   "b": 510,
    "t0": 0,
-   "t1": 57,
-   "line": "and it peaks one to three days later."
+   "t1": 56,
+   "line": "it peaks one to three days later."
   },
   {
    "shot": "S10",
-   "a": 502,
-   "b": 559,
+   "a": 510,
+   "b": 573,
    "t0": 0,
-   "t1": 57,
-   "line": "I skipped leg day for a month and"
+   "t1": 63,
+   "line": "I came back after a month off leg day and"
   },
   {
    "shot": "S11",
-   "a": 559,
-   "b": 593,
+   "a": 573,
+   "b": 609,
    "t0": 0,
-   "t1": 34,
+   "t1": 36,
    "line": "limped all week."
   },
   {
    "shot": "S12",
-   "a": 593,
-   "b": 625,
+   "a": 609,
+   "b": 641,
    "t0": 0,
    "t1": 32,
    "line": "Try it:"
@@ -106,17 +106,17 @@
    "id": "S1",
    "size": "medium",
    "key": 14,
-   "len": 57,
+   "len": 61,
    "first": 0,
-   "line": "Ten slow sit-downs today will make",
+   "line": "Ten slow sit-downs today can make",
    "note": "Pip sits down slowly"
   },
   {
    "id": "S2",
    "size": "close-up",
    "key": 14,
-   "len": 51,
-   "first": 57,
+   "len": 50,
+   "first": 61,
    "line": "you sore in two days.",
    "note": "2 DAYS LATER"
   },
@@ -125,7 +125,7 @@
    "size": "insert",
    "key": 14,
    "len": 64,
-   "first": 108,
+   "first": 111,
    "line": "The slow lowering is the trick.",
    "note": "slow lowering stretches the muscle"
   },
@@ -133,8 +133,8 @@
    "id": "S4",
    "size": "insert",
    "key": 14,
-   "len": 60,
-   "first": 172,
+   "len": 64,
+   "first": 175,
    "line": "Your muscles stretch while they work.",
    "note": "fibers stretch while pulling"
   },
@@ -143,7 +143,7 @@
    "size": "insert",
    "key": 14,
    "len": 74,
-   "first": 232,
+   "first": 239,
    "line": "That makes tiny tears in the fibers.",
    "note": "tiny tears"
   },
@@ -151,8 +151,8 @@
    "id": "S6",
    "size": "insert",
    "key": 14,
-   "len": 48,
-   "first": 306,
+   "len": 46,
+   "first": 313,
    "line": "It's not lactic acid.",
    "note": "LACTIC ACID crossed"
   },
@@ -160,8 +160,8 @@
    "id": "S7",
    "size": "insert",
    "key": 14,
-   "len": 37,
-   "first": 354,
+   "len": 36,
+   "first": 359,
    "line": "That's gone within an hour.",
    "note": "gone within 1 hour"
   },
@@ -169,35 +169,35 @@
    "id": "S8",
    "size": "insert",
    "key": 14,
-   "len": 54,
-   "first": 391,
-   "line": "The ache is repair work,",
+   "len": 59,
+   "first": 395,
+   "line": "The ache is repair work, and",
    "note": "repair work"
   },
   {
    "id": "S9",
    "size": "insert",
    "key": 14,
-   "len": 57,
-   "first": 445,
-   "line": "and it peaks one to three days later.",
+   "len": 56,
+   "first": 454,
+   "line": "it peaks one to three days later.",
    "note": "soreness peaks 1-3 days"
   },
   {
    "id": "S10",
    "size": "close-up",
    "key": 14,
-   "len": 57,
-   "first": 502,
-   "line": "I skipped leg day for a month and",
+   "len": 63,
+   "first": 510,
+   "line": "I came back after a month off leg day and",
    "note": "leg day"
   },
   {
    "id": "S11",
    "size": "close-up",
    "key": 14,
-   "len": 34,
-   "first": 559,
+   "len": 36,
+   "first": 573,
    "line": "limped all week.",
    "note": "OUCH"
   },
@@ -206,7 +206,7 @@
    "size": "close-up",
    "key": 14,
    "len": 32,
-   "first": 593,
+   "first": 609,
    "line": "Try it:",
    "note": "loop: try it"
   }

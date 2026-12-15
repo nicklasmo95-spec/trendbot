@@ -8,40 +8,64 @@ const MUSCLE = '#FF8A8A';
 const SQUAT = GROUND - LEG_LEN + 51;
 
 // ---------- S1: Pip lowers himself slowly (hook on screen) ----------
+const Crate: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <rect x={840} y={SQUAT + 18} width={100} height={GROUND - SQUAT - 18} rx={8} fill="#8A5A3B" stroke="#1A1230" strokeWidth={6} />
+    <line x1={840} x2={940} y1={SQUAT + 50} y2={SQUAT + 50} stroke="#1A1230" strokeWidth={4} />
+    <g stroke={YELLOW} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={0.6 + 0.4 * Math.sin(t / 4)}>
+      <path d={`M 1080 ${SQUAT - 150} L 1080 ${SQUAT - 40} M 1060 ${SQUAT - 62} L 1080 ${SQUAT - 40} L 1100 ${SQUAT - 62}`} />
+    </g>
+  </g>
+);
 export const S1 = roof({
-  x: 960, expr: [[0, 'neutral'], [20, 'worried']], zoom: [1.15, 1.2],
+  x: 960, expr: [[0, 'worried']], zoom: [1.15, 1.2],
   keys: [
-    { f: 0, p: { yaw: 0.6, look: 0.6 } },
-    { f: 40, p: { y: SQUAT, yaw: 0.6, tilt: 18, legL: { a: 70, b: -90 }, legR: { a: 66, b: -86 }, armL: { a: 80, b: 0 }, armR: { a: 80, b: 0 } }, ease: easeOut },
+    { f: 0, p: { y: GROUND - LEG_LEN + 18, yaw: 0.6, look: 0.6, tilt: 8, legL: { a: 34, b: -44 }, legR: { a: 30, b: -40 }, armL: { a: 70, b: 0 }, armR: { a: 70, b: 0 } } },
+    { f: 60, p: { y: SQUAT, yaw: 0.6, tilt: 18, legL: { a: 70, b: -90 }, legR: { a: 66, b: -86 }, armL: { a: 80, b: 0 }, armR: { a: 80, b: 0 } } },
   ],
+  extra: (t) => <Crate t={t} />,
 });
 // ---------- S2: sore two days later ----------
 export const S2 = say({ set: 'study', expr: [[0, 'tired']], look: -0.2, label: '2 DAYS LATER', color: ORANGE, size: 68, at: 3 });
 
 // ---------- the leg and the muscle ----------
-/** Side view of a leg bending at the knee by k (0 straight .. 1 bent), with the thigh muscle lengthening. */
+/** Side view of a seated-down movement: torso, hip, knee, ankle, foot on the floor; k 0 standing .. 1 low. The thigh muscle lengthens. */
+const FLOOR = 600;
 const Leg: React.FC<{ t: number; k: number }> = ({ t, k }) => {
-  const hip = { x: 860, y: 250 };
-  const a = lerp(0, 70, k) * Math.PI / 180;
-  const knee = { x: hip.x + Math.sin(a) * 200, y: hip.y + Math.cos(a) * 200 };
-  const b = a - lerp(0, 120, k) * Math.PI / 180;
-  const foot = { x: knee.x + Math.sin(b) * 190, y: knee.y + Math.cos(b) * 190 };
-  const mx = (hip.x + knee.x) / 2 + Math.cos(a) * 30, my = (hip.y + knee.y) / 2 - Math.sin(a) * 30;
+  const r = Math.PI / 180;
+  const ank = { x: 1060, y: FLOOR - 20 };
+  const sa = lerp(0, 35, k) * r; // shin leans forward
+  const knee = { x: ank.x + Math.sin(sa) * 150, y: ank.y - Math.cos(sa) * 150 };
+  const ta = lerp(0, 95, k) * r; // thigh folds back
+  const hip = { x: knee.x - Math.sin(ta) * 150, y: knee.y - Math.cos(ta) * 150 };
+  const sh = { x: hip.x + lerp(0, 50, k), y: hip.y - 170 };
+  const mx = (hip.x + knee.x) / 2 + Math.cos(ta) * 22, my = (hip.y + knee.y) / 2 + Math.sin(ta) * -22 + 4;
+  const ang = Math.atan2(knee.y - hip.y, knee.x - hip.x) / r;
   return (
     <g opacity={clamp(t / 4)}>
-      <ellipse cx={mx} cy={my} rx={34} ry={lerp(90, 112, k)} transform={`rotate(${-a * 180 / Math.PI} ${mx} ${my})`} fill={MUSCLE} opacity={0.6} />
-      <polyline points={`${hip.x},${hip.y} ${knee.x},${knee.y} ${foot.x},${foot.y}`} fill="none" stroke={SCH.line} strokeWidth={10} strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx={knee.x} cy={knee.y} r={14} fill={SCH.line} />
+      <line x1={740} x2={1200} y1={FLOOR} y2={FLOOR} stroke={SCH.dim} strokeWidth={4} />
+      <rect x={830} y={FLOOR - 140} width={120} height={150} rx={8} fill="none" stroke={SCH.dim} strokeWidth={4} strokeDasharray="10 8" />
+      <ellipse cx={mx} cy={my} rx={lerp(58, 82, k)} ry={24} transform={`rotate(${ang} ${mx} ${my})`} fill={MUSCLE} opacity={0.75} />
+      <polyline points={`${sh.x},${sh.y} ${hip.x},${hip.y} ${knee.x},${knee.y} ${ank.x},${ank.y} ${ank.x + 60},${ank.y + 4}`} fill="none" stroke={SCH.line} strokeWidth={12} strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx={sh.x} cy={sh.y - 50} r={40} fill="none" stroke={SCH.line} strokeWidth={8} />
+      <circle cx={hip.x} cy={hip.y} r={12} fill={SCH.line} /><circle cx={knee.x} cy={knee.y} r={12} fill={SCH.line} />
+      <g stroke={YELLOW} strokeWidth={7} fill="none" strokeLinecap="round" strokeLinejoin="round" opacity={clamp((t - 6) / 6)}>
+        <path d="M 1170 260 L 1170 400 M 1150 378 L 1170 400 L 1190 378" />
+      </g>
     </g>
   );
 };
-export const S3: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(960, 470, 1.0)}>
-    <Schematic t={t + 20} />
-    <Leg t={t} k={easeOut(clamp(t / 60))} />
-    <PopText x={960} y={170} t={t - 2} text="SLOW LOWERING" size={62} color={ORANGE} />
-  </g>
-);
+export const S3: React.FC<ShotProps> = ({ t }) => {
+  const k = easeOut(clamp(t / 60));
+  return (
+    <g transform={camT(960, 470, 1.0)}>
+      <Schematic t={t + 20} />
+      <Leg t={t} k={k} />
+      <PopText x={960} y={170} t={t - 2} text="SLOW LOWERING" size={62} color={ORANGE} />
+      <SchLabel x={960} y={630} t={t - 14} text="MUSCLE LENGTHENS" size={32} color={MUSCLE} />
+    </g>
+  );
+};
 
 /** A bundle of muscle fibres, stretched by s (0..1); tears and patches appear by count. */
 const FIBRE_Y = [330, 370, 410, 450, 490];
@@ -108,6 +132,6 @@ export const S9: React.FC<ShotProps> = ({ t }) => {
   );
 };
 // ---------- S10 / S11 / S12: Pip skipped leg day ----------
-export const S10 = say({ set: 'study', expr: [[0, 'oops']], look: -0.3, label: 'SKIPPED LEG DAY', color: ORANGE, size: 54, at: 3 });
+export const S10 = say({ set: 'study', expr: [[0, 'oops']], look: -0.3, label: 'BACK TO LEG DAY', color: ORANGE, size: 54, at: 3 });
 export const S11 = say({ set: 'study', expr: [[0, 'shock']], look: 0.2, red: 0.3, label: 'OUCH', color: '#FF4D5E', size: 110, at: 2 });
 export const S12 = say({ set: 'study', expr: [[0, 'smug']], look: 0.0, label: 'TRY IT', color: CYAN, size: 100, at: 2 });

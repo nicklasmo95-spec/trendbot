@@ -22,7 +22,7 @@
   },
   "scenes": [
     {
-      "text": "Ten slow sit-downs today will make you sore in two days.",
+      "text": "Ten slow sit-downs today can make you sore in two days.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -101,7 +101,7 @@
       ]
     },
     {
-      "text": "I skipped leg day for a month and limped all week. Try it:",
+      "text": "I came back after a month off leg day and limped all week. Try it:",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
