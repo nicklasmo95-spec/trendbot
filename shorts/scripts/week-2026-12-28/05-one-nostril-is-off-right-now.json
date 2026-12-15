@@ -53,7 +53,7 @@
       ]
     },
     {
-      "text": "It's called the nasal cycle. Tissue inside each nostril swells, then shrinks.",
+      "text": "It's the nasal cycle. The tissue in one nostril swells while the other shrinks.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "text": "Every few hours, the sides swap, so one nostril rests while the other works.",
+      "text": "Every few hours, they swap.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -81,13 +81,11 @@
         "label": "Taking turns"
       },
       "keywords": [
-        "swap",
-        "rests",
-        "works"
+        "swap"
       ]
     },
     {
-      "text": "Most people have it and never notice, because total airflow stays about the same.",
+      "text": "Total airflow stays the same, so you never notice.",
       "visual": {
         "type": "stick",
         "pose": "shrug",
@@ -95,12 +93,12 @@
         "label": "Never noticed"
       },
       "keywords": [
-        "most",
-        "airflow"
+        "airflow",
+        "notice"
       ]
     },
     {
-      "text": "I just tried it. My left side is the lazy one right now.",
+      "text": "I just tried it. My left side is the lazy one.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -118,7 +116,7 @@
       ]
     },
     {
-      "text": "Go on, check yours, because",
+      "text": "Check yours, because",
       "visual": {
         "type": "scene3d",
         "scene": "figure",

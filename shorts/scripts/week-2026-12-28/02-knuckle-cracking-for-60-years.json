@@ -20,39 +20,41 @@
   },
   "scenes": [
     {
-      "text": "One doctor cracked the knuckles of one hand for 60 years.",
+      "text": "Crack one knuckle right now. That pop is a gas bubble.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
         "params": {
           "action": "crack",
-          "word": "CRACK",
+          "word": "POP",
           "cuts": true,
           "cut0": 0
         },
-        "headline": "60 years"
+        "headline": "Gas bubble"
       },
       "keywords": [
-        "60",
-        "knuckles"
+        "one",
+        "pop",
+        "bubble"
       ]
     },
     {
-      "text": "Donald Unger cracked his left hand twice a day, but never his right.",
+      "text": "In 2015, an MRI filmed it live: a bubble forming inside the joint fluid.",
       "visual": {
-        "type": "stick",
-        "pose": "point",
-        "bubble": "L vs R",
-        "label": "Left vs right"
+        "type": "counter",
+        "from": 1990,
+        "to": 2015,
+        "suffix": "",
+        "label": "Filmed live"
       },
       "keywords": [
-        "left",
-        "right",
-        "twice"
+        "2015",
+        "MRI",
+        "bubble"
       ]
     },
     {
-      "text": "His mother said it caused arthritis, so he tested it.",
+      "text": "Your mom probably said it causes arthritis.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -62,20 +64,33 @@
           "cuts": true,
           "cut0": 2
         },
-        "headline": "Mom's warning"
+        "headline": "Arthritis?"
       },
       "keywords": [
-        "arthritis",
-        "experiment"
+        "arthritis"
       ]
     },
     {
-      "text": "After about 60 years, neither hand had arthritis. It won him an Ig Nobel Prize.",
+      "text": "One doctor tested that. He cracked only his left hand, twice a day, for 60 years.",
       "visual": {
         "type": "counter",
         "from": 0,
         "to": 60,
         "suffix": " yrs",
+        "label": "Left hand only"
+      },
+      "keywords": [
+        "left",
+        "twice",
+        "60"
+      ]
+    },
+    {
+      "text": "Neither hand got arthritis. He won an Ig Nobel Prize.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "IG NOBEL",
         "label": "No arthritis"
       },
       "keywords": [
@@ -85,25 +100,7 @@
       ]
     },
     {
-      "text": "The pop? A 2015 MRI filmed a gas bubble forming inside the joint.",
-      "visual": {
-        "type": "scene3d",
-        "scene": "figure",
-        "params": {
-          "action": "shock",
-          "word": "POP",
-          "cuts": true,
-          "cut0": 4
-        },
-        "headline": "Gas bubble"
-      },
-      "keywords": [
-        "2015",
-        "bubble"
-      ]
-    },
-    {
-      "text": "I crack mine all day, and so far no study has linked it to arthritis.",
+      "text": "I crack mine all day. Go on, crack",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -113,22 +110,10 @@
           "cuts": true,
           "cut0": 5
         },
-        "headline": "No link found"
+        "headline": "Your turn"
       },
       "keywords": [
-        "arthritis"
-      ]
-    },
-    {
-      "text": "One hand is a tiny study, but",
-      "visual": {
-        "type": "stick",
-        "pose": "shrug",
-        "bubble": "1 hand",
-        "label": "Tiny study"
-      },
-      "keywords": [
-        "tiny"
+        "crack"
       ]
     }
   ]

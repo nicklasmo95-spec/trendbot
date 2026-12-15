@@ -38,7 +38,7 @@
       ]
     },
     {
-      "text": "In 2009, Japanese researchers filmed five men in total darkness with an ultra-sensitive camera.",
+      "text": "In 2009, Japanese scientists filmed people in total darkness with a super-sensitive camera.",
       "visual": {
         "type": "counter",
         "from": 1990,
@@ -64,25 +64,25 @@
       ]
     },
     {
-      "text": "The light comes from your metabolism. Reactions in your cells release tiny bursts of photons.",
+      "text": "Your cells give off light as a side effect of burning energy.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
         "params": {
           "action": "idea",
-          "word": "PHOTONS",
+          "word": "LIGHT",
           "cuts": true,
           "cut0": 3
         },
         "headline": "Cells make light"
       },
       "keywords": [
-        "metabolism",
-        "photons"
+        "cells",
+        "light"
       ]
     },
     {
-      "text": "And it follows a daily rhythm: dimmest around 10 a.m., brightest around 4 p.m.",
+      "text": "It even peaks around 4 p.m.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -91,13 +91,12 @@
         "label": "Brightest at 4 p.m."
       },
       "keywords": [
-        "10",
         "4",
-        "rhythm"
+        "peaks"
       ]
     },
     {
-      "text": "I stared at my hand in a pitch-black room. Nothing. Your eyes are just too weak.",
+      "text": "I stared at my hand in a pitch-black room. Nothing.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -107,15 +106,15 @@
           "cuts": true,
           "cut0": 5
         },
-        "headline": "Too weak to see"
+        "headline": "Nothing"
       },
       "keywords": [
         "pitch-black",
-        "weak"
+        "nothing"
       ]
     },
     {
-      "text": "So you're a tiny light source, and",
+      "text": "Your eyes are just too weak, so",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -125,10 +124,10 @@
           "cuts": true,
           "cut0": 6
         },
-        "headline": "Light source"
+        "headline": "Too weak"
       },
       "keywords": [
-        "light"
+        "weak"
       ]
     }
   ]

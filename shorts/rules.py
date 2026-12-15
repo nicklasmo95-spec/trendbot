@@ -1,6 +1,6 @@
 """Fixed script rules for What If Wire (one source of truth for make_short.py and review_short.py).
 
-1. Length: 75-90 words in total (about 30-35 s).
+1. Length: 55-90 words in total (about 22-35 s). Channel data, Dec 2026: viewers leave mid-video, so aim for 60-70.
 2. Hook: first sentence max 12 words, opens directly on the most extreme consequence or a concrete number.
 3. No repeated points, no "follow for more"-style CTA. The last line is a half sentence that runs
    straight into the first words of the video (seamless loop).
@@ -14,7 +14,7 @@ import json
 import re
 import sys
 
-MIN_WORDS, MAX_WORDS = 75, 90
+MIN_WORDS, MAX_WORDS = 55, 90
 HOOK_MAX_WORDS = 12
 BEAT_S = 2.5
 CAPTION_MAX_WORDS = 3

@@ -40,7 +40,7 @@
       ]
     },
     {
-      "text": "Not 48 kilometers, like the internet says. Astronomers actually measured it in 2015.",
+      "text": "The internet says 48. Astronomers tested it in 2015.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "text": "They compared a candle's brightness with the faintest stars people can see.",
+      "text": "They compared a candle flame with the faintest stars your eye can see.",
       "visual": {
         "type": "stick",
         "pose": "point",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "text": "Result: about 2.6 kilometers, in total darkness, with no moon and no streetlights.",
+      "text": "The limit: about 2.6 kilometers, in total darkness.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -81,7 +81,7 @@
       ]
     },
     {
-      "text": "It works because your eye can react to just a handful of light particles.",
+      "text": "Your eye can react to just a handful of light particles.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -99,7 +99,7 @@
       ]
     },
     {
-      "text": "I live near a city, so I've never seen anything close. Light pollution kills it.",
+      "text": "I live near a city, so I've never seen it. Light pollution wins.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -117,7 +117,7 @@
       ]
     },
     {
-      "text": "Find a dark sky on a clear night, and",
+      "text": "But on a dark night,",
       "visual": {
         "type": "scene3d",
         "scene": "figure",

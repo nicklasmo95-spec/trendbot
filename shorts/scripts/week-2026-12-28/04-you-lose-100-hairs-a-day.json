@@ -39,7 +39,7 @@
       ]
     },
     {
-      "text": "So why aren't you bald? Because you have around 100,000 on your head.",
+      "text": "So why aren't you bald? You have about 100,000 on your head.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -53,7 +53,7 @@
       ]
     },
     {
-      "text": "Each hair grows for two to seven years, then rests, then falls out.",
+      "text": "Each one grows for two to seven years, then rests and falls out.",
       "visual": {
         "type": "stick",
         "pose": "point",
@@ -67,7 +67,7 @@
       ]
     },
     {
-      "text": "Each follicle runs its own clock, so only one in ten rests at once.",
+      "text": "They all run on different clocks, so only about one in ten is resting.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "text": "And a new hair is already growing in the same spot, pushing the old one out.",
+      "text": "And a new hair is already pushing the old one out.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -100,25 +100,7 @@
       ]
     },
     {
-      "text": "I used to panic about the hair in my brush. Turns out it's just the rotation.",
-      "visual": {
-        "type": "scene3d",
-        "scene": "figure",
-        "params": {
-          "action": "shock",
-          "word": "?!",
-          "cuts": true,
-          "cut0": 5
-        },
-        "headline": "Just rotation"
-      },
-      "keywords": [
-        "panic",
-        "rotation"
-      ]
-    },
-    {
-      "text": "So relax, even though",
+      "text": "I used to panic about my hairbrush. Not anymore, even though",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -126,12 +108,13 @@
           "action": "shrug",
           "word": "OK",
           "cuts": true,
-          "cut0": 6
+          "cut0": 5
         },
         "headline": "Relax"
       },
       "keywords": [
-        "relax"
+        "panic",
+        "hairbrush"
       ]
     }
   ]

@@ -40,7 +40,7 @@
       ]
     },
     {
-      "text": "In 2003, researchers in England gave the same volunteers both versions, on different days.",
+      "text": "In 2003, scientists in England gave the same volunteers both, on different days.",
       "visual": {
         "type": "counter",
         "from": 1990,
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "text": "Five minutes later, blood alcohol was about a third higher with the bubbles.",
+      "text": "Five minutes later, blood alcohol was about a third higher with bubbles.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "text": "They also did worse on reaction tests.",
+      "text": "Their reaction times got worse too.",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
@@ -82,12 +82,12 @@
         "headline": "Slower reactions"
       },
       "keywords": [
-        "worse",
-        "reaction"
+        "reaction",
+        "worse"
       ]
     },
     {
-      "text": "The likely reason: the gas pushes the drink out of your stomach sooner.",
+      "text": "The gas likely pushes it out of your stomach sooner.",
       "visual": {
         "type": "stick",
         "pose": "point",
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "text": "And your gut absorbs alcohol much faster than your stomach does.",
+      "text": "And your gut absorbs alcohol much faster.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -114,7 +114,7 @@
       ]
     },
     {
-      "text": "So I'm sipping my New Year's toast slowly this year, because",
+      "text": "So I'm sipping my New Year's toast slowly, because",
       "visual": {
         "type": "scene3d",
         "scene": "figure",
