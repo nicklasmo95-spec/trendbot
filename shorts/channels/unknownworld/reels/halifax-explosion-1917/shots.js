@@ -51,6 +51,7 @@ S(16.69, 20.72, 'whip', (ctx, lt, t) => {
   ctx.fillStyle = '#5a4a42'; ctx.fillRect(0, 0, W, H); const br = clamp((lt - .3) / .6);
   rrect(ctx, 290, 420, 500, 620, 14); fillStroke(ctx, '#7a5236', 10); if (br <= 0) { ctx.fillStyle = 'rgba(200,230,250,.6)'; ctx.fillRect(300, 430, 480, 600); line(ctx, 540, 430, 540, 1030, 8); line(ctx, 300, 730, 780, 730, 8); }
   glassShards(ctx, 540, 730, br * 1.4, 22, 3);
+  if (lt > 2.0) { ctx.fillStyle = 'rgba(40,30,28,.85)'; ctx.fillRect(0, 400, W, 900); drawStick(ctx, LOCAL(['#5a6a8a', '#5a6a8a'], { x: 600, y: 1230, s: 520, face: { eyes: 'half', mouth: 'flat' }, headFront: (c, hx, hy, hr) => { c.save(); c.translate(hx, hy); c.rotate(-.35); rrect(c, -hr * 1.05, -hr * .32, hr * 2.1, hr * .5, hr * .2); c.fillStyle = '#f4f0e6'; c.fill(); c.lineWidth = hr * .06; c.strokeStyle = INK; c.stroke(); c.restore(); } })); }
   HUD(ctx); bigNumber(ctx, 'HUNDREDS', 540, 240, 130, clamp((lt - .3) / .15), '#fff'); tag(ctx, 'LOST AN EYE', 540, 370, 62, '#ff5a4a', INK, clamp((lt - .9) / .2));
   qCameo(ctx, t, (lt - 1.5) / .35, 'scared');
 });

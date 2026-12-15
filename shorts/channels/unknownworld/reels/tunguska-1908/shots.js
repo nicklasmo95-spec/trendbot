@@ -90,5 +90,6 @@ S(29.94, 34.64, 'whip', (ctx, lt, t) => {
   applyCam(ctx, cam, 1); ctx.fillStyle = '#1a2230'; ctx.fillRect(-600, 1080, 2300, 900);
   const sx = 900 - lt * 300, sy = 250 + lt * 120; line(ctx, sx + 220, sy - 90, sx, sy, 8, 'rgba(255,230,170,.7)'); circle(ctx, sx, sy, 10); ctx.fillStyle = '#fff'; ctx.fill();
   drawProfessor(ctx, { x: 420, y: 1230, s: 600, t, mood: lt > 1.4 ? 'grave' : 'warm', props: 'candle', face: { look: [.6, -.7] } });
-  HUD(ctx); tag(ctx, 'NEXT TIME?', 540, 260, 80, QGOLD, INK, clamp((lt - 1.2) / .2)); darkVignette(ctx, .4);
+  if (lt > 2.6) { const k = clamp((lt - 2.6) / .6); line(ctx, 1080 - k * 60, 80 + k * 160, 900 - k * 60, 340 + k * 160, 22, 'rgba(255,200,120,.75)'); fireball(ctx, 900 - k * 60, 340 + k * 160, 50 + k * 30, t, 1); }
+  HUD(ctx); tag(ctx, lt > 2.6 ? 'A CITY NEXT TIME?' : 'NEXT TIME?', 540, 260, lt > 2.6 ? 70 : 80, lt > 2.6 ? '#ff5a4a' : QGOLD, INK, clamp((lt - 1.2) / .2)); darkVignette(ctx, .4);
 });
