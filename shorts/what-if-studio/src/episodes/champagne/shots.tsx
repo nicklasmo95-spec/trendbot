@@ -52,7 +52,7 @@ const Person: React.FC<{ x: number; y: number; c: string; o: number }> = ({ x, y
   <g opacity={o}><circle cx={x} cy={y} r={16} fill="none" stroke={c} strokeWidth={4} /><path d={`M ${x - 22} ${y + 54} Q ${x} ${y + 14} ${x + 22} ${y + 54}`} fill="none" stroke={c} strokeWidth={4} /></g>
 );
 export const S5: React.FC<ShotProps> = ({ t }) => {
-  const day2 = t > 44;
+  const day2 = false;
   return (
     <g transform={camT(960, 470, 1.0)}>
       <Schematic t={t + 100} />
@@ -64,6 +64,17 @@ export const S5: React.FC<ShotProps> = ({ t }) => {
     </g>
   );
 };
+// ---------- S14: on different days ----------
+export const S14: React.FC<ShotProps> = ({ t }) => (
+  <g transform={camT(960, 470, kf(t, [[0, 1.06], [40, 1.0]]))}>
+    <Schematic t={t + 120} />
+    <Flute x={840} y={620} t={t} fizz={1} />
+    <Flute x={1080} y={620} t={t} fizz={0} />
+    <SchLabel x={840} y={260} t={t - 1} text="DAY 1" size={40} color={YELLOW} />
+    <SchLabel x={1080} y={260} t={t - 6} text="DAY 2" size={40} color={SCH.line} />
+    <PopText x={960} y={170} t={t - 2} text="DIFFERENT DAYS" size={60} color="#F6EFE3" />
+  </g>
+);
 // ---------- S6: five minutes later ----------
 export const S6 = stat({ to: 5, unit: 'MINUTES LATER', dur: 6, color: YELLOW });
 // ---------- S11: blood alcohol about a third higher (0.54 vs 0.39 mg/ml) ----------

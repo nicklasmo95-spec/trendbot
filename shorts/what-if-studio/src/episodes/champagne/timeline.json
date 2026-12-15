@@ -39,10 +39,18 @@
   {
    "shot": "S5",
    "a": 211,
+   "b": 260,
+   "t0": 0,
+   "t1": 49,
+   "line": "the same volunteers both,"
+  },
+  {
+   "shot": "S14",
+   "a": 260,
    "b": 300,
    "t0": 0,
-   "t1": 89,
-   "line": "the same volunteers both, on different days."
+   "t1": 40,
+   "line": "on different days."
   },
   {
    "shot": "S6",
@@ -150,10 +158,19 @@
    "id": "S5",
    "size": "insert",
    "key": 14,
-   "len": 89,
+   "len": 49,
    "first": 211,
-   "line": "the same volunteers both, on different days.",
+   "line": "the same volunteers both,",
    "note": "same 12 people, two days"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 40,
+   "first": 260,
+   "line": "on different days.",
+   "note": "day 1 fizzy, day 2 flat"
   },
   {
    "id": "S6",

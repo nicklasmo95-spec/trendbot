@@ -105,6 +105,13 @@
    "note": "same 12 people, two days"
   },
   {
+   "id": "S14",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "day 1 fizzy, day 2 flat"
+  },
+  {
    "id": "S6",
    "size": "insert",
    "set": "stat",
@@ -183,6 +190,10 @@
    "at": "same"
   },
   {
+   "shot": "S14",
+   "at": "on"
+  },
+  {
    "shot": "S6",
    "at": "Five"
   },
@@ -254,6 +265,11 @@
    ],
    [
     "S3+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S14+2",
     "pop",
     0.12
    ],
