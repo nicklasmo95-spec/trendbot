@@ -1,0 +1,115 @@
+{
+  "title": "The year it snowed in June",
+  "slug": "year-without-summer-1816",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The Year It Snowed in June (1816) #shorts",
+    "description": "In June 1816 snow fell across parts of New England and Quebec, and frosts killed crops in North America and Europe. Food prices soared and there were riots in Britain, France and Switzerland. 1816 became known as 'the year without a summer'. The cause was the April 1815 eruption of Mount Tambora in Indonesia, the largest eruption in recorded history, whose sulphate aerosols cooled the climate. Kept indoors by the cold, wet summer at Lake Geneva, 18-year-old Mary Shelley began writing Frankenstein.\n\nSources: Oppenheimer C. (2003), 'Climatic, environmental and human consequences of the largest known historic eruption: Tambora volcano (Indonesia) 1815', Progress in Physical Geography; Klingaman W. & N. (2013), The Year Without Summer; NOAA, 'The Year Without a Summer'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "1816",
+      "year without a summer",
+      "Tambora",
+      "Frankenstein",
+      "volcano",
+      "history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "In June 1816, snow fell across New England.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-snow"
+      },
+      "keywords": [
+        "june",
+        "snow"
+      ]
+    },
+    {
+      "text": "Crops froze in the fields, in America and Europe.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "crops"
+      },
+      "keywords": [
+        "froze"
+      ]
+    },
+    {
+      "text": "Food prices soared, and hungry crowds rioted.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "riots"
+      },
+      "keywords": [
+        "prices",
+        "rioted"
+      ]
+    },
+    {
+      "text": "People called it the year without a summer.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "no-summer"
+      },
+      "keywords": [
+        "summer"
+      ]
+    },
+    {
+      "text": "The cause was a volcano on the other side of the world.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "volcano-reveal"
+      },
+      "keywords": [
+        "volcano"
+      ]
+    },
+    {
+      "text": "A year earlier, Tambora in Indonesia exploded.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "tambora"
+      },
+      "keywords": [
+        "tambora"
+      ]
+    },
+    {
+      "text": "Its ash dimmed the sun for a whole year.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "dim-sun"
+      },
+      "keywords": [
+        "sun"
+      ]
+    },
+    {
+      "text": "Stuck indoors by the cold, a teenager named Mary Shelley wrote Frankenstein.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "shelley"
+      },
+      "keywords": [
+        "frankenstein"
+      ]
+    },
+    {
+      "text": "I love that Frankenstein was born from the snow that fell",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "snow"
+      ]
+    }
+  ]
+}

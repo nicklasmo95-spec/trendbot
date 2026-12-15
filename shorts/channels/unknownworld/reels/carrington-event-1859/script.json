@@ -1,0 +1,110 @@
+{
+  "title": "3 strange things from the biggest solar storm",
+  "slug": "carrington-event-1859",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "3 Strange Things From the Biggest Solar Storm Ever #shorts",
+    "description": "On 1 September 1859 astronomer Richard Carrington saw a white-light flare on the Sun; the geomagnetic storm that followed (1-2 September) is the most intense on record. Gold miners in the Rocky Mountains got up around 1 a.m. and began making breakfast, thinking it was morning. Telegraph lines sparked, some operators got shocks and telegraph paper caught fire, and operators between Boston and Portland disconnected their batteries and kept working on the induced current alone. Aurorae were seen as far south as Cuba. A storm of this size today could damage power grids for months.\n\nSources: Carrington R. C. (1859), Monthly Notices of the Royal Astronomical Society 20; Green J. L. & Boardsen S. (2006), 'Duration and extent of the great auroral storm of 1859', Advances in Space Research; Lloyd's (2013), 'Solar storm risk to the North American electric grid'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Carrington Event",
+      "solar storm",
+      "1859",
+      "aurora",
+      "space weather",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "3 strange things from the biggest solar storm ever recorded.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-top3"
+      },
+      "keywords": [
+        "3",
+        "storm"
+      ]
+    },
+    {
+      "text": "Number 3: in the Rockies, gold miners woke at 1 a.m.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "miners"
+      },
+      "keywords": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "text": "and made breakfast, thinking it was dawn.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "breakfast"
+      },
+      "keywords": [
+        "breakfast",
+        "dawn"
+      ]
+    },
+    {
+      "text": "Number 2: telegraph wires sparked and set paper on fire.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "sparks"
+      },
+      "keywords": [
+        "2",
+        "fire"
+      ]
+    },
+    {
+      "text": "Number 1: operators unplugged their batteries and kept sending messages on the storm's power alone.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "no-battery"
+      },
+      "keywords": [
+        "1",
+        "unplugged"
+      ]
+    },
+    {
+      "text": "It was September 1859, and the sky glowed red as far south as Cuba.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "aurora"
+      },
+      "keywords": [
+        "1859",
+        "cuba"
+      ]
+    },
+    {
+      "text": "If it hit today, it could knock out power grids for months.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "today"
+      },
+      "keywords": [
+        "today",
+        "months"
+      ]
+    },
+    {
+      "text": "I'd love to see that sky, but I'd settle for just",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "sky"
+      ]
+    }
+  ]
+}

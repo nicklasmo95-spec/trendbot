@@ -1,0 +1,110 @@
+{
+  "title": "The Olympic marathon won on rat poison",
+  "slug": "olympic-marathon-1904",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The 1904 Olympic Marathon Was Won on Rat Poison #shorts",
+    "description": "The marathon at the 1904 St. Louis Olympics was run on 30 August in temperatures around 32\u00b0C (90\u00b0F) on dusty roads, with a single water source at about mile 12. Fred Lorz crossed the line first but had ridden about 11 miles in a car and was disqualified. Winner Thomas Hicks was given doses of strychnine mixed with egg whites and brandy by his support team. Cuban runner Andar\u00edn Carvajal ate rotten apples from an orchard, napped, and still finished fourth. Only 14 of the 32 starters finished.\n\nSources: Smithsonian Magazine, 'The 1904 Olympic Marathon May Have Been the Strangest Ever' (2016); Abrams G., 'The Olympic marathon that was a near-death experience'; Spalding's Official Athletic Almanac 1905.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "1904 Olympics",
+      "marathon",
+      "Thomas Hicks",
+      "strange history",
+      "St. Louis",
+      "Olympics"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "The 1904 Olympic marathon winner ran on rat poison.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-poison"
+      },
+      "keywords": [
+        "1904",
+        "poison"
+      ]
+    },
+    {
+      "text": "It was over 30 degrees in St. Louis, with one water stop.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "heat"
+      },
+      "keywords": [
+        "30",
+        "one"
+      ]
+    },
+    {
+      "text": "The first man across the line had ridden 11 miles in a car.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "car"
+      },
+      "keywords": [
+        "11",
+        "car"
+      ]
+    },
+    {
+      "text": "He was banned. The real winner, Thomas Hicks, could barely walk.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "banned"
+      },
+      "keywords": [
+        "banned",
+        "hicks"
+      ]
+    },
+    {
+      "text": "His trainers kept feeding him strychnine and brandy to keep him going.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "strychnine"
+      },
+      "keywords": [
+        "strychnine",
+        "brandy"
+      ]
+    },
+    {
+      "text": "A Cuban runner ate rotten apples, took a nap, and still came fourth.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "apples"
+      },
+      "keywords": [
+        "apples",
+        "fourth"
+      ]
+    },
+    {
+      "text": "Only 14 of 32 runners finished.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "finish"
+      },
+      "keywords": [
+        "14",
+        "32"
+      ]
+    },
+    {
+      "text": "I'd have quit at the car, which is why I'll never be",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "quit"
+      ]
+    }
+  ]
+}

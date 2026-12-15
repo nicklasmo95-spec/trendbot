@@ -1,0 +1,118 @@
+{
+  "title": "23 hospital workers got sick from one patient",
+  "slug": "toxic-lady-1994",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "23 Hospital Workers Got Sick From One Patient (1994) #shorts",
+    "description": "On 19 February 1994 Gloria Ramirez, 31, was brought to Riverside General Hospital in California with a racing heart. Staff noticed an oily sheen on her skin and a garlic-like smell; her blood was said to smell of ammonia. Staff began fainting and the emergency department was evacuated to the parking lot. Ramirez died that night. In total 23 staff reported symptoms; one doctor spent about two weeks in intensive care. Scientists at Lawrence Livermore National Laboratory proposed that dimethyl sulfoxide (DMSO), possibly used as a home pain remedy, was converted into dimethyl sulfate. The theory was never proven. We remember Gloria Ramirez with respect.\n\nSources: Grant P. et al. / Lawrence Livermore National Laboratory report to the Riverside County Coroner (1994); Los Angeles Times coverage, Feb-Nov 1994; Stone M. 'The Toxic Lady', Discover (1995).\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Gloria Ramirez",
+      "1994",
+      "unsolved mysteries",
+      "medical mystery",
+      "Riverside",
+      "toxic lady"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "23 hospital workers got sick from one patient.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-23"
+      },
+      "keywords": [
+        "23",
+        "sick"
+      ]
+    },
+    {
+      "text": "California, 1994. Gloria Ramirez came into the ER with a racing heart.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "er"
+      },
+      "keywords": [
+        "1994",
+        "er"
+      ]
+    },
+    {
+      "text": "Nurses saw an oily sheen on her skin.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "sheen"
+      },
+      "keywords": [
+        "oily"
+      ]
+    },
+    {
+      "text": "Her blood smelled like ammonia. Then staff started fainting.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "fainting"
+      },
+      "keywords": [
+        "ammonia",
+        "fainting"
+      ]
+    },
+    {
+      "text": "The ER was evacuated into the parking lot.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "evacuate"
+      },
+      "keywords": [
+        "evacuated"
+      ]
+    },
+    {
+      "text": "Gloria died that night. One doctor spent two weeks in intensive care.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "icu"
+      },
+      "keywords": [
+        "died",
+        "two"
+      ]
+    },
+    {
+      "text": "I read the lab's report.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "report"
+      },
+      "keywords": [
+        "report"
+      ]
+    },
+    {
+      "text": "Their best guess: a pain remedy called DMSO turned into a toxic chemical in the room.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "dmso"
+      },
+      "keywords": [
+        "dmso",
+        "toxic"
+      ]
+    },
+    {
+      "text": "It was never proven, so we still don't know how",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "never"
+      ]
+    }
+  ]
+}

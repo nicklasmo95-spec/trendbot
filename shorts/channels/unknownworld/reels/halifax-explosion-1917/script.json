@@ -1,0 +1,110 @@
+{
+  "title": "2,000 died after a city stopped to watch",
+  "slug": "halifax-explosion-1917",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The City That Stopped to Watch a Burning Ship (Halifax 1917) #shorts",
+    "description": "On 6 December 1917 the French cargo ship SS Mont-Blanc, loaded with about 2,900 tonnes of explosives, collided with SS Imo in the Narrows of Halifax Harbour, Nova Scotia. The burning ship drew crowds to windows and the waterfront. Its explosion was the largest man-made explosion before the atomic bomb, killing about 2,000 people and injuring around 9,000; hundreds suffered eye injuries from flying glass. Train dispatcher Vince Coleman stayed at his post to warn an incoming passenger train and was killed.\n\nSources: Nova Scotia Archives, 'A City of Ruins: The Halifax Explosion'; Maritime Museum of the Atlantic, 'Halifax Explosion'; Canadian Encyclopedia, 'Halifax Explosion'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Halifax Explosion",
+      "1917",
+      "Mont-Blanc",
+      "Vince Coleman",
+      "Canada history",
+      "disaster"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "2,000 people died after a city stopped to watch a burning ship.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-watch"
+      },
+      "keywords": [
+        "2,000",
+        "burning"
+      ]
+    },
+    {
+      "text": "In Halifax in 1917, a ship full of explosives hit another.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "collision"
+      },
+      "keywords": [
+        "halifax",
+        "explosives"
+      ]
+    },
+    {
+      "text": "It caught fire, and people came to their windows to watch.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "windows"
+      },
+      "keywords": [
+        "fire",
+        "windows"
+      ]
+    },
+    {
+      "text": "Then it exploded, bigger than any blast before the atomic bomb.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "blast"
+      },
+      "keywords": [
+        "exploded",
+        "atomic"
+      ]
+    },
+    {
+      "text": "Hundreds were blinded by glass from the windows they watched through.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "glass"
+      },
+      "keywords": [
+        "blinded",
+        "glass"
+      ]
+    },
+    {
+      "text": "A train dispatcher, Vince Coleman, stayed behind to stop an incoming train.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "coleman"
+      },
+      "keywords": [
+        "coleman",
+        "train"
+      ]
+    },
+    {
+      "text": "His warning saved around 300 passengers. He died at his desk.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "saved"
+      },
+      "keywords": [
+        "300",
+        "died"
+      ]
+    },
+    {
+      "text": "I think about the ones who just went to look, because",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "look"
+      ]
+    }
+  ]
+}

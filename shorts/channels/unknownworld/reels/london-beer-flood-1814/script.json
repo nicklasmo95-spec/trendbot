@@ -1,0 +1,119 @@
+{
+  "title": "A beer wave killed 8 people in London",
+  "slug": "london-beer-flood-1814",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "The London Beer Flood: What Really Happened (1814) #shorts",
+    "description": "On 17 October 1814 a vat of porter burst at the Meux Horse Shoe Brewery on Tottenham Court Road, London, breaking other vats. Roughly 1.47 million litres of beer flooded the slum of St Giles, destroying houses and killing eight people, all women and children. The popular story that crowds drank the beer and that someone died of alcohol poisoning does not appear in contemporary reports, which describe crowds keeping quiet to listen for the trapped. The inquest ruled the deaths an act of God, and the brewery had the excise duty on the lost beer refunded.\n\nSources: The Times, 19 October 1814; Morning Post, October 1814; Martyn Cornell, Beer: The Story of the Pint (2003) and 'The London Beer Flood' research on zythophile.co.uk.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "London Beer Flood",
+      "1814",
+      "London history",
+      "myth vs fact",
+      "strange history",
+      "brewery"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A beer wave killed 8 people in London.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook-beer"
+      },
+      "keywords": [
+        "8",
+        "beer"
+      ]
+    },
+    {
+      "text": "In 1814, a giant vat burst at a brewery on Tottenham Court Road.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "vat"
+      },
+      "keywords": [
+        "1814",
+        "vat"
+      ]
+    },
+    {
+      "text": "Almost 1.5 million litres poured into the streets.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "wave"
+      },
+      "keywords": [
+        "1.5",
+        "million"
+      ]
+    },
+    {
+      "text": "It flooded the slum next door.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "slum"
+      },
+      "keywords": [
+        "slum"
+      ]
+    },
+    {
+      "text": "You've probably heard the crowds drank it, and one man died of alcohol poisoning.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "myth"
+      },
+      "keywords": [
+        "drank",
+        "myth"
+      ]
+    },
+    {
+      "text": "I checked the old reports. That never happened.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "checked"
+      },
+      "keywords": [
+        "checked",
+        "never"
+      ]
+    },
+    {
+      "text": "Reports say crowds went quiet, listening for the trapped.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "quiet"
+      },
+      "keywords": [
+        "quiet"
+      ]
+    },
+    {
+      "text": "A court called it an act of God. The brewery even got its beer tax back.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "court"
+      },
+      "keywords": [
+        "god",
+        "tax"
+      ]
+    },
+    {
+      "text": "And nobody was ever punished for",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "punished"
+      ]
+    }
+  ]
+}
