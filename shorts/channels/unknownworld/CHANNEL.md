@@ -34,7 +34,7 @@ Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen. Videoer
 - Alle 5 nye videoer lander på 1.150-1.400 visninger. De gamle videoer på kanalen fik næsten intet i samme periode.
 - I stick-figure-videoerne bliver 51-54 % hængende, når der er et tal eller en konsekvens i titlen og det første billede. Cartoon-3d tabte 2 ud af 3 seere i første sekund og gav halvt så meget visningstid pr. visning. **Stick-figure er hovedformatet. Cartoon-3d bruges ikke, før det bliver testet igen med et stærkere første billede.**
 - Hessdalen havde det svageste hook (45 %). Lys uden et dødstal eller en målbar konsekvens trækker mindre end katastrofer med tal. Prioritér "tal + konsekvens"-emner.
-- Abonnenter: 5 ud af 6.300 visninger. Det er lavt. Maskotterne v2 (fra Dancing Plague og frem) skal give kanalen et ansigt. Mål det på de næste 3 uploads.
+- Abonnenter: 5 ud af 6.300 visninger. Det er lavt. De 4 stick-figure-videoer har allerede maskotterne v2. Næste skridt er, at Professor Dust også er med i hook'en og siger én personlig linje pr. video. Mål det på de næste 3 uploads.
 
 ## Allerede lavet (gentag ikke uden en ny vinkel)
 Bekræftet fra YouTube Studio 7. dec 2026 (titel → emne):
