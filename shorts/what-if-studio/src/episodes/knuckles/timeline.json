@@ -2,7 +2,7 @@
  "slug": "knuckles",
  "title": " ",
  "fps": 30,
- "total": 728,
+ "total": 716,
  "segments": [
   {
    "shot": "S1",
@@ -15,98 +15,98 @@
   {
    "shot": "S2",
    "a": 43,
-   "b": 96,
+   "b": 95,
    "t0": 0,
-   "t1": 53,
+   "t1": 52,
    "line": "That pop is a gas bubble."
   },
   {
    "shot": "S3",
-   "a": 96,
-   "b": 148,
+   "a": 95,
+   "b": 144,
    "t0": 0,
-   "t1": 52,
-   "line": "In 2015, an"
+   "t1": 49,
+   "line": "In 2015,"
   },
   {
    "shot": "S12",
-   "a": 148,
-   "b": 211,
+   "a": 144,
+   "b": 205,
    "t0": 0,
-   "t1": 63,
-   "line": "MRI filmed it live:"
+   "t1": 61,
+   "line": "an MRI filmed it live:"
   },
   {
    "shot": "S4",
-   "a": 211,
-   "b": 297,
+   "a": 205,
+   "b": 288,
    "t0": 0,
-   "t1": 86,
+   "t1": 83,
    "line": "a bubble forming inside the joint fluid."
   },
   {
    "shot": "S5",
-   "a": 297,
-   "b": 370,
+   "a": 288,
+   "b": 364,
    "t0": 0,
-   "t1": 73,
+   "t1": 76,
    "line": "Your mom probably said it causes arthritis."
   },
   {
    "shot": "S6",
-   "a": 370,
-   "b": 411,
+   "a": 364,
+   "b": 406,
    "t0": 0,
-   "t1": 41,
+   "t1": 42,
    "line": "One doctor tested that."
   },
   {
    "shot": "S7",
-   "a": 411,
-   "b": 487,
+   "a": 406,
+   "b": 480,
    "t0": 0,
-   "t1": 76,
-   "line": "He cracked only his left hand, twice a day,"
+   "t1": 74,
+   "line": "He cracked mostly his left hand, twice a day,"
   },
   {
    "shot": "S13",
-   "a": 487,
-   "b": 528,
+   "a": 480,
+   "b": 521,
    "t0": 0,
    "t1": 41,
    "line": "for 60 years."
   },
   {
    "shot": "S8",
-   "a": 528,
-   "b": 580,
+   "a": 521,
+   "b": 575,
    "t0": 0,
-   "t1": 52,
+   "t1": 54,
    "line": "Neither hand got arthritis."
   },
   {
    "shot": "S9",
-   "a": 580,
-   "b": 648,
+   "a": 575,
+   "b": 640,
    "t0": 0,
-   "t1": 68,
+   "t1": 65,
    "line": "He won an Ig Nobel Prize."
   },
   {
    "shot": "S10",
-   "a": 648,
-   "b": 685,
+   "a": 640,
+   "b": 675,
    "t0": 0,
-   "t1": 37,
+   "t1": 35,
    "line": "I crack mine all day."
   },
   {
    "shot": "S11",
-   "a": 685,
-   "b": 728,
+   "a": 675,
+   "b": 716,
    "t0": 0,
-   "t1": 43,
-   "line": "Go on, crack"
+   "t1": 41,
+   "line": "So go on and"
   }
  ],
  "shots": [
@@ -123,7 +123,7 @@
    "id": "S2",
    "size": "insert",
    "key": 14,
-   "len": 53,
+   "len": 52,
    "first": 43,
    "line": "That pop is a gas bubble.",
    "note": "joint: pop = gas bubble"
@@ -132,26 +132,26 @@
    "id": "S3",
    "size": "insert",
    "key": 14,
-   "len": 52,
-   "first": 96,
-   "line": "In 2015, an",
+   "len": 49,
+   "first": 95,
+   "line": "In 2015,",
    "note": "2015 MRI"
   },
   {
    "id": "S12",
    "size": "insert",
    "key": 14,
-   "len": 63,
-   "first": 148,
-   "line": "MRI filmed it live:",
+   "len": 61,
+   "first": 144,
+   "line": "an MRI filmed it live:",
    "note": "MRI scanner"
   },
   {
    "id": "S4",
    "size": "insert",
    "key": 14,
-   "len": 86,
-   "first": 211,
+   "len": 83,
+   "first": 205,
    "line": "a bubble forming inside the joint fluid.",
    "note": "bubble forms in the joint fluid"
   },
@@ -159,8 +159,8 @@
    "id": "S5",
    "size": "close-up",
    "key": 14,
-   "len": 73,
-   "first": 297,
+   "len": 76,
+   "first": 288,
    "line": "Your mom probably said it causes arthritis.",
    "note": "mom: arthritis!"
   },
@@ -168,8 +168,8 @@
    "id": "S6",
    "size": "insert",
    "key": 14,
-   "len": 41,
-   "first": 370,
+   "len": 42,
+   "first": 364,
    "line": "One doctor tested that.",
    "note": "left hand vs right hand"
   },
@@ -177,9 +177,9 @@
    "id": "S7",
    "size": "insert",
    "key": 14,
-   "len": 76,
-   "first": 411,
-   "line": "He cracked only his left hand, twice a day,",
+   "len": 74,
+   "first": 406,
+   "line": "He cracked mostly his left hand, twice a day,",
    "note": "left hand only, twice a day"
   },
   {
@@ -187,7 +187,7 @@
    "size": "insert",
    "key": 14,
    "len": 41,
-   "first": 487,
+   "first": 480,
    "line": "for 60 years.",
    "note": "60 years"
   },
@@ -195,8 +195,8 @@
    "id": "S8",
    "size": "insert",
    "key": 14,
-   "len": 52,
-   "first": 528,
+   "len": 54,
+   "first": 521,
    "line": "Neither hand got arthritis.",
    "note": "both hands fine"
   },
@@ -204,8 +204,8 @@
    "id": "S9",
    "size": "insert",
    "key": 14,
-   "len": 68,
-   "first": 580,
+   "len": 65,
+   "first": 575,
    "line": "He won an Ig Nobel Prize.",
    "note": "Ig Nobel Prize"
   },
@@ -213,8 +213,8 @@
    "id": "S10",
    "size": "close-up",
    "key": 14,
-   "len": 37,
-   "first": 648,
+   "len": 35,
+   "first": 640,
    "line": "I crack mine all day.",
    "note": "Pip cracks all day"
   },
@@ -222,9 +222,9 @@
    "id": "S11",
    "size": "close-up",
    "key": 14,
-   "len": 43,
-   "first": 685,
-   "line": "Go on, crack",
+   "len": 41,
+   "first": 675,
+   "line": "So go on and",
    "note": "your turn: loop"
   }
  ],

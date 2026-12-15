@@ -71,7 +71,7 @@
       ]
     },
     {
-      "text": "One doctor tested that. He cracked only his left hand, twice a day, for 60 years.",
+      "text": "One doctor tested that. He cracked mostly his left hand, twice a day, for 60 years.",
       "visual": {
         "type": "counter",
         "from": 0,
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "text": "I crack mine all day. Go on, crack",
+      "text": "I crack mine all day. So go on and",
       "visual": {
         "type": "scene3d",
         "scene": "figure",

@@ -95,12 +95,12 @@ export const S6: React.FC<ShotProps> = ({ t }) => (
 export const S7: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 470, 1.0)}>
     <Schematic t={t + 180} />
-    <TwoHands t={99} left="CRACKED" right="NEVER" />
+    <TwoHands t={99} left="CRACKED" right="RARELY" />
     <Cracks t={t % 30} x={840} y={360} at={4} />
     <PopText x={960} y={170} t={t - 2} text="2x A DAY" size={84} color={ORANGE} />
   </g>
 );
-export const S13 = stat({ top: 'FOR', to: 60, unit: 'YEARS', dur: 14, color: ORANGE });
+export const S13 = stat({ top: 'FOR', to: 60, unit: 'YEARS', dur: 5, color: ORANGE });
 export const S8: React.FC<ShotProps> = ({ t }) => (
   <g transform={camT(960, 470, 1.0)}>
     <Schematic t={t + 220} />
