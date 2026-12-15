@@ -1,3 +1,10 @@
+import { sore } from './sore';
+import { champagne } from './champagne';
+import { nostril } from './nostril';
+import { hair } from './hair';
+import { candle } from './candle';
+import { knuckles } from './knuckles';
+import { glow } from './glow';
 import { blink } from './blink';
 import { footCircle } from './foot-circle';
 import { stomach } from './stomach';
@@ -19,4 +26,4 @@ import { painOff } from './pain-off';
 import { noSleep } from './no-sleep';
 import { totalRecall } from './total-recall';
 
-export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney, ringFinger, coldHands, snot, turkey, stomach, footCircle, blink];
+export const EPISODES = [rewind, copyPaste, painOff, noSleep, totalRecall, sneeze, yawn, goosebumps, taller, brainFreeze, tickle, pruney, ringFinger, coldHands, snot, turkey, stomach, footCircle, blink, glow, knuckles, candle, hair, nostril, champagne, sore];

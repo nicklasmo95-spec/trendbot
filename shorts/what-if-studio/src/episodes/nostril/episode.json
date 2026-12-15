@@ -1,0 +1,256 @@
+{
+ "id": "Nostril",
+ "slug": "nostril",
+ "topic": "One of your nostrils is barely working",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-28/05-one-nostril-is-off-right-now.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Right now, one of your two nostrils is barely working."
+  },
+  {
+   "beat": "line 2",
+   "text": "Hold a finger under your nose and breathe out. One side flows more."
+  },
+  {
+   "beat": "line 3",
+   "text": "It's the nasal cycle. The tissue in one nostril swells while the other shrinks."
+  },
+  {
+   "beat": "line 4",
+   "text": "Every few hours, they swap."
+  },
+  {
+   "beat": "line 5",
+   "text": "Total airflow stays the same, so you never notice."
+  },
+  {
+   "beat": "line 6",
+   "text": "I just tried it. My left side is the lazy one."
+  },
+  {
+   "beat": "line 7",
+   "text": "Check yours, because"
+  }
+ ],
+ "science": [
+  {
+   "claim": "One of your nostrils is barely working",
+   "source": "Kahana-Zweig R. et al. (2016) PLoS ONE 11(10): e0162918, 'Measuring and characterizing the human nasal cycle'; Pendolino A.L. et al. (2018) European Archives of Oto-Rhino-Laryngology, 'The nasal cycle: a comprehensive review'."
+  }
+ ],
+ "youtube": {
+  "title": "Which Nostril Are You Breathing Through Right Now? #Shorts",
+  "description": "Most people have a nasal cycle: the tissue inside each nostril swells and shrinks in turn, so one side carries more air while the other rests, swapping every few hours. Total airflow stays about the same, which is why you rarely notice. Test it by holding a finger or a cold spoon under your nose.\n\nSources: Kahana-Zweig R. et al. (2016) PLoS ONE 11(10): e0162918, 'Measuring and characterizing the human nasal cycle'; Pendolino A.L. et al. (2018) European Archives of Oto-Rhino-Laryngology, 'The nasal cycle: a comprehensive review'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "nasal cycle",
+   "nose",
+   "breathing",
+   "nostril",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "Pip sniffs, one side flows"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "OFF stamp"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "finger under the nose: TRY IT"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "two nostrils, one flows more"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "NASAL CYCLE"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "one side swells, the other shrinks"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "the other side shrinks"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "every few hours: swap"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "total airflow stays the same"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "never noticed"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "Pip tried it"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "LEFT = LAZY"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "loop: your turn"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S11",
+   "at": "is"
+  },
+  {
+   "shot": "S2",
+   "at": "Hold"
+  },
+  {
+   "shot": "S3",
+   "at": "breathe"
+  },
+  {
+   "shot": "S4",
+   "at": "It's"
+  },
+  {
+   "shot": "S5",
+   "at": "tissue"
+  },
+  {
+   "shot": "S12",
+   "at": "while"
+  },
+  {
+   "shot": "S6",
+   "at": "Every"
+  },
+  {
+   "shot": "S7",
+   "at": "Total"
+  },
+  {
+   "shot": "S13",
+   "at": "so"
+  },
+  {
+   "shot": "S8",
+   "at": "I"
+  },
+  {
+   "shot": "S9",
+   "at": "My"
+  },
+  {
+   "shot": "S10",
+   "at": "Check"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S6+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

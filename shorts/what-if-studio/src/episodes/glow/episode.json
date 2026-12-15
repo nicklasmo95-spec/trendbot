@@ -1,0 +1,278 @@
+{
+ "id": "Glow",
+ "slug": "glow",
+ "topic": "Your body glows in the dark",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-28/01-your-body-glows-in-the-dark.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Your body glows right now, 1,000 times too faint to see."
+  },
+  {
+   "beat": "line 2",
+   "text": "In 2009, Japanese scientists filmed people in total darkness with a super-sensitive camera."
+  },
+  {
+   "beat": "line 3",
+   "text": "Their faces glowed the most."
+  },
+  {
+   "beat": "line 4",
+   "text": "Your cells give off light as a side effect of burning energy."
+  },
+  {
+   "beat": "line 5",
+   "text": "It even peaks around 4 p.m."
+  },
+  {
+   "beat": "line 6",
+   "text": "I stared at my hand in a pitch-black room. Nothing."
+  },
+  {
+   "beat": "line 7",
+   "text": "Your eyes are just too weak, so"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Your body glows in the dark",
+   "source": ""
+  }
+ ],
+ "youtube": {
+  "title": "Your Body Glows in the Dark. Why Can't You See It? #Shorts",
+  "description": "Your body gives off visible light all the time - about 1,000 times too faint for your eyes. In 2009 Japanese researchers photographed five men in total darkness with an ultra-sensitive camera: faces glowed most, and the glow followed a daily rhythm (lowest around 10 a.m., highest around 4 p.m.). The light comes from metabolic reactions involving free radicals.\n\nSource: Kobayashi M., Kikuchi D., Okamura H. (2009) PLoS ONE 4(7): e6256, 'Imaging of ultraweak spontaneous photon emission from human body displaying diurnal rhythm'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "glow in the dark",
+   "biophotons",
+   "bioluminescence",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "Pip glows faintly in the dark"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "1,000x too faint"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "2009 / Japan"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "camera films a figure in the dark"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "super-sensitive camera"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "face glows most"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "a cell gives off photons"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "SIDE EFFECT stamp"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "brightest at 4 p.m."
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "Pip stares at his hand"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "NOTHING."
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "glow vs what the eye needs"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "loop: glowing Pip"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "times"
+  },
+  {
+   "shot": "S3",
+   "at": "In"
+  },
+  {
+   "shot": "S4",
+   "at": "filmed"
+  },
+  {
+   "shot": "S13",
+   "at": "with"
+  },
+  {
+   "shot": "S5",
+   "at": "Their"
+  },
+  {
+   "shot": "S6",
+   "at": "cells"
+  },
+  {
+   "shot": "S7",
+   "at": "side"
+  },
+  {
+   "shot": "S8",
+   "at": "It"
+  },
+  {
+   "shot": "S9",
+   "at": "I"
+  },
+  {
+   "shot": "S10",
+   "at": "Nothing"
+  },
+  {
+   "shot": "S11",
+   "at": "eyes"
+  },
+  {
+   "shot": "S12",
+   "at": "so"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S2+2",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S5+2",
+    "sparkle",
+    0.12
+   ],
+   [
+    "S7+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S8+2",
+    "counter_tick",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

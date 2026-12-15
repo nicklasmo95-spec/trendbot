@@ -1,0 +1,235 @@
+{
+ "slug": "nostril",
+ "title": " ",
+ "fps": 30,
+ "total": 667,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 57,
+   "t0": 0,
+   "t1": 57,
+   "line": "Right now, one of your two nostrils"
+  },
+  {
+   "shot": "S11",
+   "a": 57,
+   "b": 96,
+   "t0": 0,
+   "t1": 39,
+   "line": "is barely working."
+  },
+  {
+   "shot": "S2",
+   "a": 96,
+   "b": 135,
+   "t0": 0,
+   "t1": 39,
+   "line": "Hold a finger under your nose"
+  },
+  {
+   "shot": "S3",
+   "a": 135,
+   "b": 213,
+   "t0": 0,
+   "t1": 78,
+   "line": "and breathe out. One side flows more."
+  },
+  {
+   "shot": "S4",
+   "a": 213,
+   "b": 258,
+   "t0": 0,
+   "t1": 45,
+   "line": "It's the nasal cycle."
+  },
+  {
+   "shot": "S5",
+   "a": 258,
+   "b": 322,
+   "t0": 0,
+   "t1": 64,
+   "line": "The tissue in one nostril swells"
+  },
+  {
+   "shot": "S12",
+   "a": 322,
+   "b": 364,
+   "t0": 0,
+   "t1": 42,
+   "line": "while the other shrinks."
+  },
+  {
+   "shot": "S6",
+   "a": 364,
+   "b": 418,
+   "t0": 0,
+   "t1": 54,
+   "line": "Every few hours, they swap."
+  },
+  {
+   "shot": "S7",
+   "a": 418,
+   "b": 484,
+   "t0": 0,
+   "t1": 66,
+   "line": "Total airflow stays the same,"
+  },
+  {
+   "shot": "S13",
+   "a": 484,
+   "b": 521,
+   "t0": 0,
+   "t1": 37,
+   "line": "so you never notice."
+  },
+  {
+   "shot": "S8",
+   "a": 521,
+   "b": 551,
+   "t0": 0,
+   "t1": 30,
+   "line": "I just tried it."
+  },
+  {
+   "shot": "S9",
+   "a": 551,
+   "b": 614,
+   "t0": 0,
+   "t1": 63,
+   "line": "My left side is the lazy one."
+  },
+  {
+   "shot": "S10",
+   "a": 614,
+   "b": 667,
+   "t0": 0,
+   "t1": 53,
+   "line": "Check yours, because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 57,
+   "first": 0,
+   "line": "Right now, one of your two nostrils",
+   "note": "Pip sniffs, one side flows"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 14,
+   "len": 39,
+   "first": 57,
+   "line": "is barely working.",
+   "note": "OFF stamp"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 39,
+   "first": 96,
+   "line": "Hold a finger under your nose",
+   "note": "finger under the nose: TRY IT"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 78,
+   "first": 135,
+   "line": "and breathe out. One side flows more.",
+   "note": "two nostrils, one flows more"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 213,
+   "line": "It's the nasal cycle.",
+   "note": "NASAL CYCLE"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 64,
+   "first": 258,
+   "line": "The tissue in one nostril swells",
+   "note": "one side swells, the other shrinks"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 14,
+   "len": 42,
+   "first": 322,
+   "line": "while the other shrinks.",
+   "note": "the other side shrinks"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 54,
+   "first": 364,
+   "line": "Every few hours, they swap.",
+   "note": "every few hours: swap"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 66,
+   "first": 418,
+   "line": "Total airflow stays the same,",
+   "note": "total airflow stays the same"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 37,
+   "first": 484,
+   "line": "so you never notice.",
+   "note": "never noticed"
+  },
+  {
+   "id": "S8",
+   "size": "close-up",
+   "key": 14,
+   "len": 30,
+   "first": 521,
+   "line": "I just tried it.",
+   "note": "Pip tried it"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 14,
+   "len": 63,
+   "first": 551,
+   "line": "My left side is the lazy one.",
+   "note": "LEFT = LAZY"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 14,
+   "len": 53,
+   "first": 614,
+   "line": "Check yours, because",
+   "note": "loop: your turn"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "nostril/voice.wav"
+ }
+}

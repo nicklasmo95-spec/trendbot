@@ -1,0 +1,228 @@
+{
+ "id": "Hair",
+ "slug": "hair",
+ "topic": "You lose 100 hairs a day",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-28/04-you-lose-100-hairs-a-day.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "You lose up to 100 hairs every single day."
+  },
+  {
+   "beat": "line 2",
+   "text": "So why aren't you bald? You have about 100,000 on your head."
+  },
+  {
+   "beat": "line 3",
+   "text": "Each one grows for two to seven years, then rests and falls out."
+  },
+  {
+   "beat": "line 4",
+   "text": "They all run on different clocks, so only about one in ten is resting."
+  },
+  {
+   "beat": "line 5",
+   "text": "And a new hair is already pushing the old one out."
+  },
+  {
+   "beat": "line 6",
+   "text": "I used to panic about my hairbrush. Not anymore, even though"
+  }
+ ],
+ "science": [
+  {
+   "claim": "You lose 100 hairs a day",
+   "source": "American Academy of Dermatology, 'Do you have hair loss or hair shedding?'; Cleveland Clinic, 'Hair growth cycle'."
+  }
+ ],
+ "youtube": {
+  "title": "You Lose 100 Hairs a Day. Why Aren't You Bald? #Shorts",
+  "description": "Shedding 50 to 100 scalp hairs a day is normal, according to the American Academy of Dermatology. You have around 100,000 hairs on your head, and each follicle runs its own cycle: a growing phase of roughly 2 to 7 years, a short transition, then a resting phase before the hair sheds and a new one takes its place. At any time about 85-90% of hairs are growing.\n\nSources: American Academy of Dermatology, 'Do you have hair loss or hair shedding?'; Cleveland Clinic, 'Hair growth cycle'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "hair loss",
+   "hair growth",
+   "hair shedding",
+   "bald",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "hairs fall around Pip"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "BALD?"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "100,000 hairs"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "one hair grows 2-7 years"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "rests, then falls out"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "many hairs, different clocks"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "1 in 10 resting"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "new hair pushes the old one out"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "Pip panics at his hairbrush"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "bedroom soft",
+   "key": 14,
+   "note": "loop: not anymore"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "So"
+  },
+  {
+   "shot": "S3",
+   "at": "have"
+  },
+  {
+   "shot": "S4",
+   "at": "Each"
+  },
+  {
+   "shot": "S5",
+   "at": "rests"
+  },
+  {
+   "shot": "S6",
+   "at": "They"
+  },
+  {
+   "shot": "S7",
+   "at": "one"
+  },
+  {
+   "shot": "S8",
+   "at": "And"
+  },
+  {
+   "shot": "S9",
+   "at": "I"
+  },
+  {
+   "shot": "S10",
+   "at": "Not"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S3+2",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S8+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

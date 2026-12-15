@@ -1,0 +1,298 @@
+{
+ "id": "Knuckles",
+ "slug": "knuckles",
+ "topic": "One doctor cracked his knuckles for 60 years",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-28/02-knuckle-cracking-for-60-years.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Crack one knuckle right now. That pop is a gas bubble."
+  },
+  {
+   "beat": "line 2",
+   "text": "In 2015, an MRI filmed it live: a bubble forming inside the joint fluid."
+  },
+  {
+   "beat": "line 3",
+   "text": "Your mom probably said it causes arthritis."
+  },
+  {
+   "beat": "line 4",
+   "text": "One doctor tested that. He cracked only his left hand, twice a day, for 60 years."
+  },
+  {
+   "beat": "line 5",
+   "text": "Neither hand got arthritis. He won an Ig Nobel Prize."
+  },
+  {
+   "beat": "line 6",
+   "text": "I crack mine all day. Go on, crack"
+  }
+ ],
+ "science": [
+  {
+   "claim": "One doctor cracked his knuckles for 60 years",
+   "source": "Unger D.L. (1998) Arthritis & Rheumatism 41(5):949-950, 'Does knuckle cracking lead to arthritis of the fingers?'; Kawchuk G.N. et al. (2015) PLoS ONE 10(4): e0119470, 'Real-time visualization of joint cavitation'."
+  }
+ ],
+ "youtube": {
+  "title": "He Cracked His Knuckles for 60 Years. What Happened? #Shorts",
+  "description": "Dr. Donald Unger cracked the knuckles of his left hand at least twice a day for about 60 years and rarely cracked his right - then checked both hands for arthritis. Neither had it, and he won the 2009 Ig Nobel Prize in Medicine. In 2015 a real-time MRI caught the 'pop': a gas cavity forming in the fluid inside the joint. No study so far has linked habitual knuckle cracking to arthritis.\n\nSources: Unger D.L. (1998) Arthritis & Rheumatism 41(5):949-950, 'Does knuckle cracking lead to arthritis of the fingers?'; Kawchuk G.N. et al. (2015) PLoS ONE 10(4): e0119470, 'Real-time visualization of joint cavitation'.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "knuckle cracking",
+   "arthritis",
+   "ig nobel",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "Pip cracks his knuckles"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "joint: pop = gas bubble"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "2015 MRI"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "MRI scanner"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "bubble forms in the joint fluid"
+  },
+  {
+   "id": "S5",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "mom: arthritis!"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "left hand vs right hand"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "left hand only, twice a day"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "60 years"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "both hands fine"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "Ig Nobel Prize"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "Pip cracks all day"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "your turn: loop"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "That"
+  },
+  {
+   "shot": "S3",
+   "at": "In"
+  },
+  {
+   "shot": "S12",
+   "at": "MRI"
+  },
+  {
+   "shot": "S4",
+   "at": "bubble"
+  },
+  {
+   "shot": "S5",
+   "at": "Your"
+  },
+  {
+   "shot": "S6",
+   "at": "One"
+  },
+  {
+   "shot": "S7",
+   "at": "He"
+  },
+  {
+   "shot": "S13",
+   "at": "for"
+  },
+  {
+   "shot": "S8",
+   "at": "Neither"
+  },
+  {
+   "shot": "S9",
+   "at": "He"
+  },
+  {
+   "shot": "S10",
+   "at": "I"
+  },
+  {
+   "shot": "S11",
+   "at": "Go"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "crack": [
+    "glass cracking sharply, the crack spreading across a pane",
+    1.1
+   ],
+   "ding": [
+    "a correct answer ding, bright bell chime",
+    0.8
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "title_boom": [
+    "a cinematic whoosh rising into a deep boom impact",
+    1.6
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S1+2",
+    "crack",
+    0.12
+   ],
+   [
+    "S2+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S7+2",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S13+2",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S8+2",
+    "ding",
+    0.12
+   ],
+   [
+    "S9+2",
+    "title_boom",
+    0.12,
+    "peak"
+   ],
+   [
+    "S10+2",
+    "crack",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

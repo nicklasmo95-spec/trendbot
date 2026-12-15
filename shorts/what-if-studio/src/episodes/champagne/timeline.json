@@ -1,0 +1,201 @@
+{
+ "slug": "champagne",
+ "title": " ",
+ "fps": 30,
+ "total": 739,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 55,
+   "t0": 0,
+   "t1": 55,
+   "line": "Twelve people drank champagne,"
+  },
+  {
+   "shot": "S2",
+   "a": 55,
+   "b": 95,
+   "t0": 0,
+   "t1": 40,
+   "line": "fizzy and flat."
+  },
+  {
+   "shot": "S3",
+   "a": 95,
+   "b": 129,
+   "t0": 0,
+   "t1": 34,
+   "line": "The bubbles won."
+  },
+  {
+   "shot": "S4",
+   "a": 129,
+   "b": 211,
+   "t0": 0,
+   "t1": 82,
+   "line": "In 2003, scientists in England gave"
+  },
+  {
+   "shot": "S5",
+   "a": 211,
+   "b": 300,
+   "t0": 0,
+   "t1": 89,
+   "line": "the same volunteers both, on different days."
+  },
+  {
+   "shot": "S6",
+   "a": 300,
+   "b": 330,
+   "t0": 0,
+   "t1": 30,
+   "line": "Five minutes later,"
+  },
+  {
+   "shot": "S11",
+   "a": 330,
+   "b": 420,
+   "t0": 0,
+   "t1": 90,
+   "line": "blood alcohol was about a third higher with bubbles."
+  },
+  {
+   "shot": "S7",
+   "a": 420,
+   "b": 482,
+   "t0": 0,
+   "t1": 62,
+   "line": "Their reaction times got worse too."
+  },
+  {
+   "shot": "S8",
+   "a": 482,
+   "b": 558,
+   "t0": 0,
+   "t1": 76,
+   "line": "The gas likely pushes it out of your stomach sooner."
+  },
+  {
+   "shot": "S9",
+   "a": 558,
+   "b": 647,
+   "t0": 0,
+   "t1": 89,
+   "line": "And your gut absorbs alcohol much faster."
+  },
+  {
+   "shot": "S10",
+   "a": 647,
+   "b": 739,
+   "t0": 0,
+   "t1": 92,
+   "line": "So I'm sipping my New Year's toast slowly, because"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 55,
+   "first": 0,
+   "line": "Twelve people drank champagne,",
+   "note": "Pip with a glass of champagne"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 14,
+   "len": 40,
+   "first": 55,
+   "line": "fizzy and flat.",
+   "note": "fizzy vs flat glass"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 34,
+   "first": 95,
+   "line": "The bubbles won.",
+   "note": "BUBBLES WON"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 82,
+   "first": 129,
+   "line": "In 2003, scientists in England gave",
+   "note": "2003, England"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 89,
+   "first": 211,
+   "line": "the same volunteers both, on different days.",
+   "note": "same 12 people, two days"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 30,
+   "first": 300,
+   "line": "Five minutes later,",
+   "note": "5 minutes later"
+  },
+  {
+   "id": "S11",
+   "size": "insert",
+   "key": 14,
+   "len": 90,
+   "first": 330,
+   "line": "blood alcohol was about a third higher with bubbles.",
+   "note": "blood alcohol bars"
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 14,
+   "len": 62,
+   "first": 420,
+   "line": "Their reaction times got worse too.",
+   "note": "SLOWER"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 76,
+   "first": 482,
+   "line": "The gas likely pushes it out of your stomach sooner.",
+   "note": "gas pushes the drink out of the stomach"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "key": 14,
+   "len": 89,
+   "first": 558,
+   "line": "And your gut absorbs alcohol much faster.",
+   "note": "gut absorbs faster"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 14,
+   "len": 92,
+   "first": 647,
+   "line": "So I'm sipping my New Year's toast slowly, because",
+   "note": "loop: sip slowly"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "champagne/voice.wav"
+ }
+}

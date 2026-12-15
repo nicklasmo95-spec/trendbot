@@ -144,3 +144,57 @@ export const HeadProfile: React.FC<{ t: number; s?: number; brain?: string; brai
     {children}
   </g>
 );
+
+// ---------- shared props for the fact Shorts (week 2026-12-28 on) ----------
+const KINK = '#1A1230';
+/** A rubber stamp that slams in (world coordinates). */
+export const Stamp: React.FC<{ x: number; y: number; t: number; text: string; color?: string; size?: number; rot?: number }> = ({ x, y, t, text, color = '#FF4D5E', size = 64, rot = -8 }) => {
+  if (t < 0) return null;
+  const w = text.length * size * 0.62 + 60;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${lerp(1.6, 1, backOut(clamp(t / 6)))})`} opacity={clamp(t / 3)}>
+      <rect x={-w / 2} y={-size * 0.85} width={w} height={size * 1.45} rx={14} fill="rgba(20,10,30,0.35)" stroke={color} strokeWidth={8} />
+      <text textAnchor="middle" y={size * 0.33} fontFamily={FONT.title} fontWeight={800} fontSize={size} fill={color}>{text}</text>
+    </g>
+  );
+};
+/** Pip's raised hand beside his face in a `say` close-up: fades in at its final height (never slides through the captions). */
+export const RaisedHand: React.FC<{ t: number; skin?: string; glow?: number; fist?: boolean; tilt?: number }> = ({ t, skin = '#F4EBDD', glow = 0, fist = false, tilt = 0 }) => (
+  <g opacity={clamp(t / 5)} transform={`translate(1140 ${lerp(600, 560, easeOut(clamp(t / 10)))}) rotate(${tilt})`}>
+    {glow > 0 ? <ellipse cx={0} cy={-10} rx={130} ry={150} fill="#BFF7FF" opacity={0.25 * glow} style={{ filter: 'blur(14px)' }} /> : null}
+    <rect x={-70} y={0} width={140} height={110} rx={40} fill={skin} stroke={KINK} strokeWidth={6} />
+    {fist ? <rect x={-70} y={-40} width={140} height={60} rx={28} fill={skin} stroke={KINK} strokeWidth={6} />
+      : [-52, -18, 18, 52].map((x, i) => <rect key={i} x={x - 15} y={-96 + Math.abs(x) * 0.4} width={30} height={104 - Math.abs(x) * 0.4} rx={15} fill={skin} stroke={KINK} strokeWidth={6} />)}
+    <rect x={-70} y={100} width={140} height={60} fill="#2A2238" stroke={KINK} strokeWidth={6} />
+  </g>
+);
+/** Two bars side by side on the schematic, growing in; base at y, max height h. */
+export const Bars: React.FC<{ t: number; a: number; b: number; la: string; lb: string; ca?: string; cb?: string; y?: number; h?: number; at?: number }> = ({ t, a, b, la, lb, ca = '#8FF0FF', cb = '#FF8A3D', y = 600, h = 300, at = 2 }) => {
+  const k = easeOut(clamp((t - at) / 12));
+  const m = Math.max(a, b);
+  return (
+    <g>
+      <line x1={740} x2={1180} y1={y} y2={y} stroke={SCH.line} strokeWidth={5} />
+      <rect x={800} y={y - Math.max(6, h * (a / m)) * k} width={130} height={Math.max(6, h * (a / m)) * k} rx={10} fill={ca} />
+      <rect x={990} y={y - Math.max(6, h * (b / m)) * k} width={130} height={Math.max(6, h * (b / m)) * k} rx={10} fill={cb} />
+      <SchLabel x={865} y={y + 44} t={t - at} text={la} size={30} color={ca} />
+      <SchLabel x={1055} y={y + 44} t={t - at} text={lb} size={30} color={cb} />
+    </g>
+  );
+};
+/** A line-drawn hand on the schematic (palm down, fingers up), knuckle dots optional. */
+export const SchHand: React.FC<{ x: number; y: number; t: number; s?: number; color?: string; dots?: string; mirror?: boolean }> = ({ x, y, t, s = 1, color = SCH.line, dots, mirror = false }) => {
+  const d = clamp(t / 12);
+  return (
+    <g transform={`translate(${x} ${y}) scale(${mirror ? -s : s} ${s})`} opacity={clamp(t / 4)}>
+      <rect x={-75} y={0} width={150} height={150} rx={40} fill="none" stroke={color} strokeWidth={6} strokeDasharray={600} strokeDashoffset={600 * (1 - d)} />
+      {[-52, -18, 18, 52].map((fx, i) => (
+        <g key={i}>
+          <rect x={fx - 15} y={-120 + Math.abs(fx) * 0.5} width={30} height={124 - Math.abs(fx) * 0.5} rx={15} fill="none" stroke={color} strokeWidth={5} opacity={d} />
+          {dots ? <circle cx={fx} cy={8} r={11} fill={dots} opacity={d} /> : null}
+        </g>
+      ))}
+      <rect x={-120} y={40} width={30} height={80} rx={15} fill="none" stroke={color} strokeWidth={5} opacity={d} transform="rotate(-30 -105 80)" />
+    </g>
+  );
+};

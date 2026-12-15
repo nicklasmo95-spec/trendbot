@@ -1,0 +1,235 @@
+{
+ "slug": "candle",
+ "title": " ",
+ "fps": 30,
+ "total": 756,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 33,
+   "t0": 0,
+   "t1": 33,
+   "line": "You can see one candle"
+  },
+  {
+   "shot": "S2",
+   "a": 33,
+   "b": 107,
+   "t0": 0,
+   "t1": 74,
+   "line": "from 2.6 kilometers away."
+  },
+  {
+   "shot": "S3",
+   "a": 107,
+   "b": 161,
+   "t0": 0,
+   "t1": 54,
+   "line": "The internet says 48."
+  },
+  {
+   "shot": "S4",
+   "a": 161,
+   "b": 250,
+   "t0": 0,
+   "t1": 89,
+   "line": "Astronomers tested it in 2015."
+  },
+  {
+   "shot": "S5",
+   "a": 250,
+   "b": 305,
+   "t0": 0,
+   "t1": 55,
+   "line": "They compared a candle flame with"
+  },
+  {
+   "shot": "S6",
+   "a": 305,
+   "b": 372,
+   "t0": 0,
+   "t1": 67,
+   "line": "the faintest stars your eye can see."
+  },
+  {
+   "shot": "S7",
+   "a": 372,
+   "b": 452,
+   "t0": 0,
+   "t1": 80,
+   "line": "The limit: about 2.6 kilometers,"
+  },
+  {
+   "shot": "S12",
+   "a": 452,
+   "b": 500,
+   "t0": 0,
+   "t1": 48,
+   "line": "in total darkness."
+  },
+  {
+   "shot": "S8",
+   "a": 500,
+   "b": 536,
+   "t0": 0,
+   "t1": 36,
+   "line": "Your eye can react to just"
+  },
+  {
+   "shot": "S13",
+   "a": 536,
+   "b": 593,
+   "t0": 0,
+   "t1": 57,
+   "line": "a handful of light particles."
+  },
+  {
+   "shot": "S9",
+   "a": 593,
+   "b": 666,
+   "t0": 0,
+   "t1": 73,
+   "line": "I live near a city, so I've never seen it."
+  },
+  {
+   "shot": "S10",
+   "a": 666,
+   "b": 711,
+   "t0": 0,
+   "t1": 45,
+   "line": "Light pollution wins."
+  },
+  {
+   "shot": "S11",
+   "a": 711,
+   "b": 756,
+   "t0": 0,
+   "t1": 45,
+   "line": "But on a dark night,"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 14,
+   "len": 33,
+   "first": 0,
+   "line": "You can see one candle",
+   "note": "Pip on the roof, a candle far away"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "key": 14,
+   "len": 74,
+   "first": 33,
+   "line": "from 2.6 kilometers away.",
+   "note": "candle at 2.6 km"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 54,
+   "first": 107,
+   "line": "The internet says 48.",
+   "note": "48 km? crossed"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 89,
+   "first": 161,
+   "line": "Astronomers tested it in 2015.",
+   "note": "2015 test"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 55,
+   "first": 250,
+   "line": "They compared a candle flame with",
+   "note": "candle flame vs faint stars"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 67,
+   "first": 305,
+   "line": "the faintest stars your eye can see.",
+   "note": "eye and the faintest star"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 80,
+   "first": 372,
+   "line": "The limit: about 2.6 kilometers,",
+   "note": "2.6 km"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "key": 14,
+   "len": 48,
+   "first": 452,
+   "line": "in total darkness.",
+   "note": "no moon, no lights"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 36,
+   "first": 500,
+   "line": "Your eye can react to just",
+   "note": "a few photons reach the eye"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "key": 14,
+   "len": 57,
+   "first": 536,
+   "line": "a handful of light particles.",
+   "note": "a handful of photons"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 14,
+   "len": 73,
+   "first": 593,
+   "line": "I live near a city, so I've never seen it.",
+   "note": "Pip in the city"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "key": 14,
+   "len": 45,
+   "first": 666,
+   "line": "Light pollution wins.",
+   "note": "city glow drowns the candle"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 14,
+   "len": 45,
+   "first": 711,
+   "line": "But on a dark night,",
+   "note": "loop: dark night"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "candle/voice.wav"
+ }
+}

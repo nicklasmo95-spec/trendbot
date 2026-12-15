@@ -1,0 +1,274 @@
+{
+ "id": "Candle",
+ "slug": "candle",
+ "topic": "You could see a candle 2.6 km away",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-28/03-you-could-see-a-candle-2-6-km-away.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "You can see one candle from 2.6 kilometers away."
+  },
+  {
+   "beat": "line 2",
+   "text": "The internet says 48. Astronomers tested it in 2015."
+  },
+  {
+   "beat": "line 3",
+   "text": "They compared a candle flame with the faintest stars your eye can see."
+  },
+  {
+   "beat": "line 4",
+   "text": "The limit: about 2.6 kilometers, in total darkness."
+  },
+  {
+   "beat": "line 5",
+   "text": "Your eye can react to just a handful of light particles."
+  },
+  {
+   "beat": "line 6",
+   "text": "I live near a city, so I've never seen it. Light pollution wins."
+  },
+  {
+   "beat": "line 7",
+   "text": "But on a dark night,"
+  }
+ ],
+ "science": [
+  {
+   "claim": "You could see a candle 2.6 km away",
+   "source": "Krisciunas K., Carona D. (2015) 'At what distance can the human eye detect a candle flame?', arXiv:1507.06270; Hecht S., Shlaer S., Pirenne M.H. (1942) J. General Physiology 25(6):819-840."
+  }
+ ],
+ "youtube": {
+  "title": "How Far Away Can You See a Candle? #Shorts",
+  "description": "The internet claim is 48 km (30 miles). In 2015 astronomers Kevin Krisciunas and Don Carona measured a candle's brightness with a CCD camera and compared it with the faintest stars people can see: a candle flame is visible to the naked eye up to about 2.6 km (1.6 miles) away in true darkness. The eye's rod cells can respond to just a handful of photons.\n\nSources: Krisciunas K., Carona D. (2015) 'At what distance can the human eye detect a candle flame?', arXiv:1507.06270; Hecht S., Shlaer S., Pirenne M.H. (1942) J. General Physiology 25(6):819-840.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "eyesight",
+   "human eye",
+   "candle",
+   "night vision",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "roof",
+   "key": 14,
+   "note": "Pip on the roof, a candle far away"
+  },
+  {
+   "id": "S2",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "candle at 2.6 km"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "48 km? crossed"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "2015 test"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "candle flame vs faint stars"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "eye and the faintest star"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "2.6 km"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "no moon, no lights"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "a few photons reach the eye"
+  },
+  {
+   "id": "S13",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "a handful of photons"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "set": "night soft",
+   "key": 14,
+   "note": "Pip in the city"
+  },
+  {
+   "id": "S10",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "city glow drowns the candle"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "roof soft",
+   "key": 14,
+   "note": "loop: dark night"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "from"
+  },
+  {
+   "shot": "S3",
+   "at": "The"
+  },
+  {
+   "shot": "S4",
+   "at": "Astronomers"
+  },
+  {
+   "shot": "S5",
+   "at": "They"
+  },
+  {
+   "shot": "S6",
+   "at": "faintest"
+  },
+  {
+   "shot": "S7",
+   "at": "limit"
+  },
+  {
+   "shot": "S12",
+   "at": "in"
+  },
+  {
+   "shot": "S8",
+   "at": "Your"
+  },
+  {
+   "shot": "S13",
+   "at": "handful"
+  },
+  {
+   "shot": "S9",
+   "at": "I"
+  },
+  {
+   "shot": "S10",
+   "at": "Light"
+  },
+  {
+   "shot": "S11",
+   "at": "But"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ],
+   "sparkle": [
+    "a short bright magical sparkle twinkle, cartoon",
+    0.8
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S5+2",
+    "sparkle",
+    0.12
+   ],
+   [
+    "S7+2",
+    "counter_tick",
+    0.12
+   ],
+   [
+    "S10+2",
+    "pop",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}

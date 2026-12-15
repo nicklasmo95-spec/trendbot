@@ -1,0 +1,184 @@
+{
+ "slug": "hair",
+ "title": " ",
+ "fps": 30,
+ "total": 648,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 84,
+   "t0": 0,
+   "t1": 84,
+   "line": "You lose up to 100 hairs every single day."
+  },
+  {
+   "shot": "S2",
+   "a": 84,
+   "b": 122,
+   "t0": 0,
+   "t1": 38,
+   "line": "So why aren't you bald?"
+  },
+  {
+   "shot": "S3",
+   "a": 122,
+   "b": 184,
+   "t0": 0,
+   "t1": 62,
+   "line": "You have about 100,000 on your head."
+  },
+  {
+   "shot": "S4",
+   "a": 184,
+   "b": 267,
+   "t0": 0,
+   "t1": 83,
+   "line": "Each one grows for two to seven years, then"
+  },
+  {
+   "shot": "S5",
+   "a": 267,
+   "b": 317,
+   "t0": 0,
+   "t1": 50,
+   "line": "rests and falls out."
+  },
+  {
+   "shot": "S6",
+   "a": 317,
+   "b": 391,
+   "t0": 0,
+   "t1": 74,
+   "line": "They all run on different clocks, so only about"
+  },
+  {
+   "shot": "S7",
+   "a": 391,
+   "b": 445,
+   "t0": 0,
+   "t1": 54,
+   "line": "one in ten is resting."
+  },
+  {
+   "shot": "S8",
+   "a": 445,
+   "b": 529,
+   "t0": 0,
+   "t1": 84,
+   "line": "And a new hair is already pushing the old one out."
+  },
+  {
+   "shot": "S9",
+   "a": 529,
+   "b": 593,
+   "t0": 0,
+   "t1": 64,
+   "line": "I used to panic about my hairbrush."
+  },
+  {
+   "shot": "S10",
+   "a": 593,
+   "b": 648,
+   "t0": 0,
+   "t1": 55,
+   "line": "Not anymore, even though"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "close-up",
+   "key": 14,
+   "len": 84,
+   "first": 0,
+   "line": "You lose up to 100 hairs every single day.",
+   "note": "hairs fall around Pip"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "key": 14,
+   "len": 38,
+   "first": 84,
+   "line": "So why aren't you bald?",
+   "note": "BALD?"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "key": 14,
+   "len": 62,
+   "first": 122,
+   "line": "You have about 100,000 on your head.",
+   "note": "100,000 hairs"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "key": 14,
+   "len": 83,
+   "first": 184,
+   "line": "Each one grows for two to seven years, then",
+   "note": "one hair grows 2-7 years"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "key": 14,
+   "len": 50,
+   "first": 267,
+   "line": "rests and falls out.",
+   "note": "rests, then falls out"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "key": 14,
+   "len": 74,
+   "first": 317,
+   "line": "They all run on different clocks, so only about",
+   "note": "many hairs, different clocks"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "key": 14,
+   "len": 54,
+   "first": 391,
+   "line": "one in ten is resting.",
+   "note": "1 in 10 resting"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "key": 14,
+   "len": 84,
+   "first": 445,
+   "line": "And a new hair is already pushing the old one out.",
+   "note": "new hair pushes the old one out"
+  },
+  {
+   "id": "S9",
+   "size": "close-up",
+   "key": 14,
+   "len": 64,
+   "first": 529,
+   "line": "I used to panic about my hairbrush.",
+   "note": "Pip panics at his hairbrush"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "key": 14,
+   "len": 55,
+   "first": 593,
+   "line": "Not anymore, even though",
+   "note": "loop: not anymore"
+  }
+ ],
+ "fx": [],
+ "audio": {
+  "voice": "hair/voice.wav"
+ }
+}

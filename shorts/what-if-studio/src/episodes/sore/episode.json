@@ -1,0 +1,251 @@
+{
+ "id": "Sore",
+ "slug": "sore",
+ "topic": "Why you're sore 2 days after a workout",
+ "title": [
+  "",
+  ""
+ ],
+ "format": "vertical",
+ "style": "fact_2d",
+ "source_script": "scripts/week-2026-12-28/07-why-you-are-sore-2-days-later.json",
+ "voice": {
+  "engine": "edge"
+ },
+ "gaps": {
+  "word": 0.12,
+  "comma": 0.35,
+  "sentence": 0.55,
+  "question": 0.6
+ },
+ "script": [
+  {
+   "beat": "line 1",
+   "text": "Ten slow sit-downs today will make you sore in two days."
+  },
+  {
+   "beat": "line 2",
+   "text": "The slow lowering is the trick. Your muscles stretch while they work."
+  },
+  {
+   "beat": "line 3",
+   "text": "That makes tiny tears in the fibers."
+  },
+  {
+   "beat": "line 4",
+   "text": "It's not lactic acid. That's gone within an hour."
+  },
+  {
+   "beat": "line 5",
+   "text": "The ache is repair work, and it peaks one to three days later."
+  },
+  {
+   "beat": "line 6",
+   "text": "I skipped leg day for a month and limped all week. Try it:"
+  }
+ ],
+ "science": [
+  {
+   "claim": "Why you're sore 2 days after a workout",
+   "source": "Cheung K., Hume P., Maxwell L. (2003) Sports Medicine 33(2):145-164, 'Delayed onset muscle soreness: treatment strategies and performance factors'; Schwane J.A. et al. (1983) Medicine & Science in Sports & Exercise 15(1):51-56; McHugh M.P. (2003) Scand. J. Medicine & Science in Sports 13(2):88-97."
+  }
+ ],
+ "youtube": {
+  "title": "Why Are You Sore 2 Days After a Workout? #Shorts",
+  "description": "Delayed onset muscle soreness (DOMS) peaks 24 to 72 hours after unfamiliar exercise, and slow lowering movements (eccentric contractions, like sitting down slowly into a chair) cause the most. Start easy if you have knee or back problems. It isn't lactic acid: lactate is cleared within about an hour, and downhill running causes strong soreness with little lactate. The cause is microscopic damage to muscle fibres - especially from eccentric (lengthening) contractions - followed by inflammation and repair. Thanks to the repeated bout effect, the next similar session hurts less.\n\nSources: Cheung K., Hume P., Maxwell L. (2003) Sports Medicine 33(2):145-164, 'Delayed onset muscle soreness: treatment strategies and performance factors'; Schwane J.A. et al. (1983) Medicine & Science in Sports & Exercise 15(1):51-56; McHugh M.P. (2003) Scand. J. Medicine & Science in Sports 13(2):88-97.\n\n#Shorts #science #humanbody #biology",
+  "tags": [
+   "Shorts",
+   "muscle soreness",
+   "DOMS",
+   "gym",
+   "lactic acid",
+   "new year fitness",
+   "human body",
+   "science facts",
+   "biology"
+  ]
+ },
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "set": "roof",
+   "key": 14,
+   "note": "Pip sits down slowly"
+  },
+  {
+   "id": "S2",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "2 DAYS LATER"
+  },
+  {
+   "id": "S3",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "slow lowering stretches the muscle"
+  },
+  {
+   "id": "S4",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "fibers stretch while pulling"
+  },
+  {
+   "id": "S5",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "tiny tears"
+  },
+  {
+   "id": "S6",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "LACTIC ACID crossed"
+  },
+  {
+   "id": "S7",
+   "size": "insert",
+   "set": "stat",
+   "key": 14,
+   "note": "gone within 1 hour"
+  },
+  {
+   "id": "S8",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "repair work"
+  },
+  {
+   "id": "S9",
+   "size": "insert",
+   "set": "schematic",
+   "key": 14,
+   "note": "soreness peaks 1-3 days"
+  },
+  {
+   "id": "S10",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "leg day"
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "OUCH"
+  },
+  {
+   "id": "S12",
+   "size": "close-up",
+   "set": "study soft",
+   "key": 14,
+   "note": "loop: try it"
+  }
+ ],
+ "edit": [
+  {
+   "shot": "S1",
+   "at": "f:0"
+  },
+  {
+   "shot": "S2",
+   "at": "sore"
+  },
+  {
+   "shot": "S3",
+   "at": "The"
+  },
+  {
+   "shot": "S4",
+   "at": "muscles"
+  },
+  {
+   "shot": "S5",
+   "at": "That"
+  },
+  {
+   "shot": "S6",
+   "at": "It's"
+  },
+  {
+   "shot": "S7",
+   "at": "gone"
+  },
+  {
+   "shot": "S8",
+   "at": "The"
+  },
+  {
+   "shot": "S9",
+   "at": "peaks"
+  },
+  {
+   "shot": "S10",
+   "at": "I"
+  },
+  {
+   "shot": "S11",
+   "at": "limped"
+  },
+  {
+   "shot": "S12",
+   "at": "Try"
+  }
+ ],
+ "fx": [],
+ "tail": 0.6,
+ "sound": {
+  "clips": {
+   "counter_tick": [
+    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+    1.6
+   ],
+   "music": [
+    "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
+    17.0
+   ],
+   "pop": [
+    "a cartoon speech bubble pop, short and bright",
+    0.5
+   ],
+   "roof_wind": [
+    "a gentle evening breeze on a city rooftop, distant traffic",
+    7.0
+   ]
+  },
+  "events": [
+   [
+    "S1",
+    "roof_wind",
+    0.04,
+    "onset"
+   ],
+   [
+    "S5+2",
+    "pop",
+    0.12
+   ],
+   [
+    "S7+2",
+    "counter_tick",
+    0.12
+   ]
+  ],
+  "music": {
+   "clip": "music"
+  },
+  "levels": {
+   "sfx_lu": -7,
+   "music_lu": -13
+  }
+ }
+}
