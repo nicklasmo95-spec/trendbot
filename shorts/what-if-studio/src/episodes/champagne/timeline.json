@@ -10,7 +10,7 @@
    "b": 55,
    "t0": 0,
    "t1": 55,
-   "line": "Twelve people drank champagne,"
+   "line": "12 people drank champagne,"
   },
   {
    "shot": "S2",
@@ -79,18 +79,34 @@
   {
    "shot": "S9",
    "a": 558,
+   "b": 608,
+   "t0": 0,
+   "t1": 50,
+   "line": "And your gut absorbs alcohol"
+  },
+  {
+   "shot": "S12",
+   "a": 608,
    "b": 647,
    "t0": 0,
-   "t1": 89,
-   "line": "And your gut absorbs alcohol much faster."
+   "t1": 39,
+   "line": "much faster."
   },
   {
    "shot": "S10",
    "a": 647,
+   "b": 680,
+   "t0": 0,
+   "t1": 33,
+   "line": "So I'm sipping my New Year's"
+  },
+  {
+   "shot": "S13",
+   "a": 680,
    "b": 739,
    "t0": 0,
-   "t1": 92,
-   "line": "So I'm sipping my New Year's toast slowly, because"
+   "t1": 59,
+   "line": "toast slowly, because"
   }
  ],
  "shots": [
@@ -100,7 +116,7 @@
    "key": 14,
    "len": 55,
    "first": 0,
-   "line": "Twelve people drank champagne,",
+   "line": "12 people drank champagne,",
    "note": "Pip with a glass of champagne"
   },
   {
@@ -179,19 +195,37 @@
    "id": "S9",
    "size": "insert",
    "key": 14,
-   "len": 89,
+   "len": 50,
    "first": 558,
-   "line": "And your gut absorbs alcohol much faster.",
+   "line": "And your gut absorbs alcohol",
    "note": "gut absorbs faster"
+  },
+  {
+   "id": "S12",
+   "size": "insert",
+   "key": 14,
+   "len": 39,
+   "first": 608,
+   "line": "much faster.",
+   "note": "MUCH FASTER"
   },
   {
    "id": "S10",
    "size": "close-up",
    "key": 14,
-   "len": 92,
+   "len": 33,
    "first": 647,
-   "line": "So I'm sipping my New Year's toast slowly, because",
+   "line": "So I'm sipping my New Year's",
    "note": "loop: sip slowly"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "key": 14,
+   "len": 59,
+   "first": 680,
+   "line": "toast slowly, because",
+   "note": "sip slowly"
   }
  ],
  "fx": [],

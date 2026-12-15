@@ -140,11 +140,25 @@
    "note": "gut absorbs faster"
   },
   {
+   "id": "S12",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "MUCH FASTER"
+  },
+  {
    "id": "S10",
    "size": "close-up",
    "set": "kitchen soft",
    "key": 14,
    "note": "loop: sip slowly"
+  },
+  {
+   "id": "S13",
+   "size": "close-up",
+   "set": "kitchen soft",
+   "key": 14,
+   "note": "sip slowly"
   }
  ],
  "edit": [
@@ -189,8 +203,16 @@
    "at": "And"
   },
   {
+   "shot": "S12",
+   "at": "much"
+  },
+  {
    "shot": "S10",
    "at": "So"
+  },
+  {
+   "shot": "S13",
+   "at": "toast"
   }
  ],
  "fx": [],
@@ -200,6 +222,10 @@
    "clink": [
     "a ceramic coffee mug knocked by a hand on a wooden desk, short clink and scrape",
     0.7
+   ],
+   "fall_whoosh": [
+    "a small object falling fast through the air, short soft whoosh",
+    0.6
    ],
    "music": [
     "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
@@ -229,6 +255,11 @@
    [
     "S3+2",
     "pop",
+    0.12
+   ],
+   [
+    "S12+2",
+    "fall_whoosh",
     0.12
    ],
    [

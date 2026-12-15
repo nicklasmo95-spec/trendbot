@@ -68,7 +68,7 @@ export const S5: React.FC<ShotProps> = ({ t }) => {
 export const S6 = stat({ to: 5, unit: 'MINUTES LATER', dur: 6, color: YELLOW });
 // ---------- S11: blood alcohol about a third higher (0.54 vs 0.39 mg/ml) ----------
 export const S11: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(960, 470, 1.0)}>
+  <g transform={camT(960, 470, kf(t, [[0, 1.0], [20, 1.0], [40, 1.08]]))}>
     <Schematic t={t + 140} />
     <Bars t={t} a={0.39} b={0.54} la="FLAT" lb="FIZZY" ca={SCH.dim} cb={YELLOW} y={560} h={250} at={4} />
     <PopText x={1055} y={290} t={t - 22} text="+1/3" size={66} color={YELLOW} />
@@ -118,4 +118,7 @@ export const S9: React.FC<ShotProps> = ({ t }) => (
   </g>
 );
 // ---------- S10: loop, sipping slowly ----------
-export const S10 = say({ set: 'kitchen', expr: [[0, 'smug']], look: 0.5, yaw: 0.25, label: 'SIP SLOWLY', color: GOLD, size: 76, at: 6, extra: (t) => <HandFlute t={t} /> });
+export const S10 = say({ set: 'kitchen', expr: [[0, 'happy']], look: 0.5, yaw: 0.25, label: "NEW YEAR'S", color: GOLD, size: 76, at: 3, extra: (t) => <HandFlute t={t} /> });
+export const S13 = say({ set: 'kitchen', expr: [[0, 'smug']], look: 0.2, yaw: 0.2, sc: 3.8, label: 'SIP SLOWLY', color: GOLD, size: 76, at: 2, extra: (t) => <HandFlute t={20 + t} /> });
+// ---------- S12: much faster ----------
+export const S12 = words({ lines: ['MUCH', 'FASTER'], colors: ['#F6EFE3', GOLD], sizes: [120, 130] });
