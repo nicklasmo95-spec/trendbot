@@ -54,9 +54,9 @@ S(13.10, 17.23, 'whip', (ctx, lt, t) => {
 });
 // F - I checked the old reports. That never happened.
 S(17.23, 20.04, 'whip', (ctx, lt, t) => {
-  ctx.fillStyle = '#3b3029'; ctx.fillRect(0, 0, W, H); newspaper(ctx, 660, 820, 560, 640, 'BREWERY ACCIDENT', .06, 'LONDON, OCT 1814');
+  ctx.fillStyle = '#3b3029'; ctx.fillRect(0, 0, W, H); newspaper(ctx, 620, 820, 540, 640, 'BREWERY ACCIDENT', .06, 'LONDON, OCT 1814', 'THE NEWS');
   drawProfessor(ctx, { x: 270, y: 1235, s: 520, t, mood: 'smug', props: 'none', arms: { L: [.3, -.2], R: { ik: [.5, -.6] } } });
-  const k = backOut(clamp((lt - 1.2) / .25)); ctx.save(); ctx.translate(660, 860); ctx.rotate(-.2); ctx.scale(k, k); rrect(ctx, -270, -70, 540, 140, 12); ctx.lineWidth = 14; ctx.strokeStyle = '#e0392f'; ctx.stroke(); text(ctx, 'NOT MENTIONED', 0, 6, 64, '#e0392f', null); ctx.restore();
+  const k = backOut(clamp((lt - 1.2) / .25)); ctx.save(); ctx.translate(620, 860); ctx.rotate(-.2); ctx.scale(k, k); rrect(ctx, -270, -70, 540, 140, 12); ctx.lineWidth = 14; ctx.strokeStyle = '#e0392f'; ctx.stroke(); text(ctx, 'NOT MENTIONED', 0, 6, 64, '#e0392f', null); ctx.restore();
   tag(ctx, '1814 PAPERS', 540, 260, 84, QGOLD, INK, clamp(lt / .15));
 });
 // G - the source: crowds went quiet, listening for the trapped
@@ -64,7 +64,7 @@ S(20.04, 23.47, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [3.8, 1.1]]) }; street(ctx, cam, t); applyCam(ctx, cam, 1);
   for (let i = 0; i < 6; i++) rrect(ctx, 560 + (i * 67) % 300, 1060 + (i * 29) % 90, 120, 50, 6), fillStroke(ctx, '#8a5a4a', 5);
   [[180, '#5a6a8a'], [340, '#8a5a4a'], [480, '#4a6a4a']].forEach(([x, c]) => drawStick(ctx, C(LONDONER(c), { x, y: 1230, s: 280, face: { eyes: 'normal', mouth: 'flat', look: [.8, .3] }, arms: { L: [.3, -.2], R: { ik: [.02, -.68] } }, headTilt: .12 })));
-  HUD(ctx); tag(ctx, 'THE SOURCE', 540, 260, 84, '#5aa36a', INK, clamp(lt / .15)); tag(ctx, 'CALLS FOR SILENCE', 540, 390, 56, '#fff', INK, clamp((lt - .9) / .2));
+  HUD(ctx); tag(ctx, 'THE REPORTS', 540, 260, 84, '#5aa36a', INK, clamp(lt / .15)); tag(ctx, 'CALLS FOR SILENCE', 540, 390, 56, '#fff', INK, clamp((lt - .9) / .2));
 });
 // H1 - a court called it an act of God
 S(23.47, 26.10, 'whip', (ctx, lt, t) => {

@@ -182,11 +182,11 @@ function drawEl(ctx, x0, x1, y, bend = 0) {
   for (let x = x0 + 40; x < x1; x += 160) { const k = 1 - Math.pow((x - mid) / ((x1 - x0) / 2), 2); const dy = 160 * bend * k;
     line(ctx, x, y + 40 + dy, x + 30 * bend * k, y + 420, 16, '#4a5866'); }
 }
-function newspaper(ctx, x, y, w, h, headline, rot = 0, sub = 'LONDON, 1858') {
+function newspaper(ctx, x, y, w, h, headline, rot = 0, sub = 'LONDON, 1858', mast = 'THE DAILY NEWS') {
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
   rrect(ctx, -w / 2, -h / 2, w, h, 8); fillStroke(ctx, '#f1ead8', 7);
-  text(ctx, 'THE DAILY NEWS', 0, -h / 2 + 50, w * .07, INK, null, 0, 'Lora', 700); line(ctx, -w / 2 + 30, -h / 2 + 85, w / 2 - 30, -h / 2 + 85, 4);
-  text(ctx, headline, 0, -h / 2 + 170, w * (headline.length > 12 ? .1 : .13), INK, null, 0, 'Poppins', 700); text(ctx, sub, 0, -h / 2 + 250, w * .05, '#555', null, 0, 'Lora', 400);
+  text(ctx, mast, 0, -h / 2 + 50, w * .07, INK, null, 0, 'Lora', 700); line(ctx, -w / 2 + 30, -h / 2 + 85, w / 2 - 30, -h / 2 + 85, 4);
+  text(ctx, headline, 0, -h / 2 + 170, Math.min(w * (headline.length > 12 ? .1 : .13), (w - 70) / (headline.length * .66)), INK, null, 0, 'Poppins', 700); text(ctx, sub, 0, -h / 2 + 250, w * .05, '#555', null, 0, 'Lora', 400);
   for (let i = 0; i < 7; i++) { line(ctx, -w / 2 + 40, -h / 2 + 310 + i * 34, -w / 2 + 40 + (w - 80) * (i % 3 ? .45 : .95), -h / 2 + 310 + i * 34, 10, 'rgba(60,60,60,.35)');
     if (i % 3) line(ctx, w * .05, -h / 2 + 310 + i * 34, w / 2 - 40, -h / 2 + 310 + i * 34, 10, 'rgba(60,60,60,.35)'); }
   ctx.restore();

@@ -41,7 +41,7 @@ S(7.41, 10.73, 'whip', (ctx, lt, t) => {
 // D - the year without a summer
 S(10.73, 13.11, 'cut', (ctx, lt, t) => {
   ctx.fillStyle = '#4a4f5a'; ctx.fillRect(0, 0, W, H); const k = backOut(clamp(lt / .25));
-  ctx.save(); ctx.translate(540, 820); ctx.scale(k, k); newspaper(ctx, 0, 0, 760, 760, 'NO SUMMER', -.05, '1816'); ctx.restore();
+  ctx.save(); ctx.translate(540, 820); ctx.scale(k, k); newspaper(ctx, 0, 0, 760, 760, 'NO SUMMER', -.05, '1816', 'THE NEWS'); ctx.restore();
   HUD(ctx); snowfall(ctx, t, .6, 40); tag(ctx, 'THE YEAR WITHOUT A SUMMER', 540, 250, 50, QGOLD, INK, clamp((lt - .3) / .2));
 });
 // E - the cause: a volcano on the other side of the world (Mr. Question cameo)
