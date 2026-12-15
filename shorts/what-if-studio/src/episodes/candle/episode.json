@@ -33,7 +33,7 @@
   },
   {
    "beat": "line 4",
-   "text": "The limit: about 2.6 kilometers, in total darkness."
+   "text": "Any farther, it's dimmer than the faintest star, even in total darkness."
   },
   {
    "beat": "line 5",
@@ -98,6 +98,13 @@
    "note": "2015 test"
   },
   {
+   "id": "S14",
+   "size": "insert",
+   "set": "words",
+   "key": 14,
+   "note": "2015"
+  },
+  {
    "id": "S5",
    "size": "insert",
    "set": "schematic",
@@ -114,9 +121,9 @@
   {
    "id": "S7",
    "size": "insert",
-   "set": "stat",
+   "set": "schematic",
    "key": 14,
-   "note": "2.6 km"
+   "note": "candle fades below the faintest stars"
   },
   {
    "id": "S12",
@@ -179,6 +186,10 @@
    "at": "Astronomers"
   },
   {
+   "shot": "S14",
+   "at": "in"
+  },
+  {
    "shot": "S5",
    "at": "They"
   },
@@ -188,11 +199,11 @@
   },
   {
    "shot": "S7",
-   "at": "limit"
+   "at": "Any"
   },
   {
    "shot": "S12",
-   "at": "in"
+   "at": "even"
   },
   {
    "shot": "S8",
@@ -219,10 +230,6 @@
  "tail": 0.6,
  "sound": {
   "clips": {
-   "counter_tick": [
-    "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
-    1.6
-   ],
    "music": [
     "playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals",
     17.0
@@ -250,11 +257,6 @@
    [
     "S5+2",
     "sparkle",
-    0.12
-   ],
-   [
-    "S7+2",
-    "counter_tick",
     0.12
    ],
    [

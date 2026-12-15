@@ -38,7 +38,7 @@ const Photon: React.FC<{ t: number; x0: number; x1: number; y: number; i: number
 
 // ---------- S1: Pip on the roof at night, a candle far away (hook on screen) ----------
 export const S1 = say({ set: 'night', expr: [[0, 'neutral'], [14, 'shock']], look: 0.8, yaw: 0.3,
-  extra: (t) => <g opacity={0.6 + 0.4 * Math.sin(t / 3)}><circle cx={1190} cy={600} r={7} fill={FLAME} /><circle cx={1190} cy={600} r={22} fill={FLAME} opacity={0.3} /></g> });
+  extra: (t) => <g opacity={0.6 + 0.4 * Math.sin(t / 3)}><circle cx={1190} cy={600} r={12} fill={FLAME} /><circle cx={1190} cy={600} r={40} fill={FLAME} opacity={0.35} /><circle cx={1190} cy={600} r={80} fill={FLAME} opacity={0.12} /></g> });
 
 // ---------- S2: 2.6 km away ----------
 const Range: React.FC<{ t: number; label?: string }> = ({ t, label = '2.6 KM' }) => {
@@ -64,7 +64,8 @@ export const S2: React.FC<ShotProps> = ({ t }) => (
 // ---------- S3: the internet says 48 ----------
 export const S3 = words({ top: 'THE INTERNET SAYS', lines: ['48 KM'], colors: ['#F6EFE3'], sizes: [150], cross: true });
 // ---------- S4: astronomers tested it, 2015 ----------
-export const S4 = words({ top: 'ASTRONOMERS TESTED IT', lines: ['2015'], colors: [YELLOW], sizes: [190] });
+export const S4 = words({ lines: ['ASTRONOMERS', 'TESTED IT'], colors: ['#F6EFE3', YELLOW], sizes: [76, 90] });
+export const S14 = words({ top: 'IN', lines: ['2015'], colors: [YELLOW], sizes: [190] });
 
 // ---------- S5: candle vs the faintest stars ----------
 export const S5: React.FC<ShotProps> = ({ t }) => (
@@ -88,7 +89,17 @@ export const S6: React.FC<ShotProps> = ({ t }) => (
   </g>
 );
 // ---------- S7: the limit, 2.6 km ----------
-export const S7 = stat({ top: 'THE LIMIT', to: 2.6, decimals: 1, unit: 'KILOMETERS', dur: 12, size: 170, color: FLAME });
+export const S7: React.FC<ShotProps> = ({ t }) => {
+  const k = easeOut(clamp((t - 2) / 30));
+  return (
+    <g transform={camT(960, 470, 1.0)}>
+      <Schematic t={t + 240} />
+      <Stars t={t} n={12} dim={0.8} />
+      <g opacity={1 - 0.85 * k}><Candle x={lerp(800, 1100, k)} y={lerp(620, 520, k)} s={lerp(0.9, 0.25, k)} t={t} glow={1 - k} /></g>
+      <PopText x={960} y={170} t={t - 2} text="DIMMER THAN STARS" size={48} color={FLAME} />
+    </g>
+  );
+};
 // ---------- S12: total darkness ----------
 export const S12 = say({ set: 'night', expr: [[0, 'neutral']], look: 0.3, label: 'TOTAL DARKNESS', color: '#F6EFE3', size: 58, at: 2 });
 

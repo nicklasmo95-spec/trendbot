@@ -2,108 +2,116 @@
  "slug": "candle",
  "title": " ",
  "fps": 30,
- "total": 756,
+ "total": 800,
  "segments": [
   {
    "shot": "S1",
    "a": 0,
-   "b": 33,
+   "b": 35,
    "t0": 0,
-   "t1": 33,
+   "t1": 35,
    "line": "You can see one candle"
   },
   {
    "shot": "S2",
-   "a": 33,
-   "b": 107,
+   "a": 35,
+   "b": 112,
    "t0": 0,
-   "t1": 74,
+   "t1": 77,
    "line": "from 2.6 kilometers away."
   },
   {
    "shot": "S3",
-   "a": 107,
-   "b": 161,
+   "a": 112,
+   "b": 171,
    "t0": 0,
-   "t1": 54,
+   "t1": 59,
    "line": "The internet says 48."
   },
   {
    "shot": "S4",
-   "a": 161,
-   "b": 250,
+   "a": 171,
+   "b": 208,
    "t0": 0,
-   "t1": 89,
-   "line": "Astronomers tested it in 2015."
+   "t1": 37,
+   "line": "Astronomers tested it"
+  },
+  {
+   "shot": "S14",
+   "a": 208,
+   "b": 265,
+   "t0": 0,
+   "t1": 57,
+   "line": "in 2015."
   },
   {
    "shot": "S5",
-   "a": 250,
-   "b": 305,
+   "a": 265,
+   "b": 320,
    "t0": 0,
    "t1": 55,
    "line": "They compared a candle flame with"
   },
   {
    "shot": "S6",
-   "a": 305,
-   "b": 372,
+   "a": 320,
+   "b": 392,
    "t0": 0,
-   "t1": 67,
+   "t1": 72,
    "line": "the faintest stars your eye can see."
   },
   {
    "shot": "S7",
-   "a": 372,
-   "b": 452,
+   "a": 392,
+   "b": 480,
    "t0": 0,
-   "t1": 80,
-   "line": "The limit: about 2.6 kilometers,"
+   "t1": 88,
+   "line": "Any farther, it's dimmer than the faintest star,"
   },
   {
    "shot": "S12",
-   "a": 452,
-   "b": 500,
+   "a": 480,
+   "b": 531,
    "t0": 0,
-   "t1": 48,
-   "line": "in total darkness."
+   "t1": 51,
+   "line": "even in total darkness."
   },
   {
    "shot": "S8",
-   "a": 500,
-   "b": 536,
+   "a": 531,
+   "b": 575,
    "t0": 0,
-   "t1": 36,
+   "t1": 44,
    "line": "Your eye can react to just"
   },
   {
    "shot": "S13",
-   "a": 536,
-   "b": 593,
+   "a": 575,
+   "b": 635,
    "t0": 0,
-   "t1": 57,
+   "t1": 60,
    "line": "a handful of light particles."
   },
   {
    "shot": "S9",
-   "a": 593,
-   "b": 666,
+   "a": 635,
+   "b": 710,
    "t0": 0,
-   "t1": 73,
+   "t1": 75,
    "line": "I live near a city, so I've never seen it."
   },
   {
    "shot": "S10",
-   "a": 666,
-   "b": 711,
+   "a": 710,
+   "b": 755,
    "t0": 0,
    "t1": 45,
    "line": "Light pollution wins."
   },
   {
    "shot": "S11",
-   "a": 711,
-   "b": 756,
+   "a": 755,
+   "b": 800,
    "t0": 0,
    "t1": 45,
    "line": "But on a dark night,"
@@ -114,7 +122,7 @@
    "id": "S1",
    "size": "medium",
    "key": 14,
-   "len": 33,
+   "len": 35,
    "first": 0,
    "line": "You can see one candle",
    "note": "Pip on the roof, a candle far away"
@@ -123,8 +131,8 @@
    "id": "S2",
    "size": "insert",
    "key": 14,
-   "len": 74,
-   "first": 33,
+   "len": 77,
+   "first": 35,
    "line": "from 2.6 kilometers away.",
    "note": "candle at 2.6 km"
   },
@@ -132,8 +140,8 @@
    "id": "S3",
    "size": "insert",
    "key": 14,
-   "len": 54,
-   "first": 107,
+   "len": 59,
+   "first": 112,
    "line": "The internet says 48.",
    "note": "48 km? crossed"
   },
@@ -141,17 +149,26 @@
    "id": "S4",
    "size": "insert",
    "key": 14,
-   "len": 89,
-   "first": 161,
-   "line": "Astronomers tested it in 2015.",
+   "len": 37,
+   "first": 171,
+   "line": "Astronomers tested it",
    "note": "2015 test"
+  },
+  {
+   "id": "S14",
+   "size": "insert",
+   "key": 14,
+   "len": 57,
+   "first": 208,
+   "line": "in 2015.",
+   "note": "2015"
   },
   {
    "id": "S5",
    "size": "insert",
    "key": 14,
    "len": 55,
-   "first": 250,
+   "first": 265,
    "line": "They compared a candle flame with",
    "note": "candle flame vs faint stars"
   },
@@ -159,8 +176,8 @@
    "id": "S6",
    "size": "insert",
    "key": 14,
-   "len": 67,
-   "first": 305,
+   "len": 72,
+   "first": 320,
    "line": "the faintest stars your eye can see.",
    "note": "eye and the faintest star"
   },
@@ -168,26 +185,26 @@
    "id": "S7",
    "size": "insert",
    "key": 14,
-   "len": 80,
-   "first": 372,
-   "line": "The limit: about 2.6 kilometers,",
-   "note": "2.6 km"
+   "len": 88,
+   "first": 392,
+   "line": "Any farther, it's dimmer than the faintest star,",
+   "note": "candle fades below the faintest stars"
   },
   {
    "id": "S12",
    "size": "close-up",
    "key": 14,
-   "len": 48,
-   "first": 452,
-   "line": "in total darkness.",
+   "len": 51,
+   "first": 480,
+   "line": "even in total darkness.",
    "note": "no moon, no lights"
   },
   {
    "id": "S8",
    "size": "insert",
    "key": 14,
-   "len": 36,
-   "first": 500,
+   "len": 44,
+   "first": 531,
    "line": "Your eye can react to just",
    "note": "a few photons reach the eye"
   },
@@ -195,8 +212,8 @@
    "id": "S13",
    "size": "insert",
    "key": 14,
-   "len": 57,
-   "first": 536,
+   "len": 60,
+   "first": 575,
    "line": "a handful of light particles.",
    "note": "a handful of photons"
   },
@@ -204,8 +221,8 @@
    "id": "S9",
    "size": "close-up",
    "key": 14,
-   "len": 73,
-   "first": 593,
+   "len": 75,
+   "first": 635,
    "line": "I live near a city, so I've never seen it.",
    "note": "Pip in the city"
   },
@@ -214,7 +231,7 @@
    "size": "insert",
    "key": 14,
    "len": 45,
-   "first": 666,
+   "first": 710,
    "line": "Light pollution wins.",
    "note": "city glow drowns the candle"
   },
@@ -223,7 +240,7 @@
    "size": "close-up",
    "key": 14,
    "len": 45,
-   "first": 711,
+   "first": 755,
    "line": "But on a dark night,",
    "note": "loop: dark night"
   }
