@@ -45,6 +45,8 @@ export const say = (o: {
 /** Text that pops in and stays (FloatLabel fades after a second; this one holds for the whole shot). */
 export const PopText: React.FC<{ x: number; y: number; t: number; text: string; color?: string; size?: number; rot?: number }> = ({ x, y, t, text, color = YELLOW, size = 92, rot = 0 }) => {
   if (t < 0) return null;
+  // never wider than the frame, even with the pop overshoot and a slow camera zoom (QA: brain-freeze, snot, candle)
+  size = Math.min(size, 780 / Math.max(1, text.length));
   return (
     <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${backOut(clamp(t / 7))})`}>
       <text textAnchor="middle" fontFamily={FONT.title} fontWeight={800} fontSize={size} fill={color} stroke="#1A1230" strokeWidth={14} paintOrder="stroke" strokeLinejoin="round">{text}</text>

@@ -27,7 +27,7 @@ const Eye: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => (
 const Stars: React.FC<{ t: number; n?: number; dim?: number }> = ({ t, n = 14, dim = 1 }) => (
   <g>
     {Array.from({ length: n }).map((_, i) => (
-      <circle key={i} cx={720 + rnd(3, i) * 480} cy={170 + rnd(5, i) * 260} r={2 + rnd(7, i) * 4} fill="#FFFFFF" opacity={dim * (0.4 + 0.6 * Math.abs(Math.sin(t / 6 + i)))} />
+      <circle key={i} cx={720 + rnd(3, i) * 480} cy={270 + rnd(5, i) * 200} r={2 + rnd(7, i) * 4} fill="#FFFFFF" opacity={dim * (0.4 + 0.6 * Math.abs(Math.sin(t / 6 + i)))} />
     ))}
   </g>
 );
@@ -38,7 +38,7 @@ const Photon: React.FC<{ t: number; x0: number; x1: number; y: number; i: number
 
 // ---------- S1: Pip on the roof at night, a candle far away (hook on screen) ----------
 export const S1 = say({ set: 'night', expr: [[0, 'neutral'], [14, 'shock']], look: 0.8, yaw: 0.3,
-  extra: (t) => <g opacity={0.6 + 0.4 * Math.sin(t / 3)}><circle cx={1190} cy={600} r={12} fill={FLAME} /><circle cx={1190} cy={600} r={40} fill={FLAME} opacity={0.35} /><circle cx={1190} cy={600} r={80} fill={FLAME} opacity={0.12} /></g> });
+  extra: (t) => <g opacity={0.6 + 0.4 * Math.sin(t / 3)}><circle cx={1190} cy={590} r={70} fill={FLAME} opacity={0.15} /><Candle x={1190} y={660} s={0.55} t={t} /></g> });
 
 // ---------- S2: 2.6 km away ----------
 const Range: React.FC<{ t: number; label?: string }> = ({ t, label = '2.6 KM' }) => {
