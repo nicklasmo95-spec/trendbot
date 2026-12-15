@@ -28,10 +28,10 @@ const Photons: React.FC<{ t: number; x: number; y: number; n?: number; spread?: 
 );
 
 // ---------- S1: Pip glowing faintly in the dark ----------
-export const S1 = say({ set: 'night', expr: [[0, 'neutral'], [16, 'shock']], look: 0.2, glint: 0.4, glintColor: GLOW, extra: (t) => <Aura t={t} k={clamp(t / 10)} /> });
+export const S1 = say({ set: 'night', expr: [[0, 'neutral'], [16, 'shock']], look: 0.2, glint: 0.4, glintColor: GLOW, extra: (t) => <Aura t={t} k={0.6 + 0.4 * clamp(t / 10)} /> });
 
 // ---------- S2: 1,000x too faint ----------
-export const S2 = stat({ top: 'YOUR GLOW IS', to: 1000, suffix: 'x', unit: 'TOO FAINT TO SEE', dur: 12, color: GLOW, size: 130 });
+export const S2 = stat({ top: 'YOUR GLOW IS', to: 1000, suffix: 'x', unit: 'TOO FAINT', dur: 5, color: GLOW, size: 130 });
 
 // ---------- S3: 2009, Japan ----------
 export const S3 = words({ top: 'SCIENTISTS IN JAPAN', lines: ['2009'], colors: [YELLOW], sizes: [190] });

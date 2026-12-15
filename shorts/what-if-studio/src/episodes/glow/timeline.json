@@ -2,111 +2,111 @@
  "slug": "glow",
  "title": " ",
  "fps": 30,
- "total": 697,
+ "total": 689,
  "segments": [
   {
    "shot": "S1",
    "a": 0,
-   "b": 60,
+   "b": 61,
    "t0": 0,
-   "t1": 60,
+   "t1": 61,
    "line": "Your body glows right now, 1,000"
   },
   {
    "shot": "S2",
-   "a": 60,
-   "b": 114,
+   "a": 61,
+   "b": 117,
    "t0": 0,
-   "t1": 54,
+   "t1": 56,
    "line": "times too faint to see."
   },
   {
    "shot": "S3",
-   "a": 114,
+   "a": 117,
    "b": 186,
    "t0": 0,
-   "t1": 72,
+   "t1": 69,
    "line": "In 2009, Japanese scientists"
   },
   {
    "shot": "S4",
    "a": 186,
-   "b": 249,
+   "b": 246,
    "t0": 0,
-   "t1": 63,
+   "t1": 60,
    "line": "filmed people in total darkness"
   },
   {
    "shot": "S13",
-   "a": 249,
-   "b": 304,
+   "a": 246,
+   "b": 301,
    "t0": 0,
    "t1": 55,
    "line": "with a super-sensitive camera."
   },
   {
    "shot": "S5",
-   "a": 304,
-   "b": 365,
+   "a": 301,
+   "b": 359,
    "t0": 0,
-   "t1": 61,
+   "t1": 58,
    "line": "Their faces glowed the most."
   },
   {
    "shot": "S6",
-   "a": 365,
-   "b": 411,
+   "a": 359,
+   "b": 406,
    "t0": 0,
-   "t1": 46,
-   "line": "Your cells give off light"
+   "t1": 47,
+   "line": "Your cells give off light as"
   },
   {
    "shot": "S7",
-   "a": 411,
-   "b": 472,
+   "a": 406,
+   "b": 469,
    "t0": 0,
-   "t1": 61,
-   "line": "as a side effect of burning energy."
+   "t1": 63,
+   "line": "a side effect of burning energy."
   },
   {
    "shot": "S8",
-   "a": 472,
-   "b": 543,
+   "a": 469,
+   "b": 538,
    "t0": 0,
-   "t1": 71,
-   "line": "It even peaks around 4 p.m.."
+   "t1": 69,
+   "line": "It even peaks around 4 p.m."
   },
   {
    "shot": "S9",
-   "a": 543,
-   "b": 614,
+   "a": 538,
+   "b": 611,
    "t0": 0,
-   "t1": 71,
+   "t1": 73,
    "line": "I stared at my hand in a pitch-black room."
   },
   {
    "shot": "S10",
-   "a": 614,
-   "b": 638,
+   "a": 611,
+   "b": 636,
    "t0": 0,
-   "t1": 24,
+   "t1": 25,
    "line": "Nothing."
   },
   {
    "shot": "S11",
-   "a": 638,
-   "b": 667,
+   "a": 636,
+   "b": 661,
    "t0": 0,
-   "t1": 29,
-   "line": "Your eyes are just too weak,"
+   "t1": 25,
+   "line": "Your eyes can't catch"
   },
   {
    "shot": "S12",
-   "a": 667,
-   "b": 697,
+   "a": 661,
+   "b": 689,
    "t0": 0,
-   "t1": 30,
-   "line": "so"
+   "t1": 28,
+   "line": "it, but"
   }
  ],
  "shots": [
@@ -114,7 +114,7 @@
    "id": "S1",
    "size": "close-up",
    "key": 14,
-   "len": 60,
+   "len": 61,
    "first": 0,
    "line": "Your body glows right now, 1,000",
    "note": "Pip glows faintly in the dark"
@@ -123,8 +123,8 @@
    "id": "S2",
    "size": "insert",
    "key": 14,
-   "len": 54,
-   "first": 60,
+   "len": 56,
+   "first": 61,
    "line": "times too faint to see.",
    "note": "1,000x too faint"
   },
@@ -132,8 +132,8 @@
    "id": "S3",
    "size": "insert",
    "key": 14,
-   "len": 72,
-   "first": 114,
+   "len": 69,
+   "first": 117,
    "line": "In 2009, Japanese scientists",
    "note": "2009 / Japan"
   },
@@ -141,7 +141,7 @@
    "id": "S4",
    "size": "insert",
    "key": 14,
-   "len": 63,
+   "len": 60,
    "first": 186,
    "line": "filmed people in total darkness",
    "note": "camera films a figure in the dark"
@@ -151,7 +151,7 @@
    "size": "insert",
    "key": 14,
    "len": 55,
-   "first": 249,
+   "first": 246,
    "line": "with a super-sensitive camera.",
    "note": "super-sensitive camera"
   },
@@ -159,8 +159,8 @@
    "id": "S5",
    "size": "insert",
    "key": 14,
-   "len": 61,
-   "first": 304,
+   "len": 58,
+   "first": 301,
    "line": "Their faces glowed the most.",
    "note": "face glows most"
   },
@@ -168,35 +168,35 @@
    "id": "S6",
    "size": "insert",
    "key": 14,
-   "len": 46,
-   "first": 365,
-   "line": "Your cells give off light",
+   "len": 47,
+   "first": 359,
+   "line": "Your cells give off light as",
    "note": "a cell gives off photons"
   },
   {
    "id": "S7",
    "size": "insert",
    "key": 14,
-   "len": 61,
-   "first": 411,
-   "line": "as a side effect of burning energy.",
+   "len": 63,
+   "first": 406,
+   "line": "a side effect of burning energy.",
    "note": "SIDE EFFECT stamp"
   },
   {
    "id": "S8",
    "size": "insert",
    "key": 14,
-   "len": 71,
-   "first": 472,
-   "line": "It even peaks around 4 p.m..",
+   "len": 69,
+   "first": 469,
+   "line": "It even peaks around 4 p.m.",
    "note": "brightest at 4 p.m."
   },
   {
    "id": "S9",
    "size": "close-up",
    "key": 14,
-   "len": 71,
-   "first": 543,
+   "len": 73,
+   "first": 538,
    "line": "I stared at my hand in a pitch-black room.",
    "note": "Pip stares at his hand"
   },
@@ -204,8 +204,8 @@
    "id": "S10",
    "size": "close-up",
    "key": 14,
-   "len": 24,
-   "first": 614,
+   "len": 25,
+   "first": 611,
    "line": "Nothing.",
    "note": "NOTHING."
   },
@@ -213,18 +213,18 @@
    "id": "S11",
    "size": "insert",
    "key": 14,
-   "len": 29,
-   "first": 638,
-   "line": "Your eyes are just too weak,",
+   "len": 25,
+   "first": 636,
+   "line": "Your eyes can't catch",
    "note": "glow vs what the eye needs"
   },
   {
    "id": "S12",
    "size": "close-up",
    "key": 14,
-   "len": 30,
-   "first": 667,
-   "line": "so",
+   "len": 28,
+   "first": 661,
+   "line": "it, but",
    "note": "loop: glowing Pip"
   }
  ],
