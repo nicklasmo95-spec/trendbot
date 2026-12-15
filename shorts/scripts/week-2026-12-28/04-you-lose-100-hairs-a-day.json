@@ -1,0 +1,138 @@
+{
+  "title": "You lose 100 hairs a day",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "you-lose-100-hairs-a-day",
+  "youtube": {
+    "title": "You Lose 100 Hairs a Day. Why Aren't You Bald? #Shorts",
+    "description": "Shedding 50 to 100 scalp hairs a day is normal, according to the American Academy of Dermatology. You have around 100,000 hairs on your head, and each follicle runs its own cycle: a growing phase of roughly 2 to 7 years, a short transition, then a resting phase before the hair sheds and a new one takes its place. At any time about 85-90% of hairs are growing.\n\nSources: American Academy of Dermatology, 'Do you have hair loss or hair shedding?'; Cleveland Clinic, 'Hair growth cycle'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "hair loss",
+      "hair growth",
+      "hair shedding",
+      "bald",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "You lose up to 100 hairs every single day.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "-100",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Every day"
+      },
+      "keywords": [
+        "100",
+        "hairs"
+      ]
+    },
+    {
+      "text": "So why aren't you bald? Because you have around 100,000 on your head.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 100000,
+        "suffix": "",
+        "label": "Hairs on your head"
+      },
+      "keywords": [
+        "100,000",
+        "bald"
+      ]
+    },
+    {
+      "text": "Each hair grows for two to seven years, then rests, then falls out.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "2-7 yrs",
+        "label": "One hair's life"
+      },
+      "keywords": [
+        "two",
+        "seven",
+        "falls"
+      ]
+    },
+    {
+      "text": "Each follicle runs its own clock, so only one in ten rests at once.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 10,
+        "suffix": "%",
+        "label": "Resting now"
+      },
+      "keywords": [
+        "one",
+        "ten",
+        "resting"
+      ]
+    },
+    {
+      "text": "And a new hair is already growing in the same spot, pushing the old one out.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "grow",
+          "word": "NEW",
+          "cuts": true,
+          "cut0": 4
+        },
+        "headline": "Replaced"
+      },
+      "keywords": [
+        "new",
+        "pushing"
+      ]
+    },
+    {
+      "text": "I used to panic about the hair in my brush. Turns out it's just the rotation.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "?!",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Just rotation"
+      },
+      "keywords": [
+        "panic",
+        "rotation"
+      ]
+    },
+    {
+      "text": "So relax, even though",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug",
+          "word": "OK",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Relax"
+      },
+      "keywords": [
+        "relax"
+      ]
+    }
+  ]
+}

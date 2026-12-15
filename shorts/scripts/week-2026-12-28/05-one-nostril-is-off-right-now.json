@@ -1,0 +1,138 @@
+{
+  "title": "One of your nostrils is barely working",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "one-nostril-is-off-right-now",
+  "youtube": {
+    "title": "Which Nostril Are You Breathing Through Right Now? #Shorts",
+    "description": "Most people have a nasal cycle: the tissue inside each nostril swells and shrinks in turn, so one side carries more air while the other rests, swapping every few hours. Total airflow stays about the same, which is why you rarely notice. Test it by holding a finger or a cold spoon under your nose.\n\nSources: Kahana-Zweig R. et al. (2016) PLoS ONE 11(10): e0162918, 'Measuring and characterizing the human nasal cycle'; Pendolino A.L. et al. (2018) European Archives of Oto-Rhino-Laryngology, 'The nasal cycle: a comprehensive review'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "nasal cycle",
+      "nose",
+      "breathing",
+      "nostril",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Right now, one of your two nostrils is barely working.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sniff",
+          "word": "1 OF 2",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Barely working"
+      },
+      "keywords": [
+        "one",
+        "two",
+        "nostrils"
+      ]
+    },
+    {
+      "text": "Hold a finger under your nose and breathe out. One side flows more.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "TRY",
+        "label": "Test it"
+      },
+      "keywords": [
+        "finger",
+        "breathe"
+      ]
+    },
+    {
+      "text": "It's called the nasal cycle. Tissue inside each nostril swells, then shrinks.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sniff",
+          "word": "SWELL",
+          "cuts": true,
+          "cut0": 2
+        },
+        "headline": "Nasal cycle"
+      },
+      "keywords": [
+        "nasal",
+        "cycle",
+        "swells"
+      ]
+    },
+    {
+      "text": "Every few hours, the sides swap, so one nostril rests while the other works.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 2,
+        "suffix": " sides",
+        "label": "Taking turns"
+      },
+      "keywords": [
+        "swap",
+        "rests",
+        "works"
+      ]
+    },
+    {
+      "text": "Most people have it and never notice, because total airflow stays about the same.",
+      "visual": {
+        "type": "stick",
+        "pose": "shrug",
+        "bubble": "?",
+        "label": "Never noticed"
+      },
+      "keywords": [
+        "most",
+        "airflow"
+      ]
+    },
+    {
+      "text": "I just tried it. My left side is the lazy one right now.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "peek",
+          "word": "LEFT",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Lazy side"
+      },
+      "keywords": [
+        "left",
+        "lazy"
+      ]
+    },
+    {
+      "text": "Go on, check yours, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "sniff",
+          "word": "?",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Your turn"
+      },
+      "keywords": [
+        "check"
+      ]
+    }
+  ]
+}

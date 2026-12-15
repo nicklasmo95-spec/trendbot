@@ -1,0 +1,137 @@
+{
+  "title": "You could see a candle 2.6 km away",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "you-could-see-a-candle-2-6-km-away",
+  "youtube": {
+    "title": "How Far Away Can You See a Candle? #Shorts",
+    "description": "The internet claim is 48 km (30 miles). In 2015 astronomers Kevin Krisciunas and Don Carona measured a candle's brightness with a CCD camera and compared it with the faintest stars people can see: a candle flame is visible to the naked eye up to about 2.6 km (1.6 miles) away in true darkness. The eye's rod cells can respond to just a handful of photons.\n\nSources: Krisciunas K., Carona D. (2015) 'At what distance can the human eye detect a candle flame?', arXiv:1507.06270; Hecht S., Shlaer S., Pirenne M.H. (1942) J. General Physiology 25(6):819-840.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "eyesight",
+      "human eye",
+      "candle",
+      "night vision",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "You can see one candle from 2.6 kilometers away.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "squint",
+          "word": "2.6 KM",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "One candle"
+      },
+      "keywords": [
+        "2.6",
+        "kilometers",
+        "candle"
+      ]
+    },
+    {
+      "text": "Not 48 kilometers, like the internet says. Astronomers actually measured it in 2015.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 48,
+        "suffix": " km",
+        "label": "The myth"
+      },
+      "keywords": [
+        "48",
+        "2015"
+      ]
+    },
+    {
+      "text": "They compared a candle's brightness with the faintest stars people can see.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "*",
+        "label": "Candle vs stars"
+      },
+      "keywords": [
+        "stars",
+        "faintest"
+      ]
+    },
+    {
+      "text": "Result: about 2.6 kilometers, in total darkness, with no moon and no streetlights.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 2.6,
+        "suffix": " km",
+        "label": "The real limit"
+      },
+      "keywords": [
+        "2.6",
+        "darkness"
+      ]
+    },
+    {
+      "text": "It works because your eye can react to just a handful of light particles.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "!",
+          "cuts": true,
+          "cut0": 4
+        },
+        "headline": "A few photons"
+      },
+      "keywords": [
+        "handful",
+        "light"
+      ]
+    },
+    {
+      "text": "I live near a city, so I've never seen anything close. Light pollution kills it.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shrug",
+          "word": "CITY",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Light pollution"
+      },
+      "keywords": [
+        "city",
+        "pollution"
+      ]
+    },
+    {
+      "text": "Find a dark sky on a clear night, and",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "peek",
+          "word": "DARK",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Dark sky"
+      },
+      "keywords": [
+        "dark"
+      ]
+    }
+  ]
+}

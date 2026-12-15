@@ -1,0 +1,135 @@
+{
+  "title": "Your body glows in the dark",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "your-body-glows-in-the-dark",
+  "youtube": {
+    "title": "Your Body Glows in the Dark. Why Can't You See It? #Shorts",
+    "description": "Your body gives off visible light all the time - about 1,000 times too faint for your eyes. In 2009 Japanese researchers photographed five men in total darkness with an ultra-sensitive camera: faces glowed most, and the glow followed a daily rhythm (lowest around 10 a.m., highest around 4 p.m.). The light comes from metabolic reactions involving free radicals.\n\nSource: Kobayashi M., Kikuchi D., Okamura H. (2009) PLoS ONE 4(7): e6256, 'Imaging of ultraweak spontaneous photon emission from human body displaying diurnal rhythm'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "glow in the dark",
+      "biophotons",
+      "bioluminescence",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Your body glows right now, 1,000 times too faint to see.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "GLOW",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "You glow"
+      },
+      "keywords": [
+        "glows",
+        "1,000"
+      ]
+    },
+    {
+      "text": "In 2009, Japanese researchers filmed five men in total darkness with an ultra-sensitive camera.",
+      "visual": {
+        "type": "counter",
+        "from": 1990,
+        "to": 2009,
+        "suffix": "",
+        "label": "Total darkness"
+      },
+      "keywords": [
+        "2009",
+        "darkness"
+      ]
+    },
+    {
+      "text": "Their faces glowed the most.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "!",
+        "label": "Faces glow most"
+      },
+      "keywords": [
+        "faces"
+      ]
+    },
+    {
+      "text": "The light comes from your metabolism. Reactions in your cells release tiny bursts of photons.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "idea",
+          "word": "PHOTONS",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "Cells make light"
+      },
+      "keywords": [
+        "metabolism",
+        "photons"
+      ]
+    },
+    {
+      "text": "And it follows a daily rhythm: dimmest around 10 a.m., brightest around 4 p.m.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 16,
+        "suffix": ":00",
+        "label": "Brightest at 4 p.m."
+      },
+      "keywords": [
+        "10",
+        "4",
+        "rhythm"
+      ]
+    },
+    {
+      "text": "I stared at my hand in a pitch-black room. Nothing. Your eyes are just too weak.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "peek",
+          "word": "DARK",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Too weak to see"
+      },
+      "keywords": [
+        "pitch-black",
+        "weak"
+      ]
+    },
+    {
+      "text": "So you're a tiny light source, and",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "glow",
+          "word": "ON",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "Light source"
+      },
+      "keywords": [
+        "light"
+      ]
+    }
+  ]
+}

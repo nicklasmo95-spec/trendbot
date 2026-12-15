@@ -1,0 +1,135 @@
+{
+  "title": "One doctor cracked his knuckles for 60 years",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "knuckle-cracking-for-60-years",
+  "youtube": {
+    "title": "He Cracked His Knuckles for 60 Years. What Happened? #Shorts",
+    "description": "Dr. Donald Unger cracked the knuckles of his left hand at least twice a day for about 60 years and rarely cracked his right - then checked both hands for arthritis. Neither had it, and he won the 2009 Ig Nobel Prize in Medicine. In 2015 a real-time MRI caught the 'pop': a gas cavity forming in the fluid inside the joint. No study so far has linked habitual knuckle cracking to arthritis.\n\nSources: Unger D.L. (1998) Arthritis & Rheumatism 41(5):949-950, 'Does knuckle cracking lead to arthritis of the fingers?'; Kawchuk G.N. et al. (2015) PLoS ONE 10(4): e0119470, 'Real-time visualization of joint cavitation'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "knuckle cracking",
+      "arthritis",
+      "ig nobel",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "One doctor cracked the knuckles of one hand for 60 years.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "crack",
+          "word": "CRACK",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "60 years"
+      },
+      "keywords": [
+        "60",
+        "knuckles"
+      ]
+    },
+    {
+      "text": "Donald Unger cracked his left hand twice a day, but never his right.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "L vs R",
+        "label": "Left vs right"
+      },
+      "keywords": [
+        "left",
+        "right",
+        "twice"
+      ]
+    },
+    {
+      "text": "His mother said it caused arthritis, so he tested it.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "think",
+          "word": "?",
+          "cuts": true,
+          "cut0": 2
+        },
+        "headline": "Mom's warning"
+      },
+      "keywords": [
+        "arthritis",
+        "experiment"
+      ]
+    },
+    {
+      "text": "After about 60 years, neither hand had arthritis. It won him an Ig Nobel Prize.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 60,
+        "suffix": " yrs",
+        "label": "No arthritis"
+      },
+      "keywords": [
+        "neither",
+        "Ig",
+        "Nobel"
+      ]
+    },
+    {
+      "text": "The pop? A 2015 MRI filmed a gas bubble forming inside the joint.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "POP",
+          "cuts": true,
+          "cut0": 4
+        },
+        "headline": "Gas bubble"
+      },
+      "keywords": [
+        "2015",
+        "bubble"
+      ]
+    },
+    {
+      "text": "I crack mine all day, and so far no study has linked it to arthritis.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "crack",
+          "word": "CRACK",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "No link found"
+      },
+      "keywords": [
+        "arthritis"
+      ]
+    },
+    {
+      "text": "One hand is a tiny study, but",
+      "visual": {
+        "type": "stick",
+        "pose": "shrug",
+        "bubble": "1 hand",
+        "label": "Tiny study"
+      },
+      "keywords": [
+        "tiny"
+      ]
+    }
+  ]
+}

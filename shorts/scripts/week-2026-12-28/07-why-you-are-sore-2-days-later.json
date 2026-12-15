@@ -1,0 +1,140 @@
+{
+  "title": "Why you're sore 2 days after the gym",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "why-you-are-sore-2-days-later",
+  "youtube": {
+    "title": "Why Are You Sore 2 Days After the Gym? #Shorts",
+    "description": "Delayed onset muscle soreness (DOMS) peaks 24 to 72 hours after unfamiliar exercise. It isn't lactic acid: lactate is cleared within about an hour, and downhill running causes strong soreness with little lactate. The cause is microscopic damage to muscle fibres - especially from eccentric (lengthening) contractions - followed by inflammation and repair. Thanks to the repeated bout effect, the next similar session hurts less.\n\nSources: Cheung K., Hume P., Maxwell L. (2003) Sports Medicine 33(2):145-164, 'Delayed onset muscle soreness: treatment strategies and performance factors'; Schwane J.A. et al. (1983) Medicine & Science in Sports & Exercise 15(1):51-56; McHugh M.P. (2003) Scand. J. Medicine & Science in Sports 13(2):88-97.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "muscle soreness",
+      "DOMS",
+      "gym",
+      "lactic acid",
+      "new year fitness",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Your muscles hurt most two days after the gym. Why?",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "ache",
+          "word": "OUCH",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "2 days later"
+      },
+      "keywords": [
+        "two",
+        "days",
+        "hurt"
+      ]
+    },
+    {
+      "text": "Most people blame lactic acid. But it's gone from your muscles within about an hour.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 1,
+        "suffix": " hour",
+        "label": "Lactic acid: gone"
+      },
+      "keywords": [
+        "lactic",
+        "hour"
+      ]
+    },
+    {
+      "text": "The real cause is tiny tears in your muscle fibers under load.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "lift",
+          "word": "RIP",
+          "cuts": true,
+          "cut0": 2
+        },
+        "headline": "Tiny tears"
+      },
+      "keywords": [
+        "tears",
+        "fibers",
+        "stretch"
+      ]
+    },
+    {
+      "text": "Walking downhill or lowering a weight does it most.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "DOWN",
+        "label": "Lowering = worst"
+      },
+      "keywords": [
+        "downhill",
+        "lowering"
+      ]
+    },
+    {
+      "text": "Your body repairs the damage with inflammation, and that peaks one to three days later.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 3,
+        "suffix": " days",
+        "label": "Repair peak"
+      },
+      "keywords": [
+        "inflammation",
+        "one",
+        "three"
+      ]
+    },
+    {
+      "text": "I skipped leg day for a month and limped all week. The next session hurt less.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "ache",
+          "word": "OUCH",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Next time: less"
+      },
+      "keywords": [
+        "skipped",
+        "less"
+      ]
+    },
+    {
+      "text": "So if you're starting the gym in January, remember",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "lift",
+          "word": "JAN",
+          "cuts": true,
+          "cut0": 6
+        },
+        "headline": "New year"
+      },
+      "keywords": [
+        "January"
+      ]
+    }
+  ]
+}

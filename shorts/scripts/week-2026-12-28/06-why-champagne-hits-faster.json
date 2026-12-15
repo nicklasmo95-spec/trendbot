@@ -1,0 +1,135 @@
+{
+  "title": "Why champagne hits you faster",
+  "style": "inside_out",
+  "lang": "en",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+8%",
+  "slug": "why-champagne-hits-faster",
+  "youtube": {
+    "title": "Why Does Champagne Hit You Faster? #Shorts",
+    "description": "In a 2003 study at the University of Surrey, the same volunteers drank fizzy champagne and the same champagne de-gassed. Five minutes after drinking, blood alcohol was about a third higher with the bubbles, and the volunteers did worse on reaction tests. The researchers suggest the gas speeds the drink out of the stomach into the small intestine, where alcohol is absorbed much faster. This is a science fact, not drinking advice: enjoy responsibly and never drink and drive.\n\nSource: Ridout F., Gould S., Nunes C., Hindmarch I. (2003) Alcohol and Alcoholism 38(4):381-385, 'The effects of carbon dioxide in champagne on psychometric performance and blood-alcohol concentration'.\n\n#Shorts #science #humanbody #biology",
+    "tags": [
+      "Shorts",
+      "champagne",
+      "new year",
+      "bubbles",
+      "alcohol science",
+      "human body",
+      "science facts",
+      "biology"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Twelve people drank champagne, fizzy and flat. The bubbles won.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "gulp",
+          "word": "FIZZ",
+          "cuts": true,
+          "cut0": 0
+        },
+        "headline": "Fizzy vs flat"
+      },
+      "keywords": [
+        "twelve",
+        "fizzy",
+        "flat"
+      ]
+    },
+    {
+      "text": "In 2003, researchers in England gave the same volunteers both versions, on different days.",
+      "visual": {
+        "type": "counter",
+        "from": 1990,
+        "to": 2003,
+        "suffix": "",
+        "label": "Same people, same drink"
+      },
+      "keywords": [
+        "2003",
+        "both"
+      ]
+    },
+    {
+      "text": "Five minutes later, blood alcohol was about a third higher with the bubbles.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 33,
+        "suffix": "%",
+        "label": "Higher with bubbles"
+      },
+      "keywords": [
+        "five",
+        "third",
+        "bubbles"
+      ]
+    },
+    {
+      "text": "They also did worse on reaction tests.",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "shock",
+          "word": "SLOW",
+          "cuts": true,
+          "cut0": 3
+        },
+        "headline": "Slower reactions"
+      },
+      "keywords": [
+        "worse",
+        "reaction"
+      ]
+    },
+    {
+      "text": "The likely reason: the gas pushes the drink out of your stomach sooner.",
+      "visual": {
+        "type": "stick",
+        "pose": "point",
+        "bubble": "CO2",
+        "label": "Gas speeds it up"
+      },
+      "keywords": [
+        "gas",
+        "stomach"
+      ]
+    },
+    {
+      "text": "And your gut absorbs alcohol much faster than your stomach does.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 2,
+        "suffix": " x",
+        "label": "Gut absorbs faster"
+      },
+      "keywords": [
+        "gut",
+        "faster"
+      ]
+    },
+    {
+      "text": "So I'm sipping my New Year's toast slowly this year, because",
+      "visual": {
+        "type": "scene3d",
+        "scene": "figure",
+        "params": {
+          "action": "gulp",
+          "word": "SIP",
+          "cuts": true,
+          "cut0": 5
+        },
+        "headline": "Sip slowly"
+      },
+      "keywords": [
+        "sipping",
+        "slowly"
+      ]
+    }
+  ]
+}
