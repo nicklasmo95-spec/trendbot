@@ -264,11 +264,11 @@
  ],
  "fx": [],
  "audio": {
-  "voice": "brain-freeze/voice.wav",
-  "sfx": "brain-freeze/sfx.wav",
   "voiceVol": 0.8,
   "sfxVol": 0.3222,
-  "music": "brain-freeze/music.wav",
-  "musicVol": 0.0951
+  "musicVol": 0.0951,
+  "voice": "brain-freeze/voice.wav",
+  "sfx": "brain-freeze/sfx.wav",
+  "music": "brain-freeze/music.wav"
  }
 }

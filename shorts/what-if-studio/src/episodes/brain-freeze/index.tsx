@@ -13,5 +13,5 @@ export const brainFreeze = defineEpisode("BrainFreeze", {
   vertical: true,
   words: words as Word[],
   keys: ["brain", "pain", "freeze", "hurts", "sensors", "ice", "cold", "roof", "artery", "widens", "blood", "nerves", "forehead", "13", "volunteers", "fix", "tongue", "works"],
-  Screen: hookScreen("YOUR BRAIN\nCAN'T FEEL\nPAIN", until),
+  Screen: hookScreen("YOUR BRAIN\nCAN'T FEEL PAIN", until),
 });

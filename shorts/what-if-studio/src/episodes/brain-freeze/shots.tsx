@@ -1,6 +1,6 @@
 import React from 'react';
 import { Schematic, SCH, SchLabel, camT, kf, clamp, lerp, easeOut, rnd, toWorld, ShotProps, Pose } from '../../engine';
-import { say, stat, words, roof, PopText, HeadProfile, YELLOW, ORANGE, CYAN, RED } from '../factkit';
+import { say, stat, words, roof, PopText, HeadProfile, Stamp, YELLOW, ORANGE, CYAN, RED } from '../factkit';
 
 // "Your brain can't feel pain, but brain freeze still hurts." Fact Short in the What If look.
 
@@ -20,7 +20,7 @@ const hand = (p: Pose) => toWorld(p, { x: 70, y: -40 });
 
 // ---------- S1: an ice cream, a big bite, then the freeze ----------
 export const S1 = roof({
-  x: 920, expr: [[0, 'happy'], [14, 'oops']], zoom: [1.3, 1.36], camY: 560,
+  x: 920, expr: [[0, 'happy'], [14, 'oops']], zoom: [1.05, 1.1], camY: 560,
   keys: [
     { f: 0, p: { armR: { a: 120, b: 70 }, armL: { a: 12, b: -6 } } },
     { f: 14, p: { armL: { a: 150, b: 110 }, headTilt: -10 }, ease: easeOut },
@@ -39,9 +39,10 @@ export const S2 = say({ set: 'roof', expr: [[0, 'oops']], glint: 0.5, glintColor
 
 // ---------- S3: the brain itself: zero pain sensors ----------
 export const S3: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(960, 470, 1.0)}>
+  <g transform={camT(960, 470, kf(t, [[0, 1.0], [36, 1.0], [42, 1.12], [79, 1.14]]))}>
     <Schematic t={t} />
     <HeadProfile dy={-60} neck={false} t={t + 10} brain="#F6A6B8" brainFill={0.25} />
+    <Stamp x={960} y={420} t={t - 40} text="0" size={110} />
     <PopText x={960} y={190} t={t - 2} text="NO PAIN SENSORS" size={60} color={YELLOW} />
   </g>
 );
@@ -64,10 +65,10 @@ const Artery: React.FC<{ w: number; flow?: number; t: number }> = ({ w, flow = 0
   </g>
 );
 export const S5: React.FC<ShotProps> = ({ t }) => (
-  <g transform={camT(960, 470, 1.0)}>
+  <g transform={camT(960, 470, kf(t, [[0, 1.0], [34, 1.0], [40, 1.14], [73, 1.16]]))}>
     <Schematic t={t + 40} />
     <HeadProfile dy={-60} neck={false} t={20}>
-      <Artery w={lerp(8, 26, easeOut(clamp((t - 6) / 20)))} t={t} />
+      <Artery w={lerp(8, 26, easeOut(clamp((t - 6) / 20))) + (t > 36 ? 10 * Math.sin(clamp((t - 36) / 10) * Math.PI) : 0)} t={t} />
     </HeadProfile>
     <PopText x={960} y={170} t={t - 4} text="ARTERY WIDENS" size={62} color={BLOOD} />
   </g>
