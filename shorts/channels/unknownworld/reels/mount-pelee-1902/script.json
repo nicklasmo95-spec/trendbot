@@ -1,0 +1,110 @@
+{
+  "title": "28,000 died. One survivor was locked in jail.",
+  "slug": "mount-pelee-1902",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+10%",
+  "lang": "en",
+  "style": "stick_figure",
+  "case": 24,
+  "youtube": {
+    "title": "28,000 Died. One Survivor Was Locked in a Jail Cell. (Mount Pelée) #shorts",
+    "description": "On the morning of 8 May 1902 Mount Pelée on Martinique released a pyroclastic flow that destroyed the town of Saint-Pierre within minutes and killed about 28,000 people. Officials had played down the danger ahead of an election, and people had been urged to stay. Only a handful survived in the town. One was Ludger Sylbaris (also recorded as Cyparis), a prisoner held in a thick-walled stone cell with only a small grated opening; he was badly burned and found days later. He was later pardoned and toured with the Barnum & Bailey circus.\n\nSources: Smithsonian Global Volcanism Program, 'Pelée'; Zebrowski E. (2002), The Last Days of St. Pierre; Scarth A. (2002), La Catastrophe: The Eruption of Mount Pelée.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Mount Pelee",
+      "1902",
+      "Martinique",
+      "Saint-Pierre",
+      "volcano",
+      "survivor",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "28,000 died. One survivor was locked in jail.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "28,000",
+        "jail"
+      ]
+    },
+    {
+      "text": "1902. Mount Pelée on Martinique had been rumbling for weeks.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "rumble"
+      },
+      "keywords": [
+        "pelée",
+        "weeks"
+      ]
+    },
+    {
+      "text": "Officials said the town of Saint-Pierre was safe.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "officials"
+      },
+      "keywords": [
+        "safe"
+      ]
+    },
+    {
+      "text": "Then a cloud of superhot gas raced down the mountain.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "cloud"
+      },
+      "keywords": [
+        "superhot",
+        "gas"
+      ]
+    },
+    {
+      "text": "In minutes, the town was gone.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "gone"
+      },
+      "keywords": [
+        "minutes"
+      ]
+    },
+    {
+      "text": "But a prisoner, deep in a stone cell, was still alive.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "cell"
+      },
+      "keywords": [
+        "prisoner",
+        "alive"
+      ]
+    },
+    {
+      "text": "Badly burned, he was dug out days later, and later toured with a circus.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "circus"
+      },
+      "keywords": [
+        "days",
+        "circus"
+      ]
+    },
+    {
+      "text": "I can't imagine being saved by a cell, when",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "saved"
+      ]
+    }
+  ]
+}

@@ -26,7 +26,7 @@ const CHUNKS = (() => {
 })();
 // caption style: all lowercase, no punctuation (hyphens become spaces; letters, digits and % stay)
 // (ours) keep the point/comma inside numbers, so "2.3" and "1,746" don't become "23" and "1746"
-const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').split(' ').map(w => /^\d[\d.,]*\d/.test(w) ? w.replace(/[^\d.,%]/g, '').replace(/[.,]+$/, '') : w.replace(/[^\p{L}\p{N}%]/gu, '')).join(' ').replace(/\s+/g, ' ').trim();
+const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').split(' ').map(w => /^\$?\d[\d.,]*\d/.test(w) ? w.replace(/[^\d.,%$]/g, '').replace(/[.,]+$/, '') : w.replace(/[^\p{L}\p{N}%]/gu, '')).join(' ').replace(/\s+/g, ' ').trim();
 function drawCaption(ctx, t) {
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
   const k = clamp((t - c.s) / .1); const sc = .82 + .18 * backOut(k);
@@ -67,7 +67,17 @@ function renderFrame(f) {
   const g = out.createRadialGradient(540, 900, 500, 540, 960, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(10,5,20,.32)'); out.fillStyle = g; out.fillRect(0, 0, W, H);
   out.globalCompositeOperation = 'overlay'; out.globalAlpha = .07; const gr = grains[f % 4]; const pat = out.createPattern(gr, 'repeat'); out.fillStyle = pat; out.translate((f * 37) % 256, (f * 91) % 256); out.fillRect(-256, -256, W + 512, H + 512);
   out.restore();
+  drawCaseBadge(out);
   drawCaption(out, tNew);
+}
+// (ours) series badge "CASE #N" top-left, when script.json has "case"
+function drawCaseBadge(ctx) {
+  const n = window.CASE_NO; if (n == null) return;
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const str = 'CASE #' + n; ctx.font = '700 40px Poppins'; const w = ctx.measureText(str).width + 44;
+  rrect(ctx, 36, 64, w, 64, 14); ctx.fillStyle = 'rgba(16,12,28,.82)'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = '#ffd23a'; ctx.stroke();
+  ctx.fillStyle = '#ffd23a'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(str, 58, 98);
+  ctx.restore();
 }
 window.renderFrame = renderFrame; window.TOTAL_FRAMES = TOTAL_FRAMES; window.DUR = DUR;
 window.grab = (q = .93) => canvas.toDataURL('image/jpeg', q);

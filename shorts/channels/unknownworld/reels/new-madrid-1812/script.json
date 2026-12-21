@@ -1,0 +1,110 @@
+{
+  "title": "3 earthquakes made the Mississippi run backwards",
+  "slug": "new-madrid-1812",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+10%",
+  "lang": "en",
+  "style": "stick_figure",
+  "case": 27,
+  "youtube": {
+    "title": "3 Earthquakes Made the Mississippi River Run Backwards #shorts",
+    "description": "Between December 1811 and February 1812 three major earthquakes, estimated at around magnitude 7 to 7.5, struck near New Madrid, in what is now Missouri. During the 7 February 1812 shock, uplift across the river bed made the Mississippi flow backwards for a few hours, according to boatmen on the river. Waterfalls formed briefly, riverbanks collapsed and whole islands disappeared. The shaking created Reelfoot Lake in Tennessee. The region was thinly settled, so the recorded death toll was low. The New Madrid Seismic Zone is still active.\n\nSources: U.S. Geological Survey, 'Summary of 1811-1812 New Madrid Earthquakes Sequence'; Penick J. L. (1981), The New Madrid Earthquakes; Missouri Department of Natural Resources, 'Facts about the New Madrid Seismic Zone'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "New Madrid",
+      "1812",
+      "earthquake",
+      "Mississippi River",
+      "Reelfoot Lake",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "3 earthquakes made the Mississippi run backwards.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "3",
+        "backwards"
+      ]
+    },
+    {
+      "text": "Winter 1811, Missouri. The first quake hit in the middle of the night.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "night"
+      },
+      "keywords": [
+        "1811",
+        "night"
+      ]
+    },
+    {
+      "text": "Two more followed over the next two months.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "more"
+      },
+      "keywords": [
+        "two"
+      ]
+    },
+    {
+      "text": "In the last one, the riverbed rose up.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "rise"
+      },
+      "keywords": [
+        "riverbed",
+        "rose"
+      ]
+    },
+    {
+      "text": "Boatmen saw America's biggest river flow upstream for hours.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "upstream"
+      },
+      "keywords": [
+        "upstream",
+        "hours"
+      ]
+    },
+    {
+      "text": "Whole islands vanished, and a brand new lake appeared in Tennessee.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "lake"
+      },
+      "keywords": [
+        "islands",
+        "lake"
+      ]
+    },
+    {
+      "text": "And the fault is still active today.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "active"
+      },
+      "keywords": [
+        "active",
+        "today"
+      ]
+    },
+    {
+      "text": "I'd still live near that river. I'm just glad nobody filmed how",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "river"
+      ]
+    }
+  ]
+}

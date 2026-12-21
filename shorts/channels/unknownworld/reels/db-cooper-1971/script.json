@@ -1,0 +1,109 @@
+{
+  "title": "A hijacker jumped with $200,000 and vanished",
+  "slug": "db-cooper-1971",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+10%",
+  "lang": "en",
+  "style": "stick_figure",
+  "case": 29,
+  "youtube": {
+    "title": "A Hijacker Jumped With $200,000 and Vanished (D. B. Cooper) #shorts",
+    "description": "On 24 November 1971 a man who bought a ticket as Dan Cooper (later misreported as 'D. B. Cooper') hijacked Northwest Orient Flight 305 between Portland and Seattle, claiming to have a bomb. In Seattle he swapped the passengers for $200,000 and four parachutes, then ordered the Boeing 727 towards Mexico at low speed and altitude. Somewhere over southwest Washington he jumped from the rear stairs into the night and rain. He was never identified. In 1980 an 8-year-old boy found $5,800 of the ransom, matched by serial numbers, on a bank of the Columbia River. The FBI suspended its active investigation in 2016.\n\nSources: FBI, 'D. B. Cooper Hijacking' (Famous Cases); FBI Vault, NORJAK files; Gray G. (2011), Skyjack: The Hunt for D. B. Cooper.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "DB Cooper",
+      "1971",
+      "hijacking",
+      "unsolved mysteries",
+      "FBI",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A hijacker jumped with $200,000 and vanished.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "200,000",
+        "vanished"
+      ]
+    },
+    {
+      "text": "1971. A calm man in a suit said he had a bomb.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "bomb"
+      },
+      "keywords": [
+        "1971",
+        "bomb"
+      ]
+    },
+    {
+      "text": "He traded the passengers for cash and 4 parachutes.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "trade"
+      },
+      "keywords": [
+        "4",
+        "parachutes"
+      ]
+    },
+    {
+      "text": "Then, over the forests of Washington, he jumped into the night.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "jump"
+      },
+      "keywords": [
+        "jumped",
+        "night"
+      ]
+    },
+    {
+      "text": "No body. No parachute. No name.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "none"
+      },
+      "keywords": [
+        "no"
+      ]
+    },
+    {
+      "text": "9 years later, an 8-year-old found $5,800 of the cash by a river.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "found"
+      },
+      "keywords": [
+        "8-year-old",
+        "5,800"
+      ]
+    },
+    {
+      "text": "The FBI still doesn't know who he was.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "fbi"
+      },
+      "keywords": [
+        "fbi"
+      ]
+    },
+    {
+      "text": "I don't think he made it. But nobody has explained how",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "explained"
+      ]
+    }
+  ]
+}

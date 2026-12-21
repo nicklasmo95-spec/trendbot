@@ -1,0 +1,110 @@
+{
+  "title": "A sound was heard 4,800 kilometres away",
+  "slug": "krakatoa-1883",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+10%",
+  "lang": "en",
+  "style": "stick_figure",
+  "case": 23,
+  "youtube": {
+    "title": "The Loudest Sound Ever Was Heard 4,800 km Away (Krakatoa) #shorts",
+    "description": "On 27 August 1883 the volcanic island of Krakatoa, between Java and Sumatra, exploded. The loudest blast was heard on Rodrigues Island in the Indian Ocean, about 4,800 km away, as what sounded like distant gunfire. Aboard the British ship Norham Castle, about 64 km away, the captain wrote that the eardrums of over half his crew had been shattered. Barometers around the world recorded the pressure wave passing several times as it circled the Earth. Around 36,000 people died, most of them in tsunamis. Ash in the upper atmosphere turned sunsets red worldwide; in late 1883 fire engines were called out in New York State because the glowing sky looked like a fire.\n\nSources: Symons G. J. (ed.) (1888), 'The Eruption of Krakatoa and Subsequent Phenomena', Royal Society; Winchester S. (2003), Krakatoa: The Day the World Exploded; Smithsonian Global Volcanism Program, 'Krakatau'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Krakatoa",
+      "1883",
+      "volcano",
+      "loudest sound",
+      "Indonesia",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A sound was heard 4,800 kilometres away.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "4,800",
+        "sound"
+      ]
+    },
+    {
+      "text": "In 1883, the volcano Krakatoa blew itself apart.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "blast"
+      },
+      "keywords": [
+        "krakatoa",
+        "apart"
+      ]
+    },
+    {
+      "text": "On a ship 64 kilometres away, half the crew's eardrums burst.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "ship"
+      },
+      "keywords": [
+        "64",
+        "eardrums"
+      ]
+    },
+    {
+      "text": "Barometers worldwide recorded the shockwave circling Earth, several times.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "barometer"
+      },
+      "keywords": [
+        "barometers",
+        "circling"
+      ]
+    },
+    {
+      "text": "Its tsunamis killed around 36,000 people along the coasts.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "tsunami"
+      },
+      "keywords": [
+        "36,000"
+      ]
+    },
+    {
+      "text": "Months later, New York sent fire engines toward a glowing red sky.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "fire"
+      },
+      "keywords": [
+        "fire",
+        "red"
+      ]
+    },
+    {
+      "text": "It was just Krakatoa's ash, turning sunsets red across the world.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "ash"
+      },
+      "keywords": [
+        "ash",
+        "sunsets"
+      ]
+    },
+    {
+      "text": "I'd love to know what that sounded like, when",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "sounded"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Nature ran a nuclear reactor 2 billion years ago",
+  "slug": "oklo-reactor",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+10%",
+  "lang": "en",
+  "style": "stick_figure",
+  "case": 26,
+  "youtube": {
+    "title": "Nature Ran a Nuclear Reactor 2 Billion Years Ago (Oklo) #shorts",
+    "description": "In 1972 workers at a French processing plant noticed that uranium ore from the Oklo mine in Gabon contained slightly less uranium-235 than normal, about 0.717% instead of 0.720%. Investigators concluded that about 1.7 to 2 billion years ago, when natural uranium was richer in U-235, groundwater acted as a moderator and set off natural nuclear chain reactions in the ore. Studies of xenon trapped in the rock suggest the reactors ran in cycles of about 30 minutes on and about 2.5 hours off, as the water boiled away and returned, over hundreds of thousands of years. Oklo is the only known natural nuclear reactor site.\n\nSources: Bodu R. et al. (1972), Comptes Rendus de l'Académie des Sciences; Meshik A. P. et al. (2004), Physical Review Letters 93; Meshik A. P. (2005), 'The Workings of an Ancient Nuclear Reactor', Scientific American.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Oklo",
+      "natural nuclear reactor",
+      "Gabon",
+      "uranium",
+      "science",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "Nature ran a nuclear reactor 2 billion years ago.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "2",
+        "reactor"
+      ]
+    },
+    {
+      "text": "In 1972, French workers found uranium from Gabon was slightly off.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "uranium"
+      },
+      "keywords": [
+        "1972",
+        "off"
+      ]
+    },
+    {
+      "text": "Some of its fuel was missing, as if it had already been used.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "missing"
+      },
+      "keywords": [
+        "missing",
+        "used"
+      ]
+    },
+    {
+      "text": "Scientists found the answer deep in the Oklo mine.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "mine"
+      },
+      "keywords": [
+        "oklo"
+      ]
+    },
+    {
+      "text": "Groundwater had triggered real chain reactions in the rock.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "water"
+      },
+      "keywords": [
+        "groundwater",
+        "chain"
+      ]
+    },
+    {
+      "text": "It switched on for 30 minutes, boiled dry, cooled, and started again.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "cycle"
+      },
+      "keywords": [
+        "30",
+        "again"
+      ]
+    },
+    {
+      "text": "For hundreds of thousands of years.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "years"
+      },
+      "keywords": [
+        "hundreds"
+      ]
+    },
+    {
+      "text": "I love that we weren't first, and that",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "first"
+      ]
+    }
+  ]
+}

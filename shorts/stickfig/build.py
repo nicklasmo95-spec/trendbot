@@ -106,7 +106,7 @@ def stage_web(reel, bd, data):
     scripts.insert(-1, "words.js")
     scripts.insert(-1, "shots.js")
     with open(os.path.join(web, "words.js"), "w", encoding="utf-8") as f:
-        f.write("const WORDS=" + json.dumps(data["words"]) + ";\nwindow.WARP=null;\n")
+        f.write("const WORDS=" + json.dumps(data["words"]) + ";\nwindow.WARP=null;\nwindow.CASE_NO=" + json.dumps(json.load(open(os.path.join(reel, "script.json"), encoding="utf-8")).get("case")) + ";\n")
     tags = "".join(f'<script src="{s}"></script>' for s in scripts)
     with open(os.path.join(web, "index.html"), "w", encoding="utf-8") as f:
         f.write('<!doctype html><html><head><meta charset="utf-8"><style>'

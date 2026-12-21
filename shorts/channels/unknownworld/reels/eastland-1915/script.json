@@ -1,0 +1,110 @@
+{
+  "title": "844 drowned on a ship still tied up",
+  "slug": "eastland-1915",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+10%",
+  "lang": "en",
+  "style": "stick_figure",
+  "case": 28,
+  "youtube": {
+    "title": "844 Drowned on a Ship Still Tied to the Dock (Eastland 1915) #shorts",
+    "description": "On 24 July 1915 the passenger steamer SS Eastland was moored on the Chicago River, loading Western Electric employees and families for a company picnic. With about 2,500 people aboard, the ship rolled onto its port side while still tied to the wharf, in water roughly 6 metres deep. 844 people died, many trapped below deck; it remains the largest loss of life in a single disaster on the Great Lakes. The ship was known to be unstable, and extra lifeboats added after the Titanic disaster are often cited as making it more top-heavy.\n\nSources: Eastland Disaster Historical Society; Hilton G. W. (1995), Eastland: Legacy of the Titanic; Chicago Tribune archives, 25 July 1915.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Eastland disaster",
+      "1915",
+      "Chicago",
+      "Chicago River",
+      "shipwreck",
+      "strange history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "844 drowned on a ship still tied up.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "844",
+        "tied"
+      ]
+    },
+    {
+      "text": "Chicago, 1915. About 2,500 people boarded for a company picnic.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "board"
+      },
+      "keywords": [
+        "2,500",
+        "picnic"
+      ]
+    },
+    {
+      "text": "The ship never left the dock.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "dock"
+      },
+      "keywords": [
+        "never",
+        "dock"
+      ]
+    },
+    {
+      "text": "It slowly leaned, then rolled onto its side.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "roll"
+      },
+      "keywords": [
+        "rolled",
+        "side"
+      ]
+    },
+    {
+      "text": "Hundreds were trapped below deck, in water just 6 metres deep.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "trapped"
+      },
+      "keywords": [
+        "trapped",
+        "6"
+      ]
+    },
+    {
+      "text": "The twist? Extra lifeboats, added after the Titanic, may have made it top-heavy.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "twist"
+      },
+      "keywords": [
+        "lifeboats",
+        "titanic"
+      ]
+    },
+    {
+      "text": "The safety rule may have helped sink it.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "safety"
+      },
+      "keywords": [
+        "safety"
+      ]
+    },
+    {
+      "text": "I think about that every time I board a boat, because",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "boat"
+      ]
+    }
+  ]
+}
