@@ -68,8 +68,8 @@ S(19.06, 23.34, 'whip', (ctx, lt, t) => {
 // G - for hundreds of thousands of years
 S(23.34, 25.09, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.15], [1.75, 1.0]]) }; applyCam(ctx, cam, 1); rock(ctx, .5 + .5 * Math.sin(t * 14), t, .5 + .5 * Math.sin(t * 14));
-  HUD(ctx); const n = Math.round(kf(lt, [[0, 1000], [1.6, 300000]]) / 1000) * 1000;
-  bigNumber(ctx, n.toLocaleString('en-US'), 540, 760, 150, clamp(lt / .1 + .4), '#fff'); tag(ctx, 'YEARS OF ON / OFF', 540, 950, 60, QGOLD, INK, clamp((lt - .3) / .2));
+  HUD(ctx); const n = Math.round(kf(lt, [[0, 1000], [1.6, 200000]]) / 1000) * 1000;
+  bigNumber(ctx, n.toLocaleString('en-US'), 540, 760, 150, clamp(lt / .1 + .4), '#fff'); tag(ctx, 'YEARS OF ON / OFF (EST.)', 540, 950, 60, QGOLD, INK, clamp((lt - .3) / .2));
 });
 // H - Professor: I love that we weren't first, and that... (loops into "nature ran a nuclear reactor")
 S(25.09, 28.20, 'whip', (ctx, lt, t) => {

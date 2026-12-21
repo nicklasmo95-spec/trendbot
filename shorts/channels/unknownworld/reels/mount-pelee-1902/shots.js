@@ -20,7 +20,7 @@ S(0.00, 3.84, 'whip', (ctx, lt, t) => {
   applyCam(ctx, cam, 1); cell(ctx, t, .8 + .2 * Math.sin(t * 6));
   const R = rng(2); ctx.fillStyle = 'rgba(255,170,90,.6)'; for (let i = 0; i < 26; i++) { circle(ctx, 700 + R() * 160, 400 + ((R() * 200 + lt * 160) % 500), 5); ctx.fill(); }
   drawStick(ctx, LOCAL(['#d9cfb8', '#d9cfb8'], { x: 420, y: 1180, s: 500, face: { eyes: 'wide', mouth: 'o', look: [1, -.6] }, arms: { L: [2.4, 1.5], R: [2.4, 1.5] } }));
-  HUD(ctx); bigNumber(ctx, '28,000 DIED', 540, 230, 130, 1, '#fff'); tag(ctx, 'ONE SURVIVOR: IN JAIL', 540, 1580, 60, QGOLD, INK, clamp((lt - 1.4) / .2));
+  HUD(ctx); bigNumber(ctx, '28,000 DIED', 540, 230, 130, 1, '#fff'); tag(ctx, 'ONE SURVIVOR: IN JAIL', 540, 1580, 60, QGOLD, INK, 1);
 });
 // B - 1902: Mount Pelee on Martinique had been rumbling for weeks
 S(3.84, 8.22, 'whip', (ctx, lt, t) => {

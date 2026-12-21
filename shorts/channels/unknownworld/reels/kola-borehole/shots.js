@@ -12,7 +12,7 @@ function thermo(ctx, x, y, h, k, col, label) {
 }
 function snowGround(ctx, cam, t) { applyCam(ctx, cam, .05); drawSky(ctx, '#9ab4cc', '#e8eef2'); applyCam(ctx, cam, .3); drawHills(ctx, 900, ['#dfe8ee', '#c9d6de'], 3, 90); applyCam(ctx, cam, 1); ctx.fillStyle = '#eef3f6'; ctx.fillRect(-600, 1000, 2400, 1000); }
 // A - hook: 12 km down, the rock got too hot (cross-section from frame 0)
-S(0.00, 2.76, 'whip', (ctx, lt, t) => {
+S(0.00, 2.77, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [2.7, 1.12]]) };
   applyCam(ctx, cam, 1); ctx.fillStyle = '#9ab4cc'; ctx.fillRect(-600, -400, 2400, 800); ctx.fillStyle = '#8a2a1a'; ctx.fillRect(-600, 1300, 2400, 1200); strata(ctx, 400, 900, .6 + .4 * Math.sin(t * 4));
   drillRig(ctx, 540, 400, .55, t); line(ctx, 540, 400, 540, 1180, 10, '#ddd');
@@ -20,7 +20,7 @@ S(0.00, 2.76, 'whip', (ctx, lt, t) => {
   HUD(ctx); bigNumber(ctx, '12 KM DOWN', 540, 250, 140, 1, '#fff'); tag(ctx, 'TOO HOT TO GO ON', 540, 1580, 60, '#ff5a4a', '#fff', clamp((lt - 1.2) / .2));
 });
 // B - 1970: Soviet scientists started drilling the deepest hole ever
-S(2.76, 7.57, 'whip', (ctx, lt, t) => {
+S(2.77, 7.64, 'whip', (ctx, lt, t) => {
   const cam = { x: 540 + kf(lt, [[0, -80], [4.8, 80]]), y: 960, z: kf(lt, [[0, 1.0], [4.8, 1.1]]) };
   snowGround(ctx, cam, t); drillRig(ctx, 540, 1040, 1.5, t);
   line(ctx, 760, 1000, 760, 640, 8); rrect(ctx, 760, 640, 150, 95, 4); ctx.fillStyle = '#c8322b'; ctx.fill(); star5(ctx, 795, 670, 18, 0, '#ffd23a');
@@ -30,7 +30,7 @@ S(2.76, 7.57, 'whip', (ctx, lt, t) => {
   if (lt > 2.2) tag(ctx, 'THE DEEPEST HOLE EVER', 540, 1580, 58, QGOLD, INK, clamp((lt - 2.2) / .2));
 });
 // C - just 23 cm wide, took almost 20 years
-S(7.57, 12.26, 'whip', (ctx, lt, t) => {
+S(7.64, 12.33, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.15], [4.6, 1.0]]) };
   snowGround(ctx, cam, t); ellipse(ctx, 540, 1110, 70, 22); fillStroke(ctx, '#111', 6);
   rrect(ctx, 460, 1040, 160, 30, 4); fillStroke(ctx, '#ffd23a', 4); for (let i = 0; i < 9; i++) line(ctx, 470 + i * 18, 1040, 470 + i * 18, 1055, 3);
@@ -40,14 +40,14 @@ S(7.57, 12.26, 'whip', (ctx, lt, t) => {
   if (lt > 2.1) { bigNumber(ctx, String(yr), 540, 470, 110, clamp((lt - 2.1) / .12), QGOLD); tag(ctx, 'ALMOST 20 YEARS', 540, 1580, 58, QGOLD, INK, clamp((lt - 2.3) / .2)); }
 });
 // D - expected 100 degrees, found 180
-S(12.26, 16.88, 'whip', (ctx, lt, t) => {
+S(12.33, 16.45, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960 + kf(lt, [[0, 0], [4.6, 60]]), z: 1.0 }; applyCam(ctx, cam, 1); strata(ctx, -400, 2600, 1);
   HUD(ctx); thermo(ctx, 320, 1000, 560, kf(lt, [[0, 0], [1.2, .5]]), '#4a8ad0', 'EXPECTED');
   if (lt > 2.4) thermo(ctx, 760, 1000, 560, kf(lt - 2.4, [[0, 0], [1.4, .92]]), '#e0392f', 'FOUND');
   bigNumber(ctx, '100°C', 320, 300, 100, clamp((lt - .5) / .12), '#9fd0ff'); if (lt > 2.6) bigNumber(ctx, '180°C', 760, 300, 110, clamp((lt - 3.2) / .12), '#ff8a5a');
 });
 // E - the rock flowed like plastic, so they stopped
-S(16.88, 19.83, 'whip', (ctx, lt, t) => {
+S(16.45, 19.90, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: kf(lt, [[0, 1.0], [2.9, 1.15]]) }; applyCam(ctx, cam, 1); ctx.fillStyle = '#7a2a1a'; ctx.fillRect(-600, -400, 2400, 2800);
   const w = clamp(lt / 1.6);
   ctx.beginPath(); ctx.moveTo(-600, 900); for (let x = -600; x <= 1700; x += 40) ctx.lineTo(x, 900 + Math.sin(x * .01 + t * 2) * 60 * w); ctx.lineTo(1700, 2400); ctx.lineTo(-600, 2400); ctx.closePath(); fillStroke(ctx, '#b8482a', 7);
@@ -56,7 +56,7 @@ S(16.88, 19.83, 'whip', (ctx, lt, t) => {
   HUD(ctx); bigNumber(ctx, 'LIKE PLASTIC', 540, 250, 130, clamp(lt / .12), '#fff'); if (lt > 1.8) tag(ctx, 'DRILLING STOPPED', 540, 1580, 62, '#ff5a4a', '#fff', clamp((lt - 1.8) / .2));
 });
 // F - "screams from hell" (Mr. Question cameo, suspicious)
-S(19.83, 22.76, 'whip', (ctx, lt, t) => {
+S(19.90, 22.84, 'whip', (ctx, lt, t) => {
   const sh = shake(t, 5, 3, 1), cam = { x: 540 + sh[0], y: 960 + sh[1], z: kf(lt, [[0, 1.0], [2.9, 1.1]]) }; applyCam(ctx, cam, 1);
   ctx.fillStyle = '#1a0606'; ctx.fillRect(-600, -400, 2400, 2800); fireball(ctx, 540, 1150, 420 + Math.sin(t * 5) * 30, t, .8);
   for (let i = 0; i < 4; i++) { const r = ((t * 220 + i * 120) % 480) + 60; ctx.beginPath(); ctx.arc(540, 820, r, Math.PI * 1.15, Math.PI * 1.85); ctx.lineWidth = 10; ctx.strokeStyle = `rgba(255,200,160,${1 - r / 540})`; ctx.stroke(); }
@@ -65,7 +65,7 @@ S(19.83, 22.76, 'whip', (ctx, lt, t) => {
   qCameo(ctx, t, (lt - 1.2) / .35, 'suspicious');
 });
 // G - that story is a hoax; today the hole is welded shut
-S(22.76, 26.25, 'whip', (ctx, lt, t) => {
+S(22.84, 26.36, 'whip', (ctx, lt, t) => {
   const cam = { x: 540 + kf(lt, [[0, 60], [3.5, -60]]), y: 960, z: kf(lt, [[0, 1.05], [3.5, 1.15]]) };
   snowGround(ctx, cam, t); const cap = lt > 1.4;
   if (cap) { circle(ctx, 540, 1080, 170); fillStroke(ctx, '#7a8088', 8); circle(ctx, 540, 1080, 120); fillStroke(ctx, '#8a9098', 6); for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + .2; circle(ctx, 540 + Math.cos(a) * 145, 1080 + Math.sin(a) * 145, 12); fillStroke(ctx, '#5a6068', 4); } const sp = clamp((lt - 1.4) / 1.2); if (sp < 1) for (let i = 0; i < 8; i++) { const R = rng(i + Math.floor(t * 20)); line(ctx, 680, 1000, 680 + (R() - .5) * 120, 1000 - R() * 100, 5, '#ffd23a'); } }
@@ -74,7 +74,7 @@ S(22.76, 26.25, 'whip', (ctx, lt, t) => {
   else { bigNumber(ctx, 'WELDED SHUT', 540, 250, 130, clamp((lt - 1.4) / .12), '#fff'); tag(ctx, 'NO RECORDING EXISTS', 540, 410, 56, '#5aa36a', '#fff', clamp((lt - 1.8) / .2)); }
 });
 // H - Professor: I find the real reason scarier, because... (loops into "12 km down, the rock got too hot")
-S(26.25, 29.57, 'whip', (ctx, lt, t) => {
+S(26.36, 29.67, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960 + kf(lt, [[0, 0], [3.3, 90]]), z: 1.0 }; applyCam(ctx, cam, 1);
   ctx.fillStyle = '#9ab4cc'; ctx.fillRect(-600, -400, 2400, 1000); strata(ctx, 600, 1800, .8); line(ctx, 820, 600, 820, 2400, 10, '#ddd'); fireball(ctx, 820, 1900, 120, t, .8);
   HUD(ctx); drawProfessor(ctx, { x: 380, y: 1300, s: 600, t, mood: lt > 1.5 ? 'grave' : 'smug', props: 'book' });

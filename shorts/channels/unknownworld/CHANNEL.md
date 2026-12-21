@@ -67,6 +67,12 @@ Lavet i ny stil (stick-figure): se `reels/`.
 
 Batch 3 (lavet 21. dec 2026, alle hooks starter med tal + umulighed): Lake Peigneur, Gimli Glider, Wow!-signalet, Palomares, Great Smog, Starfish Prime, Flight 19. **Ikke flere London-katastrofer foreløbig** (Great Stink, Beer Flood og Great Smog er lavet).
 
+## Batch 4 (lavet 21. dec 2026): A/B-test af kort skabelon
+- 7 videoer, CASE #23-29: krakatoa-1883, mount-pelee-1902, kola-borehole, oklo-reactor, new-madrid-1812, eastland-1915, db-cooper-1971.
+- Ny skabelon: hook med tal først (7-9 ord), 75-78 ord, stemme +10 %, 26-33 sek., "CASE #N"-mærke øverst til venstre (script.json "case"), hook-tekst fuldt synlig i frame 0.
+- Sammenlign "Blev for at se" med batch 3 (33-36 sek.). Hvis batch 4 ligger >5 point højere: behold skabelonen.
+- Agent-note: for mange naturkatastrofer i træk; næste batch skal blandes med mennesker/forbrydelser/mysterier.
+
 ## Kanalbeskrivelse (kopiér ind i Studio)
 A lake that killed 1,700 people in one night. A fire that has burned for 50 years. A town nobody is allowed to visit.
 The Unknown & Unsolved World tells one real mystery, cursed place or strange piece of history every day — in under 60 seconds, with sources in every description.

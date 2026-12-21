@@ -38,7 +38,7 @@ S(3.38, 8.96, 'whip', (ctx, lt, t) => {
   const cam = { x: 540 + kf(lt, [[0, -80], [5.5, 80]]), y: 960, z: kf(lt, [[0, 1.0], [5.5, 1.08]]) }; dockScene(ctx, cam, t);
   eastland(ctx, 640, 1060, .95, 0, 4, t); line(ctx, 100, 970, 300, 860, 14, '#8a6a4a');
   for (let i = 0; i < 6; i++) { const k = ((lt * .5 + i / 6) % 1); drawStick(ctx, LOCAL([['#5a6a8a', '#8a4a4a', '#4a7a5a'][i % 3], ['#5a6a8a', '#8a4a4a', '#4a7a5a'][i % 3]], { x: lerp(-80, 300, k), y: lerp(980, 860, k), s: 120, hat: i % 2 ? 'fedora' : 'none', face: { eyes: 'normal', mouth: 'smile' }, legs: walkLegs(t + i), arms: walkArms(t + i) })); }
-  const n = Math.round(kf(lt, [[1.4, 300], [4.2, 2500]]) / 10) * 10;
+  const n = Math.round(kf(lt, [[1.4, 1500], [2.2, 2500]]) / 10) * 10;
   HUD(ctx); bigNumber(ctx, 'CHICAGO, 1915', 540, 250, 120, clamp((lt - .1) / .12), '#fff');
   if (lt > 1.4) { bigNumber(ctx, '~' + n.toLocaleString('en-US') + ' ABOARD', 540, 420, 80, clamp((lt - 1.4) / .12), QGOLD); }
   if (lt > 3.0) tag(ctx, 'COMPANY PICNIC', 540, 1580, 60, QGOLD, INK, clamp((lt - 3.0) / .2));

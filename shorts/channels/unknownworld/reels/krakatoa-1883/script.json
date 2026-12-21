@@ -7,7 +7,7 @@
   "style": "stick_figure",
   "case": 23,
   "youtube": {
-    "title": "The Loudest Sound Ever Was Heard 4,800 km Away (Krakatoa) #shorts",
+    "title": "Krakatoa: The Loudest Sound in History (4,800 km) #shorts",
     "description": "On 27 August 1883 the volcanic island of Krakatoa, between Java and Sumatra, exploded. The loudest blast was heard on Rodrigues Island in the Indian Ocean, about 4,800 km away, as what sounded like distant gunfire. Aboard the British ship Norham Castle, about 64 km away, the captain wrote that the eardrums of over half his crew had been shattered. Barometers around the world recorded the pressure wave passing several times as it circled the Earth. Around 36,000 people died, most of them in tsunamis. Ash in the upper atmosphere turned sunsets red worldwide; in late 1883 fire engines were called out in New York State because the glowing sky looked like a fire.\n\nSources: Symons G. J. (ed.) (1888), 'The Eruption of Krakatoa and Subsequent Phenomena', Royal Society; Winchester S. (2003), Krakatoa: The Day the World Exploded; Smithsonian Global Volcanism Program, 'Krakatau'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
     "tags": [
       "Shorts",
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "text": "Its tsunamis killed around 36,000 people along the coasts.",
+      "text": "Around 36,000 people died, most of them in its tsunamis.",
       "visual": {
         "type": "stickfig",
         "shot": "tsunami"
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "text": "Months later, New York sent fire engines toward a glowing red sky.",
+      "text": "Months later, fire engines in New York State raced toward a glowing red sky.",
       "visual": {
         "type": "stickfig",
         "shot": "fire"
@@ -86,7 +86,7 @@
       ]
     },
     {
-      "text": "It was just Krakatoa's ash, turning sunsets red across the world.",
+      "text": "It was just Krakatoa's ash, turning sunsets red.",
       "visual": {
         "type": "stickfig",
         "shot": "ash"
