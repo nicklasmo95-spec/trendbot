@@ -36,6 +36,20 @@ Kør altid pipelinen med `SHORTS_CHANNEL=unknownworld` foran kommandoen. Videoer
 - Hessdalen havde det svageste hook (45 %). Lys uden et dødstal eller en målbar konsekvens trækker mindre end katastrofer med tal. Prioritér "tal + konsekvens"-emner.
 - Abonnenter: 5 ud af 6.300 visninger. Det er lavt. De 4 stick-figure-videoer har allerede maskotterne v2. Næste skridt er, at Professor Dust også er med i hook'en og siger én personlig linje pr. video. Mål det på de næste 3 uploads.
 
+## Uge 51 (Studio 21. dec 2026), første videoer med Professor Dust
+| Short | Hook starter med | Visninger | Blev og så | Visningstid | Abonnenter |
+|---|---|---|---|---|---|
+| 80 Million Trees Fell. No Crater. (Tunguska) | **tal** | 1.236 (≈2 døgn) | **64,3 %** | **5,4 t** | 0 |
+| The Smell That Almost Shut Down Parliament | årstal | 1.208 | 50,9 % | 3,6 t | 2 |
+| The Town That Couldn't Stop Dancing (1518) | årstal | 1.309 | 48,4 % | 4,3 t | 0 |
+| The Ghost Ship Found With Its Crew Gone (Mary Celeste) | årstal | **215** | **34,3 %** | 0,4 t | 0 |
+
+**Læring:**
+- Tunguska er kanalens bedste video nogensinde: 64 % bliver hængende og giver mest visningstid. Hook'en åbner med et stort tal og en umulighed ("80 million trees fell, and nobody found a crater"). Den skabelon har bevist sig. **Hooks starter med et tal, ikke med et årstal.**
+- Mary Celeste døde i feedet: kun 34 % blev hængende, så YouTube stoppede ved 215 visninger. Årstal-hook, intet tal, og kanalens mest udbrugte emne. **Vi laver ikke "berømte klassikere" uden en ny vinkel.**
+- De 3 videoer med årstal-hook lå på 34-51 %. Det bekræfter reglen om højst 2 hooks med årstal pr. batch. Fremover gælder højst 1.
+- Kanalen har 6 abonnenter efter ca. 10.500 visninger. Det er stadig lavt. Mål effekten af "første person + maskot" på batch 2.
+
 ## Allerede lavet (gentag ikke uden en ny vinkel)
 Bekræftet fra YouTube Studio 7. dec 2026 (titel → emne):
 - America's Most Disgusting Unsolved Mystery → **Kentucky-kødregnen 1876**
