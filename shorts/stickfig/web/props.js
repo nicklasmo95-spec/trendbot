@@ -330,6 +330,82 @@ function telegraphKey(ctx, x, y, s, press = 0) { ctx.save(); ctx.translate(x, y)
 function glassShards(ctx, x, y, k, n = 14, seed = 5) { if (k <= 0) return; const R = rng(seed); ctx.save(); ctx.fillStyle = 'rgba(210,240,255,.85)'; ctx.strokeStyle = INK; ctx.lineWidth = 3;
   for (let i = 0; i < n; i++) { const an = R() * TAU, d = k * (120 + R() * 380), sx = x + Math.cos(an) * d, sy = y + Math.sin(an) * d + k * k * 120, r = 14 + R() * 22;
     ctx.beginPath(); ctx.moveTo(sx, sy - r); ctx.lineTo(sx + r * .7, sy + r * .4); ctx.lineTo(sx - r * .6, sy + r * .5); ctx.closePath(); ctx.fill(); ctx.stroke(); } ctx.restore(); }
+// ================= batch 3 helpers (dec 2026) =================
+// side-view plane facing right. kind: 'jet' (airliner) | 'bomber' (B-52 style) | 'prop' (WWII single-engine) | 'boat' (flying boat)
+function plane(ctx, x, y, s, rot = 0, kind = 'jet', t = 0, col) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  const c = col || ({ jet: '#eef1f4', bomber: '#8a939c', prop: '#5f7389', boat: '#6f7f8c' })[kind];
+  const L = kind === 'prop' ? 240 : 360;
+  // tail fin
+  ctx.beginPath(); ctx.moveTo(-L + 30, -20); ctx.lineTo(-L + 10, -120); ctx.lineTo(-L + 80, -120); ctx.lineTo(-L + 140, -20); ctx.closePath(); fillStroke(ctx, kind === 'jet' ? '#c8322b' : c, 6);
+  // body
+  rrect(ctx, -L, -40, L * 2, kind === 'boat' ? 95 : 80, 40); fillStroke(ctx, c, 6);
+  ctx.beginPath(); ctx.moveTo(L - 40, -40); ctx.quadraticCurveTo(L + 50, -20, L - 10, 40); ctx.lineTo(L - 40, 40); ctx.closePath(); fillStroke(ctx, c, 6);
+  if (kind === 'jet') { for (let i = 0; i < 9; i++) { circle(ctx, -L + 150 + i * 55, -8, 11); ctx.fillStyle = '#3a4c63'; ctx.fill(); } ctx.fillStyle = '#c8322b'; ctx.fillRect(-L + 10, 18, L * 2 - 30, 10); }
+  rrect(ctx, L - 90, -30, 50, 24, 8); fillStroke(ctx, '#bfe0f0', 4);
+  // wing (front)
+  ctx.beginPath(); ctx.moveTo(-40, 10); ctx.lineTo(-150, 120); ctx.lineTo(-60, 120); ctx.lineTo(90, 10); ctx.closePath(); fillStroke(ctx, kind === 'jet' ? '#d9dde2' : c, 6);
+  if (kind === 'jet' || kind === 'bomber') { rrect(ctx, -120, 60, 90, 36, 16); fillStroke(ctx, '#9aa3ad', 5); }
+  if (kind === 'prop' || kind === 'boat') { circle(ctx, L + 12, 0, 12); fillStroke(ctx, INK, 3); const b = Math.sin(t * 40) * 70; line(ctx, L + 14, -b, L + 14, b, 10, 'rgba(40,40,40,.7)'); }
+  if (kind === 'prop') { ctx.fillStyle = '#fff'; circle(ctx, -60, 0, 22); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 3; ctx.stroke(); star5(ctx, -60, 0, 16, 0, '#2a4a8a'); }
+  ctx.restore();
+}
+// H-bomb casing, nose pointing along +x of rot
+function hBomb(ctx, x, y, s, rot = 0, col = '#9aa3ad') { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  ctx.beginPath(); ctx.moveTo(-130, 0); ctx.lineTo(-175, -45); ctx.lineTo(-175, 45); ctx.closePath(); fillStroke(ctx, '#6a737c', 5);
+  rrect(ctx, -140, -36, 250, 72, 34); fillStroke(ctx, col, 6); ctx.fillStyle = '#e0c23a'; ctx.fillRect(-60, -34, 14, 68); ctx.fillRect(-36, -34, 14, 68); ctx.restore(); }
+function parachute(ctx, x, y, s, t = 0, col = '#f1ede2') { ctx.save(); ctx.translate(x, y + Math.sin(t * 2) * 6 * s); ctx.scale(s, s);
+  ctx.beginPath(); ctx.moveTo(-130, 0); ctx.quadraticCurveTo(0, -170, 130, 0); ctx.quadraticCurveTo(65, -25, 0, 0); ctx.quadraticCurveTo(-65, -25, -130, 0); fillStroke(ctx, col, 6);
+  for (const dx of [-130, -45, 45, 130]) line(ctx, dx, 0, 0, 150, 3); ctx.restore(); }
+// offshore drilling rig on a barge; feet at y (water line)
+function drillRig(ctx, x, y, s, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rrect(ctx, -170, -40, 340, 60, 10); fillStroke(ctx, '#7a6a5a', 6);
+  ctx.beginPath(); ctx.moveTo(-70, -40); ctx.lineTo(-18, -360); ctx.lineTo(18, -360); ctx.lineTo(70, -40); ctx.closePath(); ctx.lineWidth = 8; ctx.strokeStyle = INK; ctx.stroke();
+  for (let i = 0; i < 6; i++) { const yy = -60 - i * 50, w = 70 - i * 9; line(ctx, -w, yy, w - 10, yy - 50, 5); line(ctx, w, yy, -w + 10, yy - 50, 5); }
+  rrect(ctx, -30, -390, 60, 34, 6); fillStroke(ctx, '#c8322b', 5); rrect(ctx, 80, -110, 90, 70, 8); fillStroke(ctx, '#e8d8b0', 5); line(ctx, 0, 20, 0, 400, 7, '#555'); ctx.restore(); }
+function barge(ctx, x, y, s, rot = 0, col = '#8a5a3a') { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  ctx.beginPath(); ctx.moveTo(-150, -40); ctx.lineTo(150, -40); ctx.lineTo(125, 20); ctx.lineTo(-125, 20); ctx.closePath(); fillStroke(ctx, col, 6); ctx.fillStyle = 'rgba(0,0,0,.18)'; ctx.fillRect(-140, -20, 280, 8); ctx.restore(); }
+function whirlpool(ctx, cx, cy, r, t, a = 1, col = '30,90,120') { if (a <= 0) return; ctx.save(); ctx.globalAlpha = a;
+  for (let k = 0; k < 7; k++) { const rr = r * (1 - k / 7); ctx.beginPath(); for (let i = 0; i <= 60; i++) { const an = i / 60 * TAU * .8 + t * (2 + k * .6) + k; ctx.lineTo(cx + Math.cos(an) * rr, cy + Math.sin(an) * rr * .45); }
+    ctx.lineWidth = 7; ctx.strokeStyle = k % 2 ? 'rgba(255,255,255,.55)' : `rgba(${col},.9)`; ctx.stroke(); }
+  ellipse(ctx, cx, cy, r * .14, r * .06); ctx.fillStyle = '#0a1a22'; ctx.fill(); ctx.restore(); }
+function streetLamp(ctx, x, y, h, on = 1) { line(ctx, x, y, x, y - h, 12, '#2c2a2e'); line(ctx, x, y - h, x + 50, y - h, 10, '#2c2a2e');
+  if (on > 0) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; const g = ctx.createRadialGradient(x + 55, y - h + 20, 5, x + 55, y - h + 20, 160); g.addColorStop(0, `rgba(255,220,140,${.6 * on})`); g.addColorStop(1, 'rgba(255,220,140,0)'); ctx.fillStyle = g; ctx.fillRect(x - 120, y - h - 140, 350, 320); ctx.restore(); }
+  rrect(ctx, x + 35, y - h, 40, 34, 8); fillStroke(ctx, on > .5 ? '#ffe28a' : '#55606e', 5); }
+function satellite(ctx, x, y, s, rot = 0, dead = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  for (const d of [-1, 1]) { rrect(ctx, d * 70 - (d < 0 ? 140 : 0), -30, 140, 60, 6); fillStroke(ctx, dead ? '#4a4a52' : '#2a4a8a', 5); line(ctx, d * 70 + (d < 0 ? -70 : 70), -30, d * 70 + (d < 0 ? -70 : 70), 30, 3, 'rgba(255,255,255,.4)'); }
+  circle(ctx, 0, 0, 62); fillStroke(ctx, dead ? '#6a6a6a' : '#d9d2c0', 6); for (let i = 0; i < 6; i++) { circle(ctx, Math.cos(i) * 34, Math.sin(i) * 34, 7); ctx.fillStyle = '#3a4c63'; ctx.fill(); }
+  if (dead) { line(ctx, -30, -30, 30, 30, 8, '#e0392f'); line(ctx, 30, -30, -30, 30, 8, '#e0392f'); } ctx.restore(); }
+// radio telescope dish facing up-left; feet at y
+function radioDish(ctx, x, y, s, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  line(ctx, -60, 0, 0, -200, 12); line(ctx, 60, 0, 0, -200, 12); rrect(ctx, -90, -14, 180, 28, 8); fillStroke(ctx, '#7a7a80', 5);
+  ctx.save(); ctx.translate(0, -220); ctx.rotate(-.5); ctx.beginPath(); ctx.ellipse(0, 0, 230, 90, 0, Math.PI, TAU); ctx.closePath(); fillStroke(ctx, '#e9e6de', 7);
+  line(ctx, 0, 0, 0, -170, 6); circle(ctx, 0, -175, 14); fillStroke(ctx, '#c8322b', 4); ctx.restore(); ctx.restore(); }
+// computer printout strip; k reveals the circle around 6EQUJ5
+function printout(ctx, x, y, w, h, k = 0, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  rrect(ctx, -w / 2, -h / 2, w, h, 6); fillStroke(ctx, '#f4f1e6', 6); ctx.fillStyle = 'rgba(120,170,120,.18)'; for (let i = 0; i < 9; i++) ctx.fillRect(-w / 2 + 6, -h / 2 + i * h / 9, w - 12, h / 18);
+  const R = rng(4), col = ['1', '1', ' ', '2', '1', '1', '3', ' ', '1'];
+  for (let r = 0; r < 9; r++) for (let c = 0; c < 7; c++) { const mid = c === 3 && r >= 2 && r <= 7; const ch = mid ? '6EQUJ5'[r - 2] : col[Math.floor(R() * col.length)]; text(ctx, ch, -w / 2 + 40 + c * (w - 80) / 6, -h / 2 + 30 + r * (h - 40) / 9, h * .07, mid ? '#c8322b' : '#333', null, 0, 'Poppins', mid ? 700 : 400); }
+  if (k > 0) { ctx.save(); ctx.beginPath(); const cxp = -w / 2 + 40 + 3 * (w - 80) / 6, cyp = -h / 2 + 30 + 4.5 * (h - 40) / 9; ctx.ellipse(cxp, cyp, w * .1, h * .36, 0, -Math.PI / 2, -Math.PI / 2 + TAU * clamp(k)); ctx.lineWidth = 9; ctx.strokeStyle = '#c8322b'; ctx.stroke(); ctx.restore();
+    if (k > 1) text(ctx, 'Wow!', -w / 2 + 40 + 3 * (w - 80) / 6 + w * .26, -h / 2 + 60, h * .13, '#c8322b', null, 0, 'Lora', 700); }
+  ctx.restore(); }
+function compass(ctx, x, y, r, ang, t = 0) { circle(ctx, x, y, r + 14); fillStroke(ctx, '#c9a24a', 7); circle(ctx, x, y, r); fillStroke(ctx, '#f4f1e6', 5);
+  ['N', 'E', 'S', 'W'].forEach((d, i) => text(ctx, d, x + Math.sin(i * Math.PI / 2) * r * .75, y - Math.cos(i * Math.PI / 2) * r * .75, r * .22, INK));
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); ctx.beginPath(); ctx.moveTo(0, -r * .62); ctx.lineTo(r * .1, 0); ctx.lineTo(-r * .1, 0); ctx.closePath(); fillStroke(ctx, '#e0392f', 4);
+  ctx.beginPath(); ctx.moveTo(0, r * .62); ctx.lineTo(r * .1, 0); ctx.lineTo(-r * .1, 0); ctx.closePath(); fillStroke(ctx, '#e9e6de', 4); ctx.restore(); circle(ctx, x, y, 9); ctx.fillStyle = INK; ctx.fill(); }
+function miniSub(ctx, x, y, s, t = 0) { ctx.save(); ctx.translate(x, y + Math.sin(t * 1.5) * 6); ctx.scale(s, s);
+  rrect(ctx, -150, -70, 300, 140, 70); fillStroke(ctx, '#f1ede2', 6); rrect(ctx, -40, -110, 90, 50, 14); fillStroke(ctx, '#e0392f', 5);
+  circle(ctx, 95, 0, 26); fillStroke(ctx, '#bfe0f0', 5); line(ctx, -150, 0, -200, 0, 8); line(ctx, -200, -30, -200, 30, 8);
+  ctx.save(); ctx.globalCompositeOperation = 'lighter'; ctx.fillStyle = 'rgba(255,240,180,.25)'; ctx.beginPath(); ctx.moveTo(120, 0); ctx.lineTo(500, -150); ctx.lineTo(500, 150); ctx.closePath(); ctx.fill(); ctx.restore(); ctx.restore(); }
+function doubleBus(ctx, x, y, s, col = '#c8322b') { ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  rrect(ctx, -220, -330, 440, 290, 26); fillStroke(ctx, col, 6); ctx.fillStyle = '#f1ede2'; ctx.fillRect(-214, -195, 428, 14);
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 5; c++) { rrect(ctx, -195 + c * 80, -310 + r * 140, 62, 70, 8); fillStroke(ctx, '#3a4c63', 4); }
+  for (const wx of [-130, 140]) { circle(ctx, wx, -40, 44); fillStroke(ctx, '#1b1b1f', 6); circle(ctx, wx, -40, 16); fillStroke(ctx, '#9aa3ad', 4); } ctx.restore(); }
+// full-screen smog haze (screen space)
+function smog(ctx, a, t = 0, col = '176,160,110') { if (a <= 0) return; ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(${col},${.75 * a})`; ctx.fillRect(0, 0, W, H);
+  const R = rng(13); for (let i = 0; i < 14; i++) { const x = (R() * 1400 + t * 30 * (R() + .3)) % 1400 - 160, y = R() * 1920; circle(ctx, x, y, 160 + R() * 160); ctx.fillStyle = `rgba(${col},${.25 * a})`; ctx.fill(); } ctx.restore(); }
+function palmTree(ctx, x, y, s, t = 0) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.beginPath(); ctx.moveTo(-14, 0); ctx.quadraticCurveTo(20, -150, 10, -300); ctx.lineTo(30, -300); ctx.quadraticCurveTo(40, -150, 14, 0); ctx.closePath(); fillStroke(ctx, '#8a6a42', 5);
+  for (let i = 0; i < 6; i++) { const an = -Math.PI / 2 + (i - 2.5) * .55 + Math.sin(t * 1.5 + i) * .05; ctx.beginPath(); ctx.moveTo(20, -300); ctx.quadraticCurveTo(20 + Math.cos(an) * 90, -300 + Math.sin(an) * 90 - 40, 20 + Math.cos(an) * 170, -300 + Math.sin(an) * 170 + 30); ctx.lineWidth = 26; ctx.strokeStyle = INK; ctx.stroke(); ctx.lineWidth = 16; ctx.strokeStyle = '#3f8a4a'; ctx.stroke(); } ctx.restore(); }
 // ================= channel mascots (unknownworld): Professor Dust (narrator) + Mr. Question (logo / corner cameo) =================
 function profHair(ctx, hx, hy, hr) {
   ctx.save(); ctx.strokeStyle = INK; ctx.lineWidth = hr * .07;

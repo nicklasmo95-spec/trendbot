@@ -1,0 +1,121 @@
+{
+  "title": "5 bombers vanished, then the rescue plane vanished too",
+  "slug": "flight-19-1945",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "5 Bombers Vanished. Then the Rescue Plane Vanished Too. (Flight 19) #shorts",
+    "description": "On 5 December 1945 Flight 19, five US Navy TBM Avenger torpedo bombers with 14 men, left Fort Lauderdale, Florida, on a navigation training flight. The flight leader, Lt Charles Taylor, believed his compasses had failed and that they were over the Florida Keys; they flew back and forth over the Atlantic until their fuel ran out. A PBM Mariner flying boat with 13 men sent to search for them also disappeared; the tanker SS Gaines Mills reported flames and later an oil slick. No wreckage from any of the six aircraft has been identified. The case became central to the Bermuda Triangle legend.\n\nSources: U.S. Navy, Board of Investigation report on Flight 19 (1946); Naval History and Heritage Command, 'The Loss of Flight 19'; Kusche L. D. (1975), The Bermuda Triangle Mystery Solved.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Flight 19",
+      "1945",
+      "Bermuda Triangle",
+      "US Navy",
+      "unsolved mysteries",
+      "missing planes",
+      "history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "5 bombers vanished. Then their rescue plane vanished too.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "5",
+        "vanished"
+      ]
+    },
+    {
+      "text": "Florida, 1945. 5 Navy bombers left on a training flight.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "takeoff"
+      },
+      "keywords": [
+        "florida",
+        "training"
+      ]
+    },
+    {
+      "text": "Their leader believed his compasses were broken, and they were over the Keys.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "compass"
+      },
+      "keywords": [
+        "compasses",
+        "keys"
+      ]
+    },
+    {
+      "text": "They flew back and forth until the fuel ran out.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "fuel"
+      },
+      "keywords": [
+        "back",
+        "fuel"
+      ]
+    },
+    {
+      "text": "14 men were never seen again.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "gone"
+      },
+      "keywords": [
+        "14"
+      ]
+    },
+    {
+      "text": "A rescue plane with 13 men took off to search.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "rescue"
+      },
+      "keywords": [
+        "13",
+        "rescue"
+      ]
+    },
+    {
+      "text": "A passing ship saw flames, then an oil slick.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "flames"
+      },
+      "keywords": [
+        "flames",
+        "slick"
+      ]
+    },
+    {
+      "text": "No wreck from any of the 6 planes has ever been found.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "no-wreck"
+      },
+      "keywords": [
+        "6",
+        "found"
+      ]
+    },
+    {
+      "text": "I don't believe in curses. But I can't explain how",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "curses"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "title": "A fog killed 12,000 people in London",
+  "slug": "great-smog-1952",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "A Fog Killed 12,000 People in London (The Great Smog) #shorts",
+    "description": "From 5 to 9 December 1952 cold, still air trapped smoke from London's coal fires and power stations under a layer of warmer air. The resulting smog cut visibility to a few metres, stopped buses and ambulances and got into buildings, where performances were cancelled because audiences could not see the stage. Prize cattle at the Smithfield Show died. Officials first linked about 4,000 deaths to the smog; later research estimates around 12,000 deaths from the smog and its aftermath. It led to the Clean Air Act 1956.\n\nSources: Met Office, 'The Great Smog of 1952'; Bell M. L. & Davis D. L. (2001), 'Reassessment of the lethal London fog of 1952', Environmental Health Perspectives 109; UK Parliament, 'The Clean Air Act 1956'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Great Smog",
+      "London",
+      "1952",
+      "smog",
+      "Clean Air Act",
+      "strange history",
+      "London history"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A fog killed 12,000 people in London.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "12,000",
+        "fog"
+      ]
+    },
+    {
+      "text": "December 1952. Cold, still air trapped the smoke from a million coal fires.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "trap"
+      },
+      "keywords": [
+        "1952",
+        "smoke"
+      ]
+    },
+    {
+      "text": "For 5 days, people could barely see a few metres.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "blind"
+      },
+      "keywords": [
+        "5",
+        "metres"
+      ]
+    },
+    {
+      "text": "Buses stopped. Ambulances couldn't find their way.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "buses"
+      },
+      "keywords": [
+        "buses",
+        "ambulances"
+      ]
+    },
+    {
+      "text": "It even crept indoors, and shows were cancelled because nobody could see the stage.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "indoors"
+      },
+      "keywords": [
+        "indoors",
+        "stage"
+      ]
+    },
+    {
+      "text": "At a cattle show, prize cows choked to death.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "cows"
+      },
+      "keywords": [
+        "cows"
+      ]
+    },
+    {
+      "text": "Officials first blamed 4,000 deaths on it. Later studies said around 12,000.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "count"
+      },
+      "keywords": [
+        "4,000",
+        "12,000"
+      ]
+    },
+    {
+      "text": "Four years later, Britain passed its Clean Air Act.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "law"
+      },
+      "keywords": [
+        "clean",
+        "air"
+      ]
+    },
+    {
+      "text": "I'm glad London smells different now, because back then",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "glad"
+      ]
+    }
+  ]
+}

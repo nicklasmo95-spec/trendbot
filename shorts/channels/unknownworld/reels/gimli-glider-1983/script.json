@@ -1,0 +1,119 @@
+{
+  "title": "A jet ran out of fuel at 41,000 feet",
+  "slug": "gimli-glider-1983",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "41,000 Feet Up, a Jet Ran Out of Fuel. All 69 Survived. #shorts",
+    "description": "On 23 July 1983 Air Canada Flight 143, a new Boeing 767, ran out of fuel at about 41,000 feet over Manitoba. During the switch to metric units, the fuel load had been calculated with a pounds-per-litre factor instead of kilograms per litre, so it carried less than half the fuel it needed. Both engines stopped and most cockpit displays went dark. Captain Robert Pearson was an experienced glider pilot; First Officer Maurice Quintal had served at the former RCAF Station Gimli, now used as a racetrack, where a car-club family day was under way. The nose gear failed to lock and collapsed, helping the jet stop. All 69 people on board survived.\n\nSources: Transport Canada / Board of Inquiry, 'Final Report of the Board of Inquiry into Air Canada Boeing 767 C-GAUN Accident' (1985); Nelson W. H. (1997), 'The Gimli Glider', Soaring Magazine; Air Canada archives.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Gimli Glider",
+      "Air Canada 143",
+      "1983",
+      "aviation",
+      "metric",
+      "strange history",
+      "plane"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "41,000 feet up, a jet ran out of fuel.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "41,000",
+        "fuel"
+      ]
+    },
+    {
+      "text": "Air Canada, 1983. Someone mixed up pounds and kilograms.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "units"
+      },
+      "keywords": [
+        "pounds",
+        "kilograms"
+      ]
+    },
+    {
+      "text": "So it took off with less than half the fuel it needed.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "half"
+      },
+      "keywords": [
+        "half"
+      ]
+    },
+    {
+      "text": "Both engines stopped. Most cockpit screens went black.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "engines"
+      },
+      "keywords": [
+        "engines",
+        "black"
+      ]
+    },
+    {
+      "text": "Luckily, the captain also flew gliders.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "glider"
+      },
+      "keywords": [
+        "glider"
+      ]
+    },
+    {
+      "text": "His co-pilot knew an old air base nearby: Gimli.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "gimli"
+      },
+      "keywords": [
+        "gimli"
+      ]
+    },
+    {
+      "text": "Now a racetrack, with families on it that day.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "racetrack"
+      },
+      "keywords": [
+        "racetrack",
+        "families"
+      ]
+    },
+    {
+      "text": "The nose gear collapsed, and the jet scraped to a stop. All 69 people survived.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "landing"
+      },
+      "keywords": [
+        "69",
+        "survived"
+      ]
+    },
+    {
+      "text": "I'd want that pilot on every flight. I still can't believe that",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "pilot"
+      ]
+    }
+  ]
+}

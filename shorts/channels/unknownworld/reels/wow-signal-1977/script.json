@@ -1,0 +1,132 @@
+{
+  "title": "A signal from space lasted 72 seconds and never came back",
+  "slug": "wow-signal-1977",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+6%",
+  "lang": "en",
+  "style": "stick_figure",
+  "youtube": {
+    "title": "A Signal From Space Lasted 72 Seconds and Never Came Back #shorts",
+    "description": "On 15 August 1977 Ohio State University's Big Ear radio telescope recorded a strong narrowband signal from the direction of the constellation Sagittarius. It lasted about 72 seconds, the time it took the patch of sky to pass through the telescope's beam, and was close to the 1420 MHz hydrogen line, a frequency long proposed for interstellar communication. Days later, volunteer astronomer Jerry Ehman circled the readout '6EQUJ5' on the printout and wrote 'Wow!'. Repeated searches have never detected it again. A 2024 study (Méndez et al.) proposed it could have been a cold hydrogen cloud briefly brightened by a burst from a magnetar; this is not confirmed.\n\nSources: Ehman J. R. (2011), 'The Big Ear Wow! Signal: What We Know and Don't Know About It After 33 Years', Big Ear Radio Observatory; Gray R. H. & Marvel K. B. (2001), The Astrophysical Journal 546; Méndez A. et al. (2024), arXiv preprint 2408.08513.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "tags": [
+      "Shorts",
+      "Wow signal",
+      "1977",
+      "SETI",
+      "aliens",
+      "Big Ear",
+      "radio telescope",
+      "unsolved mysteries"
+    ]
+  },
+  "scenes": [
+    {
+      "text": "A signal from space lasted 72 seconds and never came back.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hook"
+      },
+      "keywords": [
+        "72",
+        "signal"
+      ]
+    },
+    {
+      "text": "In 1977, an Ohio radio telescope picked up something strong.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "telescope"
+      },
+      "keywords": [
+        "1977",
+        "telescope"
+      ]
+    },
+    {
+      "text": "30 times louder than the hiss of space.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "loud"
+      },
+      "keywords": [
+        "30",
+        "louder"
+      ]
+    },
+    {
+      "text": "Astronomer Jerry Ehman circled it on the printout and wrote: Wow!",
+      "visual": {
+        "type": "stickfig",
+        "shot": "printout"
+      },
+      "keywords": [
+        "ehman",
+        "wow"
+      ]
+    },
+    {
+      "text": "It was near hydrogen's frequency, the one many thought aliens would use.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "hydrogen"
+      },
+      "keywords": [
+        "hydrogen",
+        "aliens"
+      ]
+    },
+    {
+      "text": "That spot has been searched for decades. Nothing.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "search"
+      },
+      "keywords": [
+        "decades",
+        "nothing"
+      ]
+    },
+    {
+      "text": "A 2024 study suggests a gas cloud,",
+      "visual": {
+        "type": "stickfig",
+        "shot": "theory"
+      },
+      "keywords": [
+        "2024",
+        "cloud"
+      ]
+    },
+    {
+      "text": "briefly lit up by a burst from a dead star.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "star"
+      },
+      "keywords": [
+        "burst",
+        "dead"
+      ]
+    },
+    {
+      "text": "But nobody has proven it.",
+      "visual": {
+        "type": "stickfig",
+        "shot": "unproven"
+      },
+      "keywords": [
+        "proven"
+      ]
+    },
+    {
+      "text": "I still hope someone was saying hello, because",
+      "visual": {
+        "type": "stickfig",
+        "shot": "professor"
+      },
+      "keywords": [
+        "hello"
+      ]
+    }
+  ]
+}
