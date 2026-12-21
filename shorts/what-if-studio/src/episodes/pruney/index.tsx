@@ -13,5 +13,5 @@ export const pruney = defineEpisode("Pruney", {
   vertical: true,
   words: words as Word[],
   keys: ["5", "minutes", "wrinkle", "purpose", "skin", "nerves", "blood", "shrink", "1935", "cut", "tire", "treads", "water", "12%", "2014", "difference", "clever", "wet"],
-  Screen: hookScreen("WHY DO FINGERS\nWRINKLE?", until),
+  Screen: hookScreen("IT'S NOT\nTHE WATER", until),
 });
