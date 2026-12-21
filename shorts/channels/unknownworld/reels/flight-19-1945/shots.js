@@ -67,8 +67,8 @@ S(24.78, 27.90, 'whip', (ctx, lt, t) => {
 });
 // I - Professor: I don't believe in curses. But I can't explain how... (loops into "5 bombers vanished")
 S(27.90, 31.50, 'whip', (ctx, lt, t) => {
-  const cam = { x: 540, y: 940, z: kf(lt, [[0, 1], [3.6, 1.08]]) }; ocean(ctx, cam, t, { sky: '#4a6a8a', sky2: '#a9b8c4' });
-  if (lt > 1.6) formation(ctx, 640, 420, .7, t, clamp((lt - 1.6) / .4) * (1 - clamp((lt - 2.8) / .5)));
+  const cam = { x: 540, y: 940, z: kf(lt, [[0, 1], [3.6, 1.15]]) }; ocean(ctx, cam, t, { sky: lt > 1.6 ? '#2a3a5a' : '#4a6a8a', sky2: lt > 1.6 ? '#6a7a8a' : '#a9b8c4' });
+  formation(ctx, lerp(1500, -400, clamp(lt / 3.4)), 480, .8, t, 1 - clamp((lt - 2.9) / .5));
   HUD(ctx); drawProfessor(ctx, { x: 420, y: 1260, s: 600, t, mood: lt > 1.6 ? 'grave' : 'smug', props: 'book' });
   tag(ctx, lt > 1.6 ? 'BUT HOW...' : 'CURSES? NO.', 540, 260, 74, lt > 1.6 ? '#ff5a4a' : QGOLD, lt > 1.6 ? '#fff' : INK, clamp((lt - .2) / .2)); darkVignette(ctx, .3);
 });

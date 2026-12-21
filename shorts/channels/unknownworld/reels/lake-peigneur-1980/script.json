@@ -7,7 +7,7 @@
   "style": "stick_figure",
   "youtube": {
     "title": "A 14-Inch Drill Hole Swallowed an Entire Lake (Lake Peigneur) #shorts",
-    "description": "On 20 November 1980 a Texaco drilling rig on Lake Peigneur, Louisiana, accidentally punched its 14-inch drill bit into the Diamond Crystal salt mine below the lake. Fresh water poured in, dissolved the salt and widened the hole into a whirlpool that pulled down the rig and 11 barges. The Delcambre Canal reversed and briefly formed a waterfall of about 50 metres (164 ft), the tallest ever in Louisiana. All 55 people working in the mine escaped; nobody was killed. Days later, 9 of the barges popped back to the surface. The shallow freshwater lake refilled with salt water from the Gulf and became far deeper.\n\nSources: U.S. Mine Safety and Health Administration, report on the Jefferson Island mine flooding (1981); Louisiana Geological Survey; Encyclopaedia Britannica / Smithsonian coverage of the Lake Peigneur disaster.\n\n#shorts #history #mysteries #unsolved #strangehistory",
+    "description": "On 20 November 1980 a Texaco-contracted drilling rig (Wilson Brothers) on Lake Peigneur, Louisiana, accidentally punched its 14-inch drill bit into the Diamond Crystal salt mine below the lake. Fresh water poured in, dissolved the salt and widened the hole into a whirlpool that pulled down the rig and 11 barges. The Delcambre Canal reversed and briefly formed a temporary waterfall, often described as the tallest Louisiana has ever had (reported heights vary). Everyone working in the mine, usually reported as 55 people, escaped; nobody was killed. Days later, 9 of the barges popped back to the surface. The shallow freshwater lake refilled with salt water from the Gulf and became far deeper.\n\nSources: U.S. Mine Safety and Health Administration, report on the flooding of the Jefferson Island salt mine (1981); UPI, 'Salt company sues over drained lake, ruined salt mine' (21 Nov 1980); 64 Parishes, 'Lake Peigneur Drilling Accident'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
     "tags": [
       "Shorts",
       "Lake Peigneur",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Lake Peigneur, Louisiana, 1980. An oil rig was drilling in the middle.",
+      "text": "Lake Peigneur, Louisiana, 1980. An oil rig was drilling in the lake.",
       "visual": {
         "type": "stickfig",
         "shot": "rig"
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "text": "The canal to the sea flowed backwards, creating Louisiana's tallest waterfall.",
+      "text": "The canal to the sea flowed backwards, briefly creating a giant waterfall.",
       "visual": {
         "type": "stickfig",
         "shot": "waterfall"
@@ -97,13 +97,13 @@
       ]
     },
     {
-      "text": "And all 55 miners got out alive.",
+      "text": "And every miner got out alive.",
       "visual": {
         "type": "stickfig",
         "shot": "miners"
       },
       "keywords": [
-        "55",
+        "every",
         "alive"
       ]
     },

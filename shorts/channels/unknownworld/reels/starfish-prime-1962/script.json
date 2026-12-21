@@ -6,7 +6,7 @@
   "lang": "en",
   "style": "stick_figure",
   "youtube": {
-    "title": "1,400 km Away, a Bomb Switched Off Hawaii's Streetlights #shorts",
+    "title": "1,400 km Away, a Bomb Killed Streetlights in Hawaii #shorts",
     "description": "On 9 July 1962 the United States detonated Starfish Prime, a 1.4-megaton nuclear warhead, about 400 km above Johnston Island in the Pacific. In Honolulu, about 1,400 km away, people watched the sky glow red and green for minutes. The electromagnetic pulse knocked out around 300 streetlights, set off burglar alarms and damaged a telephone link. Radiation trapped in belts around the Earth went on to damage or disable several satellites in the following months, including Telstar 1, the first satellite to relay live transatlantic television. The 1963 Partial Test Ban Treaty banned nuclear tests in space.\n\nSources: Vittitoe C. N. (1989), 'Did high-altitude EMP cause the Hawaiian streetlight incident?', Sandia National Laboratories; U.S. Defense Nuclear Agency, 'Operation Dominic I' report (1983); U.S. Department of State, 'Limited Test Ban Treaty'.\n\n#shorts #history #mysteries #unsolved #strangehistory",
     "tags": [
       "Shorts",
@@ -21,7 +21,7 @@
   },
   "scenes": [
     {
-      "text": "1,400 kilometres away, a bomb switched off Hawaii's streetlights.",
+      "text": "1,400 kilometres away, a bomb switched off streetlights in Hawaii.",
       "visual": {
         "type": "stickfig",
         "shot": "hook"
@@ -43,14 +43,14 @@
       ]
     },
     {
-      "text": "In Honolulu, people threw rooftop parties to watch.",
+      "text": "Honolulu threw rooftop parties to watch.",
       "visual": {
         "type": "stickfig",
         "shot": "party"
       },
       "keywords": [
         "honolulu",
-        "parties"
+        "rooftop"
       ]
     },
     {
@@ -65,7 +65,7 @@
       ]
     },
     {
-      "text": "Then about 300 streetlights went dark, and burglar alarms went off.",
+      "text": "At the flash, about 300 streetlights went dark, and burglar alarms rang.",
       "visual": {
         "type": "stickfig",
         "shot": "lights"
@@ -86,14 +86,14 @@
       ]
     },
     {
-      "text": "Its radiation later killed several satellites, including the first one to relay live TV.",
+      "text": "Its radiation later crippled satellites, including Telstar, the first live transatlantic TV satellite.",
       "visual": {
         "type": "stickfig",
         "shot": "satellites"
       },
       "keywords": [
-        "satellites",
-        "tv"
+        "crippled",
+        "telstar"
       ]
     },
     {

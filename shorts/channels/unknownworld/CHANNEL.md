@@ -65,6 +65,8 @@ Gæt ud fra titlen (ikke bekræftet): Desert gate to nowhere · Electric blue vo
 
 Lavet i ny stil (stick-figure): se `reels/`.
 
+Batch 3 (lavet 21. dec 2026, alle hooks starter med tal + umulighed): Lake Peigneur, Gimli Glider, Wow!-signalet, Palomares, Great Smog, Starfish Prime, Flight 19. **Ikke flere London-katastrofer foreløbig** (Great Stink, Beer Flood og Great Smog er lavet).
+
 ## Kanalbeskrivelse (kopiér ind i Studio)
 A lake that killed 1,700 people in one night. A fire that has burned for 50 years. A town nobody is allowed to visit.
 The Unknown & Unsolved World tells one real mystery, cursed place or strange piece of history every day — in under 60 seconds, with sources in every description.

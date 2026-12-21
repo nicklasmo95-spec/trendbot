@@ -1,6 +1,6 @@
 // Gimli Glider 1983 - seconds of the voiceover (words.json). Narrator: Professor Dust; cameo: Mr. Question at "All 69 people survived".
 const SHOTS = []; const S = (start, end, tr, draw) => SHOTS.push({ start, end, tr, draw }); const HUD = ctx => ctx.setTransform(1, 0, 0, 1, 0, 0);
-const PILOT = o => LOCAL(['#2a3a5a', '#2a3a5a'], Object.assign({ hat: 'captain', hatCol: '#1e2a40' }, o));
+const PILOT = o => LOCAL(['#2a3a5a', '#2a3a5a'], Object.assign({ hat: 'none' }, o));
 function highSky(ctx, cam, t, o = {}) { applyCam(ctx, cam, .05); drawSky(ctx, o.sky || '#2a6ab0', o.sky2 || '#a9d0ec'); applyCam(ctx, cam, .3); cloudBank(ctx, 1450, t * (o.speed || 1) * 8, '#eef3f6', 8, 4); applyCam(ctx, cam, 1); }
 function gauge(ctx, x, y, r, k) { circle(ctx, x, y, r + 12); fillStroke(ctx, '#2c2a2e', 6); circle(ctx, x, y, r); fillStroke(ctx, '#f4f1e6', 5); text(ctx, 'E', x - r * .6, y + r * .1, r * .3, '#e0392f'); text(ctx, 'F', x + r * .6, y + r * .1, r * .3, INK); text(ctx, 'FUEL', x, y + r * .5, r * .2, '#555');
   ctx.save(); ctx.translate(x, y); ctx.rotate(-Math.PI / 2 + lerp(-1.1, 1.1, k)); line(ctx, 0, 0, 0, -r * .8, 9, '#e0392f'); ctx.restore(); circle(ctx, x, y, 10); ctx.fillStyle = INK; ctx.fill(); }
@@ -42,8 +42,8 @@ S(10.51, 14.12, 'whip', (ctx, lt, t) => {
 // E - luckily, the captain also flew gliders
 S(14.12, 17.39, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 960, z: 1.02 }; highSky(ctx, cam, t, { sky: '#4a90d0', sky2: '#cfe6f4', speed: .5 });
-  ctx.save(); ctx.translate(640 + Math.sin(t) * 20, 620 + Math.sin(t * .7) * 20); rrect(ctx, -150, -20, 300, 40, 20); fillStroke(ctx, '#f4f1e6', 5); ctx.beginPath(); ctx.moveTo(-40, 0); ctx.lineTo(-20, -24); ctx.lineTo(380, -10); ctx.lineTo(380, 6); ctx.closePath(); fillStroke(ctx, '#f4f1e6', 5); ctx.beginPath(); ctx.moveTo(-40, 0); ctx.lineTo(-420, -10); ctx.lineTo(-420, 6); ctx.closePath(); fillStroke(ctx, '#f4f1e6', 5); ctx.restore();
-  HUD(ctx); drawStick(ctx, PILOT({ x: 420, y: 1300, s: 520, face: { eyes: 'smug', mouth: 'smirk' }, arms: { L: [.4, -.2], R: [2.4, .3] } }));
+  ctx.save(); ctx.translate(lerp(1500, -300, clamp(lt / 3.2)), 620 + Math.sin(t * 1.5) * 40); rrect(ctx, -150, -20, 300, 40, 20); fillStroke(ctx, '#f4f1e6', 5); ctx.beginPath(); ctx.moveTo(-40, 0); ctx.lineTo(-20, -24); ctx.lineTo(380, -10); ctx.lineTo(380, 6); ctx.closePath(); fillStroke(ctx, '#f4f1e6', 5); ctx.beginPath(); ctx.moveTo(-40, 0); ctx.lineTo(-420, -10); ctx.lineTo(-420, 6); ctx.closePath(); fillStroke(ctx, '#f4f1e6', 5); ctx.restore();
+  HUD(ctx); drawStick(ctx, PILOT({ x: kf(lt, [[0, 300], [1.6, 300], [2.2, 460]]), y: 1300, s: kf(lt, [[0, 460], [1.6, 460], [2.2, 560]]), face: { eyes: 'smug', mouth: 'smirk' }, arms: { L: [.4, -.2], R: [2.4, .3] } }));
   bigNumber(ctx, 'THE CAPTAIN', 540, 260, 120, clamp(lt / .15), '#fff'); tag(ctx, 'ALSO A GLIDER PILOT', 540, 410, 60, '#5aa36a', '#fff', clamp((lt - 1.6) / .2));
 });
 // F - his co-pilot knew an old air base nearby: Gimli
@@ -78,7 +78,7 @@ S(23.83, 29.21, 'whip', (ctx, lt, t) => {
 // I - Professor: I'd want that pilot on every flight. I still can't believe that... (loops into "41,000 feet up")
 S(29.21, 33.60, 'whip', (ctx, lt, t) => {
   const cam = { x: 540, y: 920, z: kf(lt, [[0, 1], [4.3, 1.08]]) }; highSky(ctx, cam, t, { sky: '#4a90d0', sky2: '#cfe6f4' });
-  if (lt > 2.3) plane(ctx, 820, 420, .45, -.05, 'jet', t);
+  plane(ctx, lerp(1500, -500, clamp((lt - .8) / 3.4)), 560, .7, -.05, 'jet', t);
   HUD(ctx); drawProfessor(ctx, { x: 420, y: 1260, s: 600, t, mood: lt > 2.3 ? 'wow' : 'warm', props: 'book' });
   tag(ctx, lt > 2.3 ? "STILL CAN'T BELIEVE..." : 'EVERY FLIGHT, PLEASE', 540, 260, 64, lt > 2.3 ? '#ff5a4a' : QGOLD, lt > 2.3 ? '#fff' : INK, clamp((lt - .2) / .2)); darkVignette(ctx, .3);
 });

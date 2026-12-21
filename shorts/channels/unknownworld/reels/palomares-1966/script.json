@@ -64,7 +64,7 @@
       ]
     },
     {
-      "text": "Two blew apart, no nuclear blast, but plutonium coated the fields.",
+      "text": "Two blew apart, no nuclear blast, but plutonium covered the fields.",
       "visual": {
         "type": "stickfig",
         "shot": "plutonium"
@@ -75,18 +75,18 @@
       ]
     },
     {
-      "text": "The fourth sank, and nobody could find it,",
+      "text": "The fourth sank, and the Navy couldn't find it,",
       "visual": {
         "type": "stickfig",
         "shot": "sea"
       },
       "keywords": [
         "fourth",
-        "sea"
+        "navy"
       ]
     },
     {
-      "text": "until a fisherman said he saw a parachute go down.",
+      "text": "even though a fisherman saw a parachute go down.",
       "visual": {
         "type": "stickfig",
         "shot": "fisherman"
@@ -97,14 +97,14 @@
       ]
     },
     {
-      "text": "80 days later, a mini-sub found it.",
+      "text": "A mini-sub found it; raising it took 80 days.",
       "visual": {
         "type": "stickfig",
         "shot": "sub"
       },
       "keywords": [
-        "80",
-        "mini-sub"
+        "mini-sub",
+        "80"
       ]
     },
     {

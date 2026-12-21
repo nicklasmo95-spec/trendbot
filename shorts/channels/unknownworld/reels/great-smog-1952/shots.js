@@ -18,30 +18,30 @@ S(0.00, 2.74, 'cut', (ctx, lt, t) => {
 });
 // B - December 1952: cold air trapped the smoke from a million coal fires
 S(2.74, 8.94, 'whip', (ctx, lt, t) => {
-  const lid = clamp((lt - 1.9) / .6), cam = { x: 540, y: 960, z: kf(lt, [[0, .98], [6.2, 1.06]]) };
+  const lid = clamp((lt - 1.0) / .6), cam = { x: 540, y: 960, z: kf(lt, [[0, .98], [6.2, 1.06]]) };
   london(ctx, cam, t, { sky: '#7f9ab0', sky2: '#c9d6de', lid: lid > 0 }); HUD(ctx);
   if (lid > 0) { const y = lerp(-200, 620, ease(lid)); ctx.fillStyle = 'rgba(160,200,235,.75)'; ctx.fillRect(0, y - 140, W, 140); line(ctx, 0, y, W, y, 6, '#3a5a7a'); text(ctx, 'COLD, STILL AIR', 540, y - 70, 56, '#fff', INK, 8);
-    smog(ctx, clamp((lt - 3.2) / 2.5) * .7, t); }
+    smog(ctx, clamp((lt - 2.2) / 2.5) * .7, t); }
   bigNumber(ctx, 'DECEMBER 1952', 540, 260, 104, clamp(lt / .15), '#fff');
   tag(ctx, '1,000,000 COAL FIRES', 540, 1560, 60, '#ff5a4a', '#fff', clamp((lt - 4.5) / .2));
 });
 // C - for 5 days, people could barely see a few metres
 S(8.94, 12.49, 'whip', (ctx, lt, t) => {
-  const cam = { x: 540, y: 960, z: 1.1 };
+  const cam = { x: kf(lt, [[0, 380], [3.5, 700]]), y: 960, z: kf(lt, [[0, 1.0], [3.5, 1.25]]) };
   london(ctx, cam, t, { lit: .8 }); applyCam(ctx, cam, 1); streetLamp(ctx, 760, 1260, 380, 1);
   drawStick(ctx, LONDONER({ x: 330 + lt * 70, y: 1260, s: 320, legs: walkLegs(t * .6), arms: { L: [1.5, .1], R: [1.5, -.1] }, face: { eyes: 'squint', mouth: 'flat' } }));
-  smog(ctx, .82, t); HUD(ctx);
+  smog(ctx, .62, t); HUD(ctx);
   bigNumber(ctx, '5 DAYS', 540, 260, 140, clamp(lt / .15), '#fff');
   if (lt > 2.2) { const k = clamp((lt - 2.2) / .3); line(ctx, 300, 1500, 300 + 480 * k, 1500, 8, '#fff'); tag(ctx, 'A FEW METRES', 540, 1580, 56, QGOLD, INK, k); }
 });
 // D - buses stopped, ambulances couldn't find their way
 S(12.49, 15.59, 'cut', (ctx, lt, t) => {
-  const cam = { x: 540, y: 960, z: 1.05 }, amb = clamp((lt - 1.1) / .3);
+  const cam = { x: kf(lt, [[0, 420], [3.1, 680]]), y: 960, z: kf(lt, [[0, 1.0], [3.1, 1.15]]) }, amb = clamp((lt - 1.1) / .3);
   london(ctx, cam, t, { lit: .8 }); applyCam(ctx, cam, 1);
   doubleBus(ctx, 380, 1270, .8); ctx.save(); ctx.globalCompositeOperation = 'lighter'; circle(ctx, 560, 1210, 50); ctx.fillStyle = 'rgba(255,230,150,.4)'; ctx.fill(); ctx.restore();
   if (amb > 0) { ctx.save(); ctx.translate(lerp(1300, 860, ease(amb)), 0); oldCar(ctx, 0, 1270, .7, t * amb, '#eef1f4'); rrect(ctx, -20, -1260 + 2380, 0, 0, 0); ctx.restore();
     ctx.save(); ctx.translate(lerp(1300, 860, ease(amb)), 1270); line(ctx, -30, -95, 30, -95, 14, '#e0392f'); line(ctx, 0, -125, 0, -65, 14, '#e0392f'); ctx.restore(); }
-  smog(ctx, .7, t); HUD(ctx);
+  smog(ctx, .5, t); HUD(ctx);
   bigNumber(ctx, 'BUSES STOPPED', 540, 260, 100, clamp(lt / .15), '#fff'); tag(ctx, 'AMBULANCES LOST', 540, 410, 60, '#ff5a4a', '#fff', clamp((lt - 1.3) / .2));
   if (lt > 2.1) text(ctx, '?', 860, 1000 + Math.sin(t * 5) * 8, 120, QGOLD, INK, 10);
 });
